@@ -1,0 +1,33 @@
+{
+  "id": "vfx_revive_beacon",
+  "system": "universal",
+  "element": "light",
+  "priority": 1,
+  "duration_ticks": 30,
+  "palette": {
+    "primary": "#F4D584",
+    "secondary": "#FFFFFF"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "spiral",
+      "particle": "realmbridge:holy_starburst",
+      "count": 24,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 30,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/holy_beam.png",
+    "width": 0.85,
+    "duration_ticks": 30
+  }
+}

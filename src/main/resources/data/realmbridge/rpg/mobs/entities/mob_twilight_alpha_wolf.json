@@ -1,0 +1,37 @@
+{
+  "id": "mob_twilight_alpha_wolf",
+  "name_key": "realmbridge.mob.mob_twilight_alpha_wolf.name",
+  "system": "western",
+  "tier": "elite",
+  "model_archetype": "quadruped",
+  "entity_model_id": "mob_twilight_alpha_wolf",
+  "element": "dark",
+  "base_level": 10,
+  "base_stats": {
+    "max_hp": 920,
+    "phys_atk": 48,
+    "magic_atk": 22,
+    "phys_def": 46,
+    "magic_def": 38,
+    "move_speed": 0.4,
+    "toughness": 180
+  },
+  "level_scaling": {
+    "hp_per_level": 82.8,
+    "atk_per_level": 3.8,
+    "def_per_level": 3.2
+  },
+  "ai_profile": "elite_bruiser",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 1,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_heavy_cleave"
+  ],
+  "xp_reward": 210,
+  "loot_table_id": "loot_region1_elite"
+}

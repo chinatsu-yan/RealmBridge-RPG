@@ -1,0 +1,41 @@
+{
+  "id": "quest_bounty_05",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_05.name",
+  "desc_key": "realmbridge.quest.quest_bounty_05.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_05.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 11,
+  "max_level": 22,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_05_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_mountain_spirit",
+      "required_count": 10,
+      "desc_key": "realmbridge.quest.quest_bounty_05.obj_1",
+      "waypoint": [
+        290,
+        68,
+        40
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 980,
+    "gold": 650,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 5
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

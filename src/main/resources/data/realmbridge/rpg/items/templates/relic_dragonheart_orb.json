@@ -1,0 +1,53 @@
+{
+  "id": "relic_dragonheart_orb",
+  "category": "relic",
+  "slot": "relic",
+  "system": "western",
+  "name_key": "realmbridge.item.relic_dragonheart_orb.name",
+  "desc_key": "realmbridge.item.relic_dragonheart_orb.desc",
+  "item_model": "relic_dragonheart_orb",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 18,
+  "item_level": 20,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "max_hp": 200,
+    "phys_atk": 46,
+    "magic_atk": 46,
+    "crit_dmg": 0.16
+  },
+  "affix_pool_tags": [
+    "relic"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "dragonheart_proc",
+    "name_key": "realmbridge.effect.dragonheart_proc.name",
+    "desc_key": "realmbridge.effect.dragonheart_proc.desc",
+    "trigger": "on_ultimate",
+    "cooldown_ticks": 240,
+    "params": {
+      "dmg_bonus": 0.18,
+      "stagger_bonus": 0.25,
+      "duration_ticks": 160
+    }
+  },
+  "sell_price_gold": 500,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

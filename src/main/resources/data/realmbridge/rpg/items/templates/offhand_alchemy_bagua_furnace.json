@@ -1,0 +1,53 @@
+{
+  "id": "offhand_alchemy_bagua_furnace",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.offhand_alchemy_bagua_furnace.name",
+  "desc_key": "realmbridge.item.offhand_alchemy_bagua_furnace.desc",
+  "item_model": "offhand_alchemy_bagua_furnace",
+  "weapon_type": null,
+  "offhand_type": "censer",
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "alchemy_spirit",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "magic_atk": 100,
+    "shield_power": 0.22,
+    "magic_pen": 48,
+    "max_hp": 260
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "bagua_furnace_proc",
+    "name_key": "realmbridge.effect.bagua_furnace_proc.name",
+    "desc_key": "realmbridge.effect.bagua_furnace_proc.desc",
+    "trigger": "on_every_3_skills",
+    "cooldown_ticks": 40,
+    "params": {
+      "aoe_mult": 1.3,
+      "qi_gain": 12
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

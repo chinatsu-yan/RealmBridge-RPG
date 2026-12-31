@@ -1,0 +1,47 @@
+{
+  "id": "vfx_boss_xuanxiao_wanjian",
+  "system": "eastern",
+  "element": "light",
+  "priority": 0,
+  "duration_ticks": 64,
+  "palette": {
+    "primary": "#67E8F9",
+    "secondary": "#FDE047"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:azure_lotus_petal",
+      "count": 60,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 64,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.6,
+  "slash_arc": {
+    "texture": "realmbridge:textures/vfx/slash/slash_east_ink_jade.png",
+    "dual_layer_anti_washout": true,
+    "arc_degrees": 135.0,
+    "radius": 3.2,
+    "duration_ticks": 14
+  },
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/holy_beam.png",
+    "width": 0.85,
+    "duration_ticks": 64
+  }
+}

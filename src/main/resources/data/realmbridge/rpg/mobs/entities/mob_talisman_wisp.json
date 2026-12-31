@@ -1,0 +1,37 @@
+{
+  "id": "mob_talisman_wisp",
+  "name_key": "realmbridge.mob.mob_talisman_wisp.name",
+  "system": "eastern",
+  "tier": "normal",
+  "model_archetype": "floating_construct",
+  "entity_model_id": "mob_talisman_wisp",
+  "element": "lightning",
+  "base_level": 25,
+  "base_stats": {
+    "max_hp": 1250,
+    "phys_atk": 68,
+    "magic_atk": 128,
+    "phys_def": 92,
+    "magic_def": 126,
+    "move_speed": 0.34,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 112.5,
+    "atk_per_level": 10.2,
+    "def_per_level": 6.4
+  },
+  "ai_profile": "caster",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_talisman_seal"
+  ],
+  "xp_reward": 310,
+  "loot_table_id": "loot_dungeon_taixu_mob"
+}

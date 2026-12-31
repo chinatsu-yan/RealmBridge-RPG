@@ -1,0 +1,43 @@
+{
+  "id": "armor_taixu_leggings",
+  "category": "armor",
+  "slot": "leggings",
+  "system": "eastern",
+  "name_key": "realmbridge.item.armor_taixu_leggings.name",
+  "desc_key": "realmbridge.item.armor_taixu_leggings.desc",
+  "item_model": "armor_taixu_leggings",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "medium",
+  "required_level": 25,
+  "item_level": 27,
+  "required_branch": null,
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "max_hp": 270,
+    "phys_def": 72,
+    "magic_def": 69
+  },
+  "affix_pool_tags": [
+    "armor",
+    "leggings",
+    "medium"
+  ],
+  "set_id": "set_taixu_sword",
+  "unique_effect": null,
+  "sell_price_gold": 378,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

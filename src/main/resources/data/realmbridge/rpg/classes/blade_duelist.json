@@ -1,0 +1,73 @@
+{
+  "id": "blade_duelist",
+  "layer": "branch",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 10,
+  "parent_id": "sword_cultivator",
+  "name_key": "realmbridge.class.blade_duelist.name",
+  "desc_key": "realmbridge.class.blade_duelist.desc",
+  "icon": "class_blade_duelist",
+  "role": "melee_dps",
+  "primary_element": "physical",
+  "allowed_weapon_types": [
+    "jian"
+  ],
+  "allowed_offhand_types": [
+    "sword_case"
+  ],
+  "allowed_armor_weights": [
+    "medium"
+  ],
+  "specialization_ids": [
+    "blade_duelist_flash",
+    "blade_duelist_iaido"
+  ],
+  "resource": {
+    "id": "sword_intent",
+    "name_key": "realmbridge.resource.sword_intent.name",
+    "color_hex": "#14B8A6",
+    "max_value": 100,
+    "initial_value": 0,
+    "regen_per_sec_combat": 2.0,
+    "regen_per_sec_idle": -4.0,
+    "decay_delay_ticks": 100,
+    "gain_on_basic_hit": [
+      10,
+      12,
+      20
+    ],
+    "gain_on_perfect_dodge": 30
+  },
+  "skills": {
+    "basic_combo": [
+      "blade_duelist_basic_1",
+      "blade_duelist_basic_2",
+      "blade_duelist_basic_3"
+    ],
+    "slot_z": "blade_duelist_z_flash_step",
+    "slot_x": "blade_duelist_x_crescent_draw",
+    "slot_c": "blade_duelist_c_mirror_parry",
+    "slot_v": "blade_duelist_v_lotus_flurry",
+    "slot_r": "blade_duelist_r_taibai_sever"
+  },
+  "stat_bonuses": {
+    "phys_atk": 36,
+    "crit_rate": 0.07,
+    "haste": 0.08,
+    "stagger_power": 0.12
+  },
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [],
+    "flat_bonuses": {
+      "lifesteal": 0.04,
+      "stagger_power": 0.1
+    },
+    "taunt_aoe_damage_mult": 0.0,
+    "heal_to_damage_ratio": 0.0,
+    "perfect_dodge_stamina_bonus": 15,
+    "perfect_dodge_resource_bonus": 15
+  }
+}

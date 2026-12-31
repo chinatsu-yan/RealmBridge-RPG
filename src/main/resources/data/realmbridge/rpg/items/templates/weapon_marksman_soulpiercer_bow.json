@@ -1,0 +1,53 @@
+{
+  "id": "weapon_marksman_soulpiercer_bow",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "western",
+  "name_key": "realmbridge.item.weapon_marksman_soulpiercer_bow.name",
+  "desc_key": "realmbridge.item.weapon_marksman_soulpiercer_bow.desc",
+  "item_model": "weapon_marksman_soulpiercer_bow",
+  "weapon_type": "longbow",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "marksman",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 185,
+    "crit_rate": 0.14,
+    "crit_dmg": 0.3,
+    "phys_pen": 50
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "soulpiercer_proc",
+    "name_key": "realmbridge.effect.soulpiercer_proc.name",
+    "desc_key": "realmbridge.effect.soulpiercer_proc.desc",
+    "trigger": "on_crit",
+    "cooldown_ticks": 30,
+    "params": {
+      "chance": 0.35,
+      "mult": 0.75
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

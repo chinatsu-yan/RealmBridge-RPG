@@ -1,0 +1,41 @@
+{
+  "id": "mob_blackflame_inquisitor",
+  "name_key": "realmbridge.mob.mob_blackflame_inquisitor.name",
+  "system": "western",
+  "tier": "elite",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_blackflame_inquisitor",
+  "element": "fire",
+  "base_level": 15,
+  "base_stats": {
+    "max_hp": 2350,
+    "phys_atk": 86,
+    "magic_atk": 74,
+    "phys_def": 96,
+    "magic_def": 84,
+    "move_speed": 0.3,
+    "toughness": 290
+  },
+  "level_scaling": {
+    "hp_per_level": 211.5,
+    "atk_per_level": 6.9,
+    "def_per_level": 6.7
+  },
+  "ai_profile": "elite_bruiser",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [
+    "elite_blazing",
+    "elite_bastion"
+  ],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_heavy_cleave",
+    "mob_skill_fire_bolt"
+  ],
+  "xp_reward": 580,
+  "loot_table_id": "loot_dungeon_ashen_elite"
+}

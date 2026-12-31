@@ -1,0 +1,70 @@
+{
+  "id": "marksman_windrunner",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "marksman",
+  "name_key": "realmbridge.class.marksman_windrunner.name",
+  "desc_key": "realmbridge.class.marksman_windrunner.desc",
+  "icon": "class_marksman_windrunner",
+  "role": "ranged_dps",
+  "stat_bonuses": {
+    "phys_atk": 48,
+    "haste": 0.14,
+    "move_speed": 0.1,
+    "stamina_regen": 6
+  },
+  "core_mechanic": {
+    "id": "windrunner_gale_reload",
+    "name_key": "realmbridge.mechanic.windrunner_gale_reload.name",
+    "desc_key": "realmbridge.mechanic.windrunner_gale_reload.desc",
+    "trigger": "on_dodge",
+    "params": {
+      "charges": 2,
+      "bonus_mult": 0.3,
+      "window_ticks": 60
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "marksman_z_gale_volley",
+      "damage_mult_add": 0.35,
+      "cooldown_ticks_delta": -15,
+      "stagger_add": 6.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "marksman_windrunner_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.marksman_windrunner_t1.name",
+      "desc_key": "realmbridge.talent.marksman_windrunner_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "marksman_windrunner_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.marksman_windrunner_t2.name",
+      "desc_key": "realmbridge.talent.marksman_windrunner_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "marksman_windrunner_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.marksman_windrunner_t3.name",
+      "desc_key": "realmbridge.talent.marksman_windrunner_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

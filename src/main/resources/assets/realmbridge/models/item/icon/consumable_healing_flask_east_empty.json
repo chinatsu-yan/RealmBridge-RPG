@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realmbridge:item/consumable/consumable_healing_flask_east_empty"
+  }
+}

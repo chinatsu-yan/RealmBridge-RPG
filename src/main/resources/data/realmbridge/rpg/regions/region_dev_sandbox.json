@@ -1,0 +1,152 @@
+{
+  "id": "region_dev_sandbox",
+  "name_key": "realmbridge.region.region_dev_sandbox.name",
+  "desc_key": "realmbridge.region.region_dev_sandbox.desc",
+  "system": "hybrid",
+  "region_type": "dev_sandbox",
+  "dimension": "minecraft:overworld",
+  "level_range": {
+    "min": 1,
+    "max": 30
+  },
+  "bounds": {
+    "min_x": 1000,
+    "min_y": 0,
+    "min_z": 1000,
+    "max_x": 1320,
+    "max_y": 256,
+    "max_z": 1320
+  },
+  "rules": {
+    "pvp_enabled": false,
+    "block_break_allowed": false,
+    "block_place_allowed": false,
+    "natural_vanilla_spawns": false,
+    "combat_enabled": true,
+    "safe_regen_hp_pct_per_sec": 0.05
+  },
+  "waystones": [
+    {
+      "id": "ws_dev_sandbox",
+      "name_key": "realmbridge.waystone.ws_dev_sandbox.name",
+      "pos": [
+        1160,
+        64,
+        1160
+      ],
+      "safe_radius": 20.0,
+      "default_unlocked": false
+    }
+  ],
+  "dungeon_portals": [
+    {
+      "dungeon_id": "ashen_sanctum",
+      "pos": [
+        1148,
+        64,
+        1140
+      ],
+      "name_key": "realmbridge.portal.dev_ashen.name"
+    },
+    {
+      "dungeon_id": "taixu_sword_tomb",
+      "pos": [
+        1172,
+        64,
+        1140
+      ],
+      "name_key": "realmbridge.portal.dev_taixu.name"
+    }
+  ],
+  "spawner_zones": [
+    {
+      "zone_id": "dev_pad_t1",
+      "center": [
+        1080,
+        64,
+        1160
+      ],
+      "radius": 18.0,
+      "max_active": 4,
+      "respawn_ticks": 160,
+      "elite_upgrade_chance": 0.15,
+      "entries": [
+        {
+          "mob_id": "mob_goblin_scout",
+          "weight": 50,
+          "min_level": 3,
+          "max_level": 5
+        },
+        {
+          "mob_id": "mob_arcane_golem_minor",
+          "weight": 50,
+          "min_level": 8,
+          "max_level": 10
+        }
+      ]
+    },
+    {
+      "zone_id": "dev_pad_t2",
+      "center": [
+        1240,
+        64,
+        1160
+      ],
+      "radius": 18.0,
+      "max_active": 4,
+      "respawn_ticks": 160,
+      "elite_upgrade_chance": 0.2,
+      "entries": [
+        {
+          "mob_id": "mob_rogue_talisman_puppet",
+          "weight": 50,
+          "min_level": 15,
+          "max_level": 16
+        },
+        {
+          "mob_id": "mob_bamboo_demon_general",
+          "weight": 50,
+          "min_level": 18,
+          "max_level": 20
+        }
+      ]
+    },
+    {
+      "zone_id": "dev_pad_t3",
+      "center": [
+        1160,
+        64,
+        1250
+      ],
+      "radius": 20.0,
+      "max_active": 4,
+      "respawn_ticks": 180,
+      "elite_upgrade_chance": 0.25,
+      "entries": [
+        {
+          "mob_id": "mob_hellflame_knight",
+          "weight": 50,
+          "min_level": 24,
+          "max_level": 26
+        },
+        {
+          "mob_id": "mob_rift_dual_warden",
+          "weight": 50,
+          "min_level": 28,
+          "max_level": 30
+        }
+      ]
+    }
+  ],
+  "world_boss_altar": {
+    "boss_id": "boss_mingyan",
+    "pos": [
+      1160,
+      64,
+      1070
+    ],
+    "respawn_ticks": 6000,
+    "summon_item_id": "quest_rift_crystal",
+    "announce_radius": 128.0
+  }
+}

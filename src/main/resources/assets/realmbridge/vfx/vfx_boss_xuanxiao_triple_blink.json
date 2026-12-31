@@ -1,0 +1,48 @@
+{
+  "id": "vfx_boss_xuanxiao_triple_blink",
+  "system": "eastern",
+  "element": "physical",
+  "priority": 0,
+  "duration_ticks": 28,
+  "palette": {
+    "primary": "#67E8F9",
+    "secondary": "#111827"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "line",
+      "particle": "realmbridge:ink_sword_drop",
+      "count": 34,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 28,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.3,
+  "slash_arc": {
+    "texture": "realmbridge:textures/vfx/slash/slash_east_ink_jade.png",
+    "dual_layer_anti_washout": true,
+    "arc_degrees": 135.0,
+    "radius": 3.2,
+    "duration_ticks": 14
+  },
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_line.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "afterimage": {
+    "sample_interval_ticks": 2,
+    "max_ghosts": 4,
+    "start_alpha": 0.55,
+    "tint": "#67E8F9"
+  }
+}

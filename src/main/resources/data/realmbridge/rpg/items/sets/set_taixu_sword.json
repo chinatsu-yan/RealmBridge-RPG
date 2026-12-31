@@ -1,0 +1,40 @@
+{
+  "id": "set_taixu_sword",
+  "name_key": "realmbridge.set.set_taixu_sword.name",
+  "desc_key": "realmbridge.set.set_taixu_sword.desc",
+  "system": "eastern",
+  "piece_template_ids": [
+    "armor_taixu_helmet",
+    "armor_taixu_chestplate",
+    "armor_taixu_leggings",
+    "armor_taixu_boots"
+  ],
+  "bonuses": [
+    {
+      "required_pieces": 2,
+      "desc_key": "realmbridge.set.set_taixu_sword.bonus_2",
+      "stats": {
+        "stagger_power": 0.15,
+        "crit_dmg": 0.15
+      },
+      "proc_effect": null
+    },
+    {
+      "required_pieces": 4,
+      "desc_key": "realmbridge.set.set_taixu_sword.bonus_4",
+      "stats": {
+        "move_speed": 0.06
+      },
+      "proc_effect": {
+        "id": "taixu_sword_4pc",
+        "trigger": "on_perfect_dodge",
+        "cooldown_ticks": 40,
+        "params": {
+          "next_skill_dmg": 0.35,
+          "cdr_refund": 0.2,
+          "window_ticks": 80
+        }
+      }
+    }
+  ]
+}

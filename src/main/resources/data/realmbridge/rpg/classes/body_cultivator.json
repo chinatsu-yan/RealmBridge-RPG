@@ -1,0 +1,60 @@
+{
+  "id": "body_cultivator",
+  "layer": "archetype",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 1,
+  "parent_id": null,
+  "name_key": "realmbridge.class.body_cultivator.name",
+  "desc_key": "realmbridge.class.body_cultivator.desc",
+  "icon": "class_body_cultivator",
+  "allowed_armor_weights": [
+    "heavy",
+    "medium"
+  ],
+  "branch_ids": [
+    "spear_martial",
+    "vajra"
+  ],
+  "starter_weapon_id": "weapon_spear_ironwood_spear",
+  "starter_offhand_id": "offhand_spear_crimson_tassel",
+  "base_stats_lv1": {
+    "max_hp": 250,
+    "phys_atk": 26,
+    "magic_atk": 10,
+    "phys_def": 24,
+    "magic_def": 20,
+    "crit_rate": 0.08,
+    "crit_dmg": 1.5,
+    "haste": 0.02,
+    "cdr": 0.0,
+    "stagger_power": 1.12,
+    "move_speed": 1.02,
+    "max_stamina": 105,
+    "stamina_regen": 19
+  },
+  "growth_per_level": {
+    "max_hp": 66,
+    "phys_atk": 6.4,
+    "magic_atk": 1.8,
+    "phys_def": 5.6,
+    "magic_def": 4.6
+  },
+  "tier_milestone_bonuses": {
+    "lv10": {
+      "max_hp": 170,
+      "phys_atk": 22,
+      "phys_def": 18
+    },
+    "lv20": {
+      "max_hp": 300,
+      "phys_atk": 44,
+      "stagger_power": 0.08
+    },
+    "lv30": {
+      "max_hp": 420,
+      "phys_atk": 62,
+      "phys_def": 35
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "elementalist_r_cataclysm",
+  "owner_type": "player",
+  "branch_id": "elementalist",
+  "slot_type": "ultimate_r",
+  "unlock_level": 10,
+  "name_key": "realmbridge.skill.elementalist_r_cataclysm.name",
+  "desc_key": "realmbridge.skill.elementalist_r_cataclysm.desc",
+  "icon": "skill_elementalist_r",
+  "system": "western",
+  "element": "fire",
+  "damage_type": "magical",
+  "cast_type": "windup",
+  "windup_ticks": 12,
+  "active_ticks": 40,
+  "recovery_ticks": 8,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 720,
+  "stamina_cost": 0,
+  "resource_cost": 45,
+  "resource_gain": 0,
+  "damage_multiplier": 1.3,
+  "heal_multiplier": 0.0,
+  "hit_count": 4,
+  "stagger_damage": 70.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "targeted_circle",
+    "range": 20.0,
+    "radius": 7.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 16
+  },
+  "telegraph": {
+    "shape": "circle",
+    "duration_ticks": 16,
+    "lock_ticks_before_end": 0,
+    "danger_level": "high",
+    "style": "western_rune"
+  },
+  "effects": [
+    {
+      "type": "apply_status",
+      "status_id": "burn",
+      "duration_ticks": 120,
+      "value": 0.4,
+      "target": "enemy"
+    }
+  ],
+  "vfx_id": "vfx_elementalist_cataclysm",
+  "sound_id": "realmbridge:skill.cataclysm",
+  "animation_id": "skill_r"
+}

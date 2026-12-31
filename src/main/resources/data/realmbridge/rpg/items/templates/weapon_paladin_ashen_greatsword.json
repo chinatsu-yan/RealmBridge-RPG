@@ -1,0 +1,43 @@
+{
+  "id": "weapon_paladin_ashen_greatsword",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "western",
+  "name_key": "realmbridge.item.weapon_paladin_ashen_greatsword.name",
+  "desc_key": "realmbridge.item.weapon_paladin_ashen_greatsword.desc",
+  "item_model": "weapon_paladin_ashen_greatsword",
+  "weapon_type": "greatsword",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 15,
+  "item_level": 15,
+  "required_branch": "paladin",
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_atk": 86,
+    "max_hp": 180,
+    "light_dmg": 0.1,
+    "stagger_power": 0.12
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 270,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

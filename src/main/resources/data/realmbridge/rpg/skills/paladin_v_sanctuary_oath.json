@@ -1,0 +1,58 @@
+{
+  "id": "paladin_v_sanctuary_oath",
+  "owner_type": "player",
+  "branch_id": "paladin",
+  "slot_type": "active_v",
+  "unlock_level": 10,
+  "name_key": "realmbridge.skill.paladin_v_sanctuary_oath.name",
+  "desc_key": "realmbridge.skill.paladin_v_sanctuary_oath.desc",
+  "icon": "skill_paladin_v",
+  "system": "western",
+  "element": "light",
+  "damage_type": "utility",
+  "cast_type": "instant",
+  "windup_ticks": 4,
+  "active_ticks": 4,
+  "recovery_ticks": 6,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 280,
+  "stamina_cost": 0,
+  "resource_cost": 30,
+  "resource_gain": 0,
+  "damage_multiplier": 0.0,
+  "heal_multiplier": 0.12,
+  "hit_count": 1,
+  "stagger_damage": 0.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "circle",
+    "range": 8.0,
+    "radius": 8.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 4
+  },
+  "telegraph": null,
+  "effects": [
+    {
+      "type": "shield",
+      "value": 0.22,
+      "duration_ticks": 140,
+      "target": "ally"
+    },
+    {
+      "type": "cleanse",
+      "value": 1,
+      "target": "ally"
+    }
+  ],
+  "vfx_id": "vfx_paladin_sanctuary_oath",
+  "sound_id": "realmbridge:skill.holy_ward",
+  "animation_id": "skill_v"
+}

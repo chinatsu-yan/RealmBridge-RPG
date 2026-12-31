@@ -1,0 +1,17 @@
+{
+  "id": "talisman_array_bagua",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": false,
+  "unlock_level": 20,
+  "parent_id": "talisman_array",
+  "name_key": "realmbridge.class.talisman_array_bagua.name",
+  "desc_key": "realmbridge.class.talisman_array_bagua.desc",
+  "icon": "class_talisman_array_bagua",
+  "role": "support",
+  "stat_bonuses": {},
+  "core_mechanic": null,
+  "skill_overrides": [],
+  "solo_stance": null,
+  "talents": []
+}

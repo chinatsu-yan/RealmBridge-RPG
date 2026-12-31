@@ -1,0 +1,439 @@
+{
+  "id": "loot_boss_alkas_normal",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 350,
+    "max": 520
+  },
+  "guaranteed_drops": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min_count": 4,
+      "max_count": 6
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min_count": 1,
+      "max_count": 2
+    }
+  ],
+  "rolls": [
+    {
+      "pool_id": "weapons_smart",
+      "rolls": 1,
+      "chance": 1.0,
+      "entries": [
+        {
+          "item_id": "weapon_paladin_ashen_greatsword",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_paladin_radiant_aegis",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_elementalist_cinder_staff",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_elementalist_frostspark_codex",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_marksman_gale_recurve",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_marksman_windfeather_quiver",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_blade_liuguang_jian",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_blade_azure_sword_case",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_spear_dragonfang_spear",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_spear_gilded_tassel",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_alchemy_emerald_flute",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_alchemy_jade_censer",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "sanctum_sets",
+      "rolls": 1,
+      "chance": 1.0,
+      "entries": [
+        {
+          "item_id": "armor_radiant_helmet",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_radiant_chestplate",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_radiant_leggings",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_radiant_boots",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_ashen_helmet",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_ashen_chestplate",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_ashen_leggings",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_ashen_boots",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "relic_and_gems",
+      "rolls": 1,
+      "chance": 0.6,
+      "entries": [
+        {
+          "item_id": "relic_ember_insignia",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_ashen_pendant",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_ashen_ring",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_fire_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_ice_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_lightning_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_nature_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_light_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_dark_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_physical_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": {
+    "item_id": "token_ashen_crest",
+    "count": 3,
+    "daily_bonus_count": 3
+  }
+}

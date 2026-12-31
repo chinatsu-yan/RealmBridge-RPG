@@ -1,0 +1,53 @@
+{
+  "id": "offhand_blade_celestial_sword_case",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.offhand_blade_celestial_sword_case.name",
+  "desc_key": "realmbridge.item.offhand_blade_celestial_sword_case.desc",
+  "item_model": "offhand_blade_celestial_sword_case",
+  "weapon_type": null,
+  "offhand_type": "sword_case",
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "blade_duelist",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 98,
+    "physical_dmg": 0.16,
+    "cdr": 0.08,
+    "move_speed": 0.08
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "celestial_case_proc",
+    "name_key": "realmbridge.effect.celestial_case_proc.name",
+    "desc_key": "realmbridge.effect.celestial_case_proc.desc",
+    "trigger": "on_resource_spend",
+    "cooldown_ticks": 40,
+    "params": {
+      "refund_pct": 0.15,
+      "phys_dmg": 0.08
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

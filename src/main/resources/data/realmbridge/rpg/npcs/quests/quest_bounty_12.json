@@ -1,0 +1,46 @@
+{
+  "id": "quest_bounty_12",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_12.name",
+  "desc_key": "realmbridge.quest.quest_bounty_12.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_12.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 25,
+  "max_level": 30,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_12_obj_1",
+      "type": "COMPLETE_DUNGEON",
+      "target_id": "taixu_sword_tomb",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_bounty_12.obj_1",
+      "waypoint": [
+        140,
+        76,
+        -692
+      ],
+      "difficulty": "any"
+    }
+  ],
+  "rewards": {
+    "xp": 3800,
+    "gold": 2500,
+    "items": [
+      {
+        "item_id": "token_taixu_token",
+        "count": 3
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 3
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

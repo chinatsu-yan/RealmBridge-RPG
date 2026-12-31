@@ -1,0 +1,63 @@
+{
+  "id": "city_xinglan",
+  "name_key": "realmbridge.region.city_xinglan.name",
+  "desc_key": "realmbridge.region.city_xinglan.desc",
+  "system": "hybrid",
+  "region_type": "safe_city",
+  "dimension": "minecraft:overworld",
+  "level_range": {
+    "min": 1,
+    "max": 30
+  },
+  "bounds": {
+    "min_x": -160,
+    "min_y": 0,
+    "min_z": -160,
+    "max_x": 160,
+    "max_y": 256,
+    "max_z": 160
+  },
+  "rules": {
+    "pvp_enabled": false,
+    "block_break_allowed": false,
+    "block_place_allowed": false,
+    "natural_vanilla_spawns": false,
+    "combat_enabled": false,
+    "safe_regen_hp_pct_per_sec": 0.15
+  },
+  "waystones": [
+    {
+      "id": "ws_city_xinglan",
+      "name_key": "realmbridge.waystone.ws_city_xinglan.name",
+      "pos": [
+        0,
+        64,
+        0
+      ],
+      "safe_radius": 32.0,
+      "default_unlocked": true
+    }
+  ],
+  "dungeon_portals": [
+    {
+      "dungeon_id": "ashen_sanctum",
+      "pos": [
+        -12,
+        64,
+        -42
+      ],
+      "name_key": "realmbridge.portal.city_ashen.name"
+    },
+    {
+      "dungeon_id": "taixu_sword_tomb",
+      "pos": [
+        12,
+        64,
+        -42
+      ],
+      "name_key": "realmbridge.portal.city_taixu.name"
+    }
+  ],
+  "spawner_zones": [],
+  "world_boss_altar": null
+}

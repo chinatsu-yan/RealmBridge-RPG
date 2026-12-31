@@ -1,0 +1,90 @@
+{
+  "id": "npc_dungeon_quartermaster",
+  "name_key": "realmbridge.npc.npc_dungeon_quartermaster.name",
+  "title_key": "realmbridge.npc.npc_dungeon_quartermaster.title",
+  "system": "hybrid",
+  "role": "quartermaster",
+  "region_id": "city_xinglan",
+  "pos": [
+    0,
+    64,
+    -36
+  ],
+  "yaw": 180.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_dungeon_quartermaster.png",
+    "slim_arms": false,
+    "accessory_model": "npc_cloak_paladin",
+    "held_item_id": "offhand_paladin_radiant_aegis"
+  },
+  "dialogue_id": "dlg_npc_dungeon_quartermaster",
+  "services": [
+    "dungeon_finder",
+    "shop"
+  ],
+  "shop_items": [
+    {
+      "offer_id": "qm_radiant_chest",
+      "item_id": "armor_radiant_chestplate",
+      "count": 1,
+      "currency_type": "token_ashen_crest",
+      "price": 12,
+      "required_level": 15,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "qm_ashen_chest",
+      "item_id": "armor_ashen_chestplate",
+      "count": 1,
+      "currency_type": "token_ashen_crest",
+      "price": 12,
+      "required_level": 15,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "qm_ember_relic",
+      "item_id": "relic_ember_insignia",
+      "count": 1,
+      "currency_type": "token_ashen_crest",
+      "price": 18,
+      "required_level": 15,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "qm_taixu_chest",
+      "item_id": "armor_taixu_chestplate",
+      "count": 1,
+      "currency_type": "token_taixu_token",
+      "price": 15,
+      "required_level": 25,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "qm_yuxiao_chest",
+      "item_id": "armor_yuxiao_chestplate",
+      "count": 1,
+      "currency_type": "token_taixu_token",
+      "price": 15,
+      "required_level": 25,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "qm_taixu_mirror",
+      "item_id": "relic_taixu_mirror",
+      "count": 1,
+      "currency_type": "token_taixu_token",
+      "price": 24,
+      "required_level": 25,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "qm_leg_bp",
+      "item_id": "blueprint_legendary_weapon",
+      "count": 1,
+      "currency_type": "token_taixu_token",
+      "price": 30,
+      "required_level": 25,
+      "daily_limit": 0
+    }
+  ]
+}

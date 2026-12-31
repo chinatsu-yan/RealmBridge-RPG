@@ -1,0 +1,59 @@
+{
+  "id": "ranger",
+  "layer": "archetype",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 1,
+  "parent_id": null,
+  "name_key": "realmbridge.class.ranger.name",
+  "desc_key": "realmbridge.class.ranger.desc",
+  "icon": "class_ranger",
+  "allowed_armor_weights": [
+    "medium"
+  ],
+  "branch_ids": [
+    "marksman",
+    "assassin"
+  ],
+  "starter_weapon_id": "weapon_marksman_hunter_longbow",
+  "starter_offhand_id": "offhand_marksman_leather_quiver",
+  "base_stats_lv1": {
+    "max_hp": 215,
+    "phys_atk": 27,
+    "magic_atk": 10,
+    "phys_def": 18,
+    "magic_def": 18,
+    "crit_rate": 0.11,
+    "crit_dmg": 1.55,
+    "haste": 0.05,
+    "cdr": 0.0,
+    "stagger_power": 1.05,
+    "move_speed": 1.05,
+    "max_stamina": 105,
+    "stamina_regen": 20
+  },
+  "growth_per_level": {
+    "max_hp": 54,
+    "phys_atk": 6.8,
+    "magic_atk": 1.8,
+    "phys_def": 4.2,
+    "magic_def": 4.0
+  },
+  "tier_milestone_bonuses": {
+    "lv10": {
+      "max_hp": 135,
+      "phys_atk": 22,
+      "crit_rate": 0.03
+    },
+    "lv20": {
+      "max_hp": 240,
+      "phys_atk": 45,
+      "crit_dmg": 0.1
+    },
+    "lv30": {
+      "max_hp": 340,
+      "phys_atk": 65,
+      "crit_rate": 0.05
+    }
+  }
+}

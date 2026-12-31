@@ -1,0 +1,19 @@
+{
+  "id": "gem_east_light_t4",
+  "name_key": "realmbridge.gem.gem_east_light_t4.name",
+  "desc_key": "realmbridge.gem.gem_east_light_t4.desc",
+  "item_model": "gem_east_light_t4",
+  "system": "eastern",
+  "element": "light",
+  "tier": 4,
+  "rarity": "epic",
+  "stats": {
+    "light_dmg": 0.105,
+    "phys_def": 59,
+    "magic_def": 59
+  },
+  "upgrade_cost_count": null,
+  "upgrade_cost_gold": 0,
+  "upgrade_result_id": null,
+  "unsocket_cost_gold": 0
+}

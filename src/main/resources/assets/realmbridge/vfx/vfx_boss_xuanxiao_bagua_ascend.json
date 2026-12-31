@@ -1,0 +1,40 @@
+{
+  "id": "vfx_boss_xuanxiao_bagua_ascend",
+  "system": "eastern",
+  "element": "light",
+  "priority": 0,
+  "duration_ticks": 54,
+  "palette": {
+    "primary": "#67E8F9",
+    "secondary": "#C8A86B"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "spiral",
+      "particle": "realmbridge:talisman_seal",
+      "count": 46,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 54,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.45,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "shield": {
+    "texture": "realmbridge:textures/vfx/shield/barrier_hex.png",
+    "fresnel_power": 2.0,
+    "duration_ticks": 54
+  }
+}

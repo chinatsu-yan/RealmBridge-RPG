@@ -1,0 +1,319 @@
+{
+  "id": "loot_region1_veteran",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 22,
+    "max": 42
+  },
+  "guaranteed_drops": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min_count": 1,
+      "max_count": 2
+    }
+  ],
+  "rolls": [
+    {
+      "pool_id": "gear",
+      "rolls": 1,
+      "chance": 0.45,
+      "entries": [
+        {
+          "item_id": "weapon_paladin_iron_greatsword",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_paladin_kite_shield",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_elementalist_apprentice_staff",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_elementalist_novice_grimoire",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_marksman_hunter_longbow",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_marksman_leather_quiver",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_blade_qingfeng_jian",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_blade_bamboo_sword_case",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_spear_ironwood_spear",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_spear_crimson_tassel",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_alchemy_bamboo_flute",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_alchemy_clay_censer",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "acc_starlight_necklace",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "acc_iron_signet_ring",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "acc_jade_band_ring",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "gems",
+      "rolls": 1,
+      "chance": 0.25,
+      "entries": [
+        {
+          "item_id": "gem_west_fire_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_west_ice_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_west_lightning_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_west_nature_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_west_light_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_west_dark_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_west_physical_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 25,
+            "uncommon": 55,
+            "rare": 20,
+            "epic": 0,
+            "legendary": 0
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "gem_east_nature_t1",
+  "name_key": "realmbridge.gem.gem_east_nature_t1.name",
+  "desc_key": "realmbridge.gem.gem_east_nature_t1.desc",
+  "item_model": "gem_east_nature_t1",
+  "system": "eastern",
+  "element": "nature",
+  "tier": 1,
+  "rarity": "common",
+  "stats": {
+    "nature_dmg": 0.025,
+    "heal_received": 0.025
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 200,
+  "upgrade_result_id": "gem_east_nature_t2",
+  "unsocket_cost_gold": 0
+}

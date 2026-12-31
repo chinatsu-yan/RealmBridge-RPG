@@ -1,0 +1,44 @@
+{
+  "id": "npc_twilight_captain",
+  "name_key": "realmbridge.npc.npc_twilight_captain.name",
+  "title_key": "realmbridge.npc.npc_twilight_captain.title",
+  "system": "western",
+  "role": "quest_giver",
+  "region_id": "region_twilight_wilds",
+  "pos": [
+    -210,
+    66,
+    18
+  ],
+  "yaw": 90.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_twilight_captain.png",
+    "slim_arms": false,
+    "accessory_model": null,
+    "held_item_id": "weapon_paladin_iron_greatsword"
+  },
+  "dialogue_id": "dlg_npc_twilight_captain",
+  "services": [
+    "shop"
+  ],
+  "shop_items": [
+    {
+      "offer_id": "twi_pot",
+      "item_id": "consumable_hp_potion_minor",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 40,
+      "required_level": 1,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "twi_recall",
+      "item_id": "consumable_return_scroll",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 35,
+      "required_level": 1,
+      "daily_limit": 0
+    }
+  ]
+}

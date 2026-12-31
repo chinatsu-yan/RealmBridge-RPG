@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realmbridge:item/gem/gem_east_physical_t3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mob_ruin_skeleton",
+  "name_key": "realmbridge.mob.mob_ruin_skeleton.name",
+  "system": "western",
+  "tier": "normal",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_ruin_skeleton",
+  "element": "dark",
+  "base_level": 5,
+  "base_stats": {
+    "max_hp": 220,
+    "phys_atk": 26,
+    "magic_atk": 12,
+    "phys_def": 22,
+    "magic_def": 16,
+    "move_speed": 0.28,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 19.8,
+    "atk_per_level": 2.1,
+    "def_per_level": 1.5
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_heavy_cleave"
+  ],
+  "xp_reward": 46,
+  "loot_table_id": "loot_region1_normal"
+}

@@ -1,0 +1,30 @@
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+bannerFile="logo.png"
+logoBlur=false
+authors="RealmBridge RPG Team"
+description='''
+RealmBridge RPG (Dual-Realm ARPG) - Action-oriented Western Sword & Sorcery x Eastern Xuanhuan RPG mod for Minecraft 26.1.2 / NeoForge.
+
+Features real-time World-Tick action combat (3-hit combos, skills, I-frame dodge & stagger break), 6 base classes / 12 branches / 24 specializations, 51 custom 3D weapons with enhancement auras, 24 custom-animated mobs, 3 multi-phase Bosses (Alkas, Mingyan, Xuanxiao), 2 atmospheric instanced dungeons (Ashen Sanctum & Taixu Sword Tomb), 9 custom pixel-art NPCs, 37 quests, procedural OGG soundscapes, and regional ambient particles.
+
+100% native Minecraft 26.1.2 rendering with zero external library dependencies. Designed for zero-setup Singleplayer (with Esc-pause parity), LAN, and Dedicated Multiplayer servers.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

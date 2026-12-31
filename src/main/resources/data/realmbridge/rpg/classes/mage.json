@@ -1,0 +1,58 @@
+{
+  "id": "mage",
+  "layer": "archetype",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 1,
+  "parent_id": null,
+  "name_key": "realmbridge.class.mage.name",
+  "desc_key": "realmbridge.class.mage.desc",
+  "icon": "class_mage",
+  "allowed_armor_weights": [
+    "light"
+  ],
+  "branch_ids": [
+    "elementalist",
+    "cleric"
+  ],
+  "starter_weapon_id": "weapon_elementalist_apprentice_staff",
+  "starter_offhand_id": "offhand_elementalist_novice_grimoire",
+  "base_stats_lv1": {
+    "max_hp": 195,
+    "phys_atk": 10,
+    "magic_atk": 29,
+    "phys_def": 14,
+    "magic_def": 26,
+    "crit_rate": 0.08,
+    "crit_dmg": 1.5,
+    "haste": 0.03,
+    "cdr": 0.03,
+    "stagger_power": 1.0,
+    "move_speed": 1.0,
+    "max_stamina": 100,
+    "stamina_regen": 18
+  },
+  "growth_per_level": {
+    "max_hp": 48,
+    "phys_atk": 1.5,
+    "magic_atk": 7.2,
+    "phys_def": 3.2,
+    "magic_def": 6.0
+  },
+  "tier_milestone_bonuses": {
+    "lv10": {
+      "max_hp": 120,
+      "magic_atk": 24
+    },
+    "lv20": {
+      "max_hp": 220,
+      "magic_atk": 48,
+      "cdr": 0.04
+    },
+    "lv30": {
+      "max_hp": 310,
+      "magic_atk": 70,
+      "crit_rate": 0.05
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "dlg_npc_supply_merchant",
+  "npc_id": "npc_supply_merchant",
+  "entry_node_id": "greeting",
+  "nodes": {
+    "greeting": {
+      "speaker_key": "realmbridge.npc.npc_supply_merchant.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.greeting",
+      "options": [
+        {
+          "option_id": "opt_svc_shop",
+          "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.opt_svc_shop",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "shop"
+          }
+        },
+        {
+          "option_id": "opt_svc_flask_upgrade",
+          "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.opt_svc_flask_upgrade",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "flask_upgrade"
+          }
+        },
+        {
+          "option_id": "opt_lore",
+          "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.opt_lore",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "lore"
+          }
+        },
+        {
+          "option_id": "opt_bye",
+          "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.opt_bye",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    },
+    "lore": {
+      "speaker_key": "realmbridge.npc.npc_supply_merchant.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.lore",
+      "options": [
+        {
+          "option_id": "opt_back",
+          "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.opt_back",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "greeting"
+          }
+        },
+        {
+          "option_id": "opt_lore_close",
+          "text_key": "realmbridge.dialogue.dlg_npc_supply_merchant.opt_lore_close",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    }
+  }
+}

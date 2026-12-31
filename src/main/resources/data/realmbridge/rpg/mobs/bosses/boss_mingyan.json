@@ -1,0 +1,210 @@
+{
+  "id": "boss_mingyan",
+  "name_key": "realmbridge.boss.boss_mingyan.name",
+  "title_key": "realmbridge.boss.boss_mingyan.title",
+  "system": "hybrid",
+  "entity_model_id": "boss_mingyan",
+  "emissive_texture": "textures/entity/boss/boss_mingyan_emissive.png",
+  "hitbox_width": 2.4,
+  "hitbox_height": 4.4,
+  "uses_part_entities": true,
+  "part_sockets": [
+    "socket_head",
+    "socket_torso",
+    "socket_claw_r",
+    "socket_claw_l"
+  ],
+  "part_socket_configs": [
+    {
+      "socket": "socket_head",
+      "damage_mult": 1.2,
+      "radius": 1.1
+    },
+    {
+      "socket": "socket_torso",
+      "damage_mult": 1.0,
+      "radius": 1.6
+    },
+    {
+      "socket": "socket_claw_r",
+      "damage_mult": 1.0,
+      "radius": 1.0
+    },
+    {
+      "socket": "socket_claw_l",
+      "damage_mult": 1.0,
+      "radius": 1.0
+    }
+  ],
+  "encounter_type": "world_boss",
+  "dynamic_participant_scaling": true,
+  "difficulties": {
+    "world": {
+      "level": 20,
+      "base_stats": {
+        "max_hp": 19500,
+        "phys_atk": 155,
+        "magic_atk": 155,
+        "phys_def": 145,
+        "magic_def": 145,
+        "toughness": 600
+      },
+      "stagger_duration_ticks": 95,
+      "stagger_damage_mult": 1.35,
+      "loot_table_id": "loot_boss_mingyan_world"
+    }
+  },
+  "party_scaling": {
+    "1": {
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "toughness_mult": 1.0
+    },
+    "2": {
+      "hp_mult": 1.65,
+      "atk_mult": 1.05,
+      "toughness_mult": 1.35
+    },
+    "3": {
+      "hp_mult": 2.3,
+      "atk_mult": 1.1,
+      "toughness_mult": 1.7
+    },
+    "4": {
+      "hp_mult": 2.9,
+      "atk_mult": 1.15,
+      "toughness_mult": 2.0
+    }
+  },
+  "element_affinities": {
+    "weak_to": [
+      "light",
+      "physical"
+    ],
+    "resistant_to": [
+      "fire",
+      "dark"
+    ]
+  },
+  "animations": {
+    "idle": "idle",
+    "move": "walk",
+    "staggered": "staggered",
+    "death": "death",
+    "flame_slam": "flame_slam",
+    "magma_sweep": "magma_sweep",
+    "specter_ring": "specter_ring",
+    "soul_barrage": "soul_barrage",
+    "phase_shift": "phase_shift",
+    "rift_rampage": "rift_rampage"
+  },
+  "phases": [
+    {
+      "phase_id": "phase_1_dual_stance",
+      "trigger_hp_pct": 1.0,
+      "hard_only": false,
+      "transition_skill_id": null,
+      "skill_rotation": [
+        {
+          "skill_id": "boss_mingyan_flame_slam",
+          "weight": 28,
+          "cooldown_ticks": 120,
+          "min_range": 0.0,
+          "max_range": 8.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_mingyan_magma_sweep",
+          "weight": 24,
+          "cooldown_ticks": 110,
+          "min_range": 0.0,
+          "max_range": 8.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_mingyan_specter_ring",
+          "weight": 24,
+          "cooldown_ticks": 140,
+          "min_range": 0.0,
+          "max_range": 14.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_mingyan_soul_barrage",
+          "weight": 24,
+          "cooldown_ticks": 150,
+          "min_range": 4.0,
+          "max_range": 24.0,
+          "hard_only": false
+        }
+      ],
+      "mechanic": {
+        "id": "dual_stance_shift",
+        "prop_entity_id": null,
+        "shift_interval_ticks": 400,
+        "shift_skill_id": "boss_mingyan_phase_shift",
+        "stances": [
+          "stance_crimson_demon",
+          "stance_azure_specter"
+        ],
+        "solo_adaptation_rule": "dynamic_hp_scale_from_1p_baseline"
+      }
+    },
+    {
+      "phase_id": "phase_2_rift_rampage",
+      "trigger_hp_pct": 0.5,
+      "hard_only": false,
+      "transition_skill_id": "boss_mingyan_rift_rampage",
+      "skill_rotation": [
+        {
+          "skill_id": "boss_mingyan_rift_rampage",
+          "weight": 25,
+          "cooldown_ticks": 320,
+          "min_range": 0.0,
+          "max_range": 24.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_mingyan_flame_slam",
+          "weight": 25,
+          "cooldown_ticks": 110,
+          "min_range": 0.0,
+          "max_range": 8.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_mingyan_specter_ring",
+          "weight": 25,
+          "cooldown_ticks": 130,
+          "min_range": 0.0,
+          "max_range": 14.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_mingyan_soul_barrage",
+          "weight": 25,
+          "cooldown_ticks": 130,
+          "min_range": 3.0,
+          "max_range": 24.0,
+          "hard_only": false
+        }
+      ],
+      "mechanic": {
+        "id": "rift_rampage_split",
+        "prop_entity_id": null,
+        "count_by_party_size": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4
+        },
+        "polarity_colors": [
+          "crimson",
+          "azure"
+        ],
+        "solo_adaptation_rule": "match_overhead_color_half_or_perfect_dodge"
+      }
+    }
+  ],
+  "xp_reward": 2800
+}

@@ -1,0 +1,30 @@
+{
+  "id": "vajra",
+  "layer": "branch",
+  "system": "eastern",
+  "enabled_in_v1": false,
+  "unlock_level": 10,
+  "parent_id": "body_cultivator",
+  "name_key": "realmbridge.class.vajra.name",
+  "desc_key": "realmbridge.class.vajra.desc",
+  "icon": "class_vajra",
+  "role": "tank",
+  "primary_element": "light",
+  "allowed_weapon_types": [
+    "gauntlets"
+  ],
+  "allowed_offhand_types": [
+    "spear_tassel"
+  ],
+  "allowed_armor_weights": [
+    "heavy"
+  ],
+  "specialization_ids": [
+    "vajra_xuanwu",
+    "vajra_arhat"
+  ],
+  "resource": null,
+  "skills": null,
+  "stat_bonuses": {},
+  "solo_stance": null
+}

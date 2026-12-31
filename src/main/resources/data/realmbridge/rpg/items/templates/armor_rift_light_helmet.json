@@ -1,0 +1,43 @@
+{
+  "id": "armor_rift_light_helmet",
+  "category": "armor",
+  "slot": "helmet",
+  "system": "hybrid",
+  "name_key": "realmbridge.item.armor_rift_light_helmet.name",
+  "desc_key": "realmbridge.item.armor_rift_light_helmet.desc",
+  "item_model": "armor_rift_light_helmet",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "light",
+  "required_level": 20,
+  "item_level": 20,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 145,
+    "phys_def": 34,
+    "magic_def": 57
+  },
+  "affix_pool_tags": [
+    "armor",
+    "helmet",
+    "light"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 280,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

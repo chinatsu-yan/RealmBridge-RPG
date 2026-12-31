@@ -1,0 +1,90 @@
+{
+  "id": "alchemy_spirit_apothecary",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "alchemy_spirit",
+  "name_key": "realmbridge.class.alchemy_spirit_apothecary.name",
+  "desc_key": "realmbridge.class.alchemy_spirit_apothecary.desc",
+  "icon": "class_alchemy_spirit_apothecary",
+  "role": "healer",
+  "stat_bonuses": {
+    "magic_atk": 42,
+    "heal_power": 0.28,
+    "shield_power": 0.2,
+    "cdr": 0.1
+  },
+  "core_mechanic": {
+    "id": "apothecary_dual_bloom",
+    "name_key": "realmbridge.mechanic.apothecary_dual_bloom.name",
+    "desc_key": "realmbridge.mechanic.apothecary_dual_bloom.desc",
+    "trigger": "on_heal_cast",
+    "params": {
+      "hot_ticks": 80,
+      "solo_pillfire_mult": 1.4,
+      "solo_stagger": 16.0
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "alchemy_spirit_z_spring_bloom",
+      "damage_mult_add": 0.5,
+      "cooldown_ticks_delta": -15,
+      "stagger_add": 12.0
+    }
+  ],
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [
+      {
+        "from_stat": "heal_power",
+        "to_stat": "magic_atk",
+        "ratio": 135.0
+      }
+    ],
+    "flat_bonuses": {
+      "magic_atk": 40,
+      "fire_dmg": 0.24,
+      "nature_dmg": 0.22,
+      "stagger_power": 0.3
+    },
+    "taunt_aoe_damage_mult": 0.0,
+    "heal_to_damage_ratio": 1.4,
+    "perfect_dodge_stamina_bonus": 15,
+    "perfect_dodge_resource_bonus": 20
+  },
+  "talents": [
+    {
+      "id": "alchemy_spirit_apothecary_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.alchemy_spirit_apothecary_t1.name",
+      "desc_key": "realmbridge.talent.alchemy_spirit_apothecary_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "alchemy_spirit_apothecary_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.alchemy_spirit_apothecary_t2.name",
+      "desc_key": "realmbridge.talent.alchemy_spirit_apothecary_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "alchemy_spirit_apothecary_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.alchemy_spirit_apothecary_t3.name",
+      "desc_key": "realmbridge.talent.alchemy_spirit_apothecary_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

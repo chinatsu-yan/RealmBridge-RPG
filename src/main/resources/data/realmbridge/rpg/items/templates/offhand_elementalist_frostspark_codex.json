@@ -1,0 +1,43 @@
+{
+  "id": "offhand_elementalist_frostspark_codex",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "western",
+  "name_key": "realmbridge.item.offhand_elementalist_frostspark_codex.name",
+  "desc_key": "realmbridge.item.offhand_elementalist_frostspark_codex.desc",
+  "item_model": "offhand_elementalist_frostspark_codex",
+  "weapon_type": null,
+  "offhand_type": "grimoire",
+  "armor_weight": "none",
+  "required_level": 15,
+  "item_level": 15,
+  "required_branch": "elementalist",
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "magic_atk": 54,
+    "ice_dmg": 0.1,
+    "lightning_dmg": 0.1,
+    "cdr": 0.07
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 270,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

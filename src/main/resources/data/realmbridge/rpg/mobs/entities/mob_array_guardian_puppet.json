@@ -1,0 +1,41 @@
+{
+  "id": "mob_array_guardian_puppet",
+  "name_key": "realmbridge.mob.mob_array_guardian_puppet.name",
+  "system": "eastern",
+  "tier": "elite",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_array_guardian_puppet",
+  "element": "lightning",
+  "base_level": 25,
+  "base_stats": {
+    "max_hp": 4400,
+    "phys_atk": 142,
+    "magic_atk": 138,
+    "phys_def": 160,
+    "magic_def": 152,
+    "move_speed": 0.3,
+    "toughness": 420
+  },
+  "level_scaling": {
+    "hp_per_level": 396.0,
+    "atk_per_level": 11.4,
+    "def_per_level": 11.2
+  },
+  "ai_profile": "elite_bruiser",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [
+    "elite_thunder_ring",
+    "elite_bastion"
+  ],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_sword_wave",
+    "mob_skill_talisman_seal"
+  ],
+  "xp_reward": 1200,
+  "loot_table_id": "loot_dungeon_taixu_elite"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vfx_elite_thunder_ring",
+  "system": "western",
+  "element": "lightning",
+  "priority": 2,
+  "duration_ticks": 26,
+  "palette": {
+    "primary": "#818CF8",
+    "secondary": "#38BDF8"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:lightning_arc",
+      "count": 22,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 26,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_ring.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  }
+}

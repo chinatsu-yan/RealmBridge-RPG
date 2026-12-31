@@ -1,0 +1,39 @@
+{
+  "length": 0.8,
+  "loop": true,
+  "animations": [
+    {
+      "bone": "sword_body",
+      "target": "minecraft:rotation",
+      "keyframes": [
+        {
+          "timestamp": 0.0,
+          "target": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "interpolation": "minecraft:linear"
+        },
+        {
+          "timestamp": 0.4,
+          "target": [
+            -0.0,
+            -0.0,
+            180.0
+          ],
+          "interpolation": "minecraft:linear"
+        },
+        {
+          "timestamp": 0.8,
+          "target": [
+            -0.0,
+            -0.0,
+            360.0
+          ],
+          "interpolation": "minecraft:linear"
+        }
+      ]
+    }
+  ]
+}

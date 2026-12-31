@@ -1,0 +1,70 @@
+{
+  "id": "elementalist_pyromancer",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "elementalist",
+  "name_key": "realmbridge.class.elementalist_pyromancer.name",
+  "desc_key": "realmbridge.class.elementalist_pyromancer.desc",
+  "icon": "class_elementalist_pyromancer",
+  "role": "magic_dps",
+  "stat_bonuses": {
+    "magic_atk": 62,
+    "fire_dmg": 0.24,
+    "crit_rate": 0.08,
+    "crit_dmg": 0.18
+  },
+  "core_mechanic": {
+    "id": "pyro_ignition",
+    "name_key": "realmbridge.mechanic.pyro_ignition.name",
+    "desc_key": "realmbridge.mechanic.pyro_ignition.desc",
+    "trigger": "on_crit",
+    "params": {
+      "max_stacks": 3,
+      "detonate_mult": 1.2,
+      "burn_duration_ticks": 100
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "elementalist_z_pyroblast",
+      "damage_mult_add": 0.55,
+      "cooldown_ticks_delta": -15,
+      "stagger_add": 8.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "elementalist_pyromancer_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.elementalist_pyromancer_t1.name",
+      "desc_key": "realmbridge.talent.elementalist_pyromancer_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "elementalist_pyromancer_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.elementalist_pyromancer_t2.name",
+      "desc_key": "realmbridge.talent.elementalist_pyromancer_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "elementalist_pyromancer_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.elementalist_pyromancer_t3.name",
+      "desc_key": "realmbridge.talent.elementalist_pyromancer_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

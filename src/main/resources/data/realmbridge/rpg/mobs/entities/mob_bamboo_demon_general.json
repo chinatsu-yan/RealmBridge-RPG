@@ -1,0 +1,38 @@
+{
+  "id": "mob_bamboo_demon_general",
+  "name_key": "realmbridge.mob.mob_bamboo_demon_general.name",
+  "system": "eastern",
+  "tier": "elite",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_bamboo_demon_general",
+  "element": "dark",
+  "base_level": 19,
+  "base_stats": {
+    "max_hp": 2450,
+    "phys_atk": 96,
+    "magic_atk": 65,
+    "phys_def": 98,
+    "magic_def": 86,
+    "move_speed": 0.33,
+    "toughness": 300
+  },
+  "level_scaling": {
+    "hp_per_level": 220.5,
+    "atk_per_level": 7.7,
+    "def_per_level": 6.9
+  },
+  "ai_profile": "elite_bruiser",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 1,
+    "max": 2
+  },
+  "skill_ids": [
+    "mob_skill_sword_wave",
+    "mob_skill_heavy_cleave"
+  ],
+  "xp_reward": 540,
+  "loot_table_id": "loot_region2_elite"
+}

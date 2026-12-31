@@ -1,0 +1,35 @@
+{
+  "id": "vfx_boss_alkas_meteor_rain",
+  "system": "western",
+  "element": "fire",
+  "priority": 0,
+  "duration_ticks": 42,
+  "palette": {
+    "primary": "#FF6418",
+    "secondary": "#FFE27A"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "burst",
+      "particle": "realmbridge:black_flame_spark",
+      "count": 44,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 42,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.45,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_track.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  }
+}

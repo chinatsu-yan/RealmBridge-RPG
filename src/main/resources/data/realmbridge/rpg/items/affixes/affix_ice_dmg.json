@@ -1,0 +1,62 @@
+{
+  "id": "affix_ice_dmg",
+  "name_key": "realmbridge.affix.affix_ice_dmg.name",
+  "stat_key": "ice_dmg",
+  "operation": "flat",
+  "allowed_slots": [
+    "mainhand",
+    "offhand",
+    "ring",
+    "necklace",
+    "relic"
+  ],
+  "slot_weights": {
+    "mainhand": 120,
+    "offhand": 120,
+    "ring": 80,
+    "necklace": 80,
+    "relic": 80
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "min_ilvl": 1,
+      "max_ilvl": 6,
+      "weight": 100,
+      "min_value": 0.02,
+      "max_value": 0.029
+    },
+    {
+      "tier": 2,
+      "min_ilvl": 7,
+      "max_ilvl": 12,
+      "weight": 90,
+      "min_value": 0.04,
+      "max_value": 0.058
+    },
+    {
+      "tier": 3,
+      "min_ilvl": 13,
+      "max_ilvl": 18,
+      "weight": 80,
+      "min_value": 0.06,
+      "max_value": 0.087
+    },
+    {
+      "tier": 4,
+      "min_ilvl": 19,
+      "max_ilvl": 24,
+      "weight": 65,
+      "min_value": 0.09,
+      "max_value": 0.1305
+    },
+    {
+      "tier": 5,
+      "min_ilvl": 25,
+      "max_ilvl": 30,
+      "weight": 45,
+      "min_value": 0.12,
+      "max_value": 0.174
+    }
+  ]
+}

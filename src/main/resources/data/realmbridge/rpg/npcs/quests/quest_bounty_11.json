@@ -1,0 +1,49 @@
+{
+  "id": "quest_bounty_11",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_11.name",
+  "desc_key": "realmbridge.quest.quest_bounty_11.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_11.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 20,
+  "max_level": 30,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_11_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "boss_mingyan",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_bounty_11.obj_1",
+      "waypoint": [
+        0,
+        66,
+        -480
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 3200,
+    "gold": 2100,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t3",
+        "count": 6
+      },
+      {
+        "item_id": "mat_affix_lock_seal",
+        "count": 1
+      },
+      {
+        "item_id": "token_taixu_token",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "set_radiant_vow",
+  "name_key": "realmbridge.set.set_radiant_vow.name",
+  "desc_key": "realmbridge.set.set_radiant_vow.desc",
+  "system": "western",
+  "piece_template_ids": [
+    "armor_radiant_helmet",
+    "armor_radiant_chestplate",
+    "armor_radiant_leggings",
+    "armor_radiant_boots"
+  ],
+  "bonuses": [
+    {
+      "required_pieces": 2,
+      "desc_key": "realmbridge.set.set_radiant_vow.bonus_2",
+      "stats": {
+        "max_hp": 360,
+        "phys_def": 55
+      },
+      "proc_effect": null
+    },
+    {
+      "required_pieces": 4,
+      "desc_key": "realmbridge.set.set_radiant_vow.bonus_4",
+      "stats": {
+        "shield_power": 0.12
+      },
+      "proc_effect": {
+        "id": "radiant_vow_4pc",
+        "trigger": "on_ultimate",
+        "cooldown_ticks": 160,
+        "params": {
+          "shield_pct": 0.15,
+          "stagger_bonus": 0.15,
+          "duration_ticks": 160
+        }
+      }
+    }
+  ]
+}

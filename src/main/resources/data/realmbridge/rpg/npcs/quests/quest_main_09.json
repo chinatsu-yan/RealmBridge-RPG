@@ -1,0 +1,71 @@
+{
+  "id": "quest_main_09",
+  "quest_type": "main",
+  "chapter": 9,
+  "name_key": "realmbridge.quest.quest_main_09.name",
+  "desc_key": "realmbridge.quest.quest_main_09.desc",
+  "summary_key": "realmbridge.quest.quest_main_09.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_qinglan_hermit",
+  "turn_in_npc_id": "npc_qinglan_hermit",
+  "required_level": 13,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_08"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_09_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_rogue_talisman_puppet",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_main_09.obj_1",
+      "waypoint": [
+        410,
+        69,
+        -55
+      ]
+    },
+    {
+      "objective_id": "quest_main_09_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_fallen_cultivator",
+      "required_count": 4,
+      "desc_key": "realmbridge.quest.quest_main_09.obj_2",
+      "waypoint": [
+        410,
+        69,
+        -55
+      ]
+    },
+    {
+      "objective_id": "quest_main_09_obj_3",
+      "type": "COLLECT_ITEM",
+      "target_id": "quest_bamboo_talisman_shard",
+      "required_count": 5,
+      "desc_key": "realmbridge.quest.quest_main_09.obj_3",
+      "waypoint": [
+        410,
+        69,
+        -55
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 1450,
+    "gold": 820,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 8
+      },
+      {
+        "item_id": "gem_east_lightning_t2",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

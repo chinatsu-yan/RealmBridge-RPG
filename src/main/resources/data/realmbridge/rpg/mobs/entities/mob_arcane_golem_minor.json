@@ -1,0 +1,38 @@
+{
+  "id": "mob_arcane_golem_minor",
+  "name_key": "realmbridge.mob.mob_arcane_golem_minor.name",
+  "system": "western",
+  "tier": "veteran",
+  "model_archetype": "floating_construct",
+  "entity_model_id": "mob_arcane_golem_minor",
+  "element": "fire",
+  "base_level": 8,
+  "base_stats": {
+    "max_hp": 460,
+    "phys_atk": 34,
+    "magic_atk": 38,
+    "phys_def": 38,
+    "magic_def": 34,
+    "move_speed": 0.24,
+    "toughness": 90
+  },
+  "level_scaling": {
+    "hp_per_level": 41.4,
+    "atk_per_level": 3.0,
+    "def_per_level": 2.7
+  },
+  "ai_profile": "caster",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_fire_bolt",
+    "mob_skill_heavy_cleave"
+  ],
+  "xp_reward": 95,
+  "loot_table_id": "loot_region1_veteran"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "marksman",
+  "layer": "branch",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 10,
+  "parent_id": "ranger",
+  "name_key": "realmbridge.class.marksman.name",
+  "desc_key": "realmbridge.class.marksman.desc",
+  "icon": "class_marksman",
+  "role": "ranged_dps",
+  "primary_element": "physical",
+  "allowed_weapon_types": [
+    "longbow"
+  ],
+  "allowed_offhand_types": [
+    "quiver"
+  ],
+  "allowed_armor_weights": [
+    "medium"
+  ],
+  "specialization_ids": [
+    "marksman_windrunner",
+    "marksman_sniper"
+  ],
+  "resource": {
+    "id": "focus",
+    "name_key": "realmbridge.resource.focus.name",
+    "color_hex": "#A3E635",
+    "max_value": 100,
+    "initial_value": 100,
+    "regen_per_sec_combat": 7.0,
+    "regen_per_sec_idle": 15.0,
+    "decay_delay_ticks": 0,
+    "gain_on_basic_hit": [
+      7,
+      9,
+      16
+    ],
+    "gain_on_perfect_dodge": 25
+  },
+  "skills": {
+    "basic_combo": [
+      "marksman_basic_1",
+      "marksman_basic_2",
+      "marksman_basic_3"
+    ],
+    "slot_z": "marksman_z_gale_volley",
+    "slot_x": "marksman_x_piercing_snipe",
+    "slot_c": "marksman_c_vault_shot",
+    "slot_v": "marksman_v_hunter_mark",
+    "slot_r": "marksman_r_starfall_rain"
+  },
+  "stat_bonuses": {
+    "phys_atk": 34,
+    "crit_rate": 0.08,
+    "crit_dmg": 0.12,
+    "move_speed": 0.05
+  },
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [],
+    "flat_bonuses": {
+      "move_speed": 0.05,
+      "stagger_power": 0.1
+    },
+    "taunt_aoe_damage_mult": 0.0,
+    "heal_to_damage_ratio": 0.0,
+    "perfect_dodge_stamina_bonus": 12,
+    "perfect_dodge_resource_bonus": 15
+  }
+}

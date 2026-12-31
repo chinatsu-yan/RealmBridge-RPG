@@ -1,0 +1,38 @@
+{
+  "id": "mob_hellflame_knight",
+  "name_key": "realmbridge.mob.mob_hellflame_knight.name",
+  "system": "western",
+  "tier": "veteran",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_hellflame_knight",
+  "element": "fire",
+  "base_level": 22,
+  "base_stats": {
+    "max_hp": 1850,
+    "phys_atk": 112,
+    "magic_atk": 72,
+    "phys_def": 128,
+    "magic_def": 98,
+    "move_speed": 0.29,
+    "toughness": 230
+  },
+  "level_scaling": {
+    "hp_per_level": 166.5,
+    "atk_per_level": 9.0,
+    "def_per_level": 9.0
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_heavy_cleave",
+    "mob_skill_fire_bolt"
+  ],
+  "xp_reward": 420,
+  "loot_table_id": "loot_region3_veteran"
+}

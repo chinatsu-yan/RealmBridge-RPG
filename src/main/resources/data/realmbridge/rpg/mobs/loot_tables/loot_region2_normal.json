@@ -1,0 +1,144 @@
+{
+  "id": "loot_region2_normal",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 25,
+    "max": 48
+  },
+  "guaranteed_drops": [],
+  "rolls": [
+    {
+      "pool_id": "mats",
+      "rolls": 1,
+      "chance": 0.4,
+      "entries": [
+        {
+          "item_id": "mat_enhance_stone_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 2,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "consumable_qi_elixir_minor",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 2,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "gems",
+      "rolls": 1,
+      "chance": 0.2,
+      "entries": [
+        {
+          "item_id": "gem_east_fire_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_ice_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_lightning_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_nature_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_light_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_dark_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_physical_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 30,
+            "uncommon": 55,
+            "rare": 15,
+            "epic": 0,
+            "legendary": 0
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": null
+}

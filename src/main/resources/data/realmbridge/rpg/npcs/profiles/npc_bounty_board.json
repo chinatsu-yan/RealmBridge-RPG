@@ -1,0 +1,25 @@
+{
+  "id": "npc_bounty_board",
+  "name_key": "realmbridge.npc.npc_bounty_board.name",
+  "title_key": "realmbridge.npc.npc_bounty_board.title",
+  "system": "hybrid",
+  "role": "bounty_board",
+  "region_id": "city_xinglan",
+  "pos": [
+    0,
+    64,
+    24
+  ],
+  "yaw": 0.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_bounty_board.png",
+    "slim_arms": false,
+    "accessory_model": null,
+    "held_item_id": null
+  },
+  "dialogue_id": "dlg_npc_bounty_board",
+  "services": [
+    "bounty_board"
+  ],
+  "shop_items": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "boss_xuanxiao_wanjian",
+  "owner_type": "boss",
+  "branch_id": null,
+  "slot_type": "boss_skill",
+  "unlock_level": 30,
+  "name_key": "realmbridge.skill.boss_xuanxiao_wanjian.name",
+  "desc_key": "realmbridge.skill.boss_xuanxiao_wanjian.desc",
+  "icon": "skill_blade_duelist_r",
+  "system": "eastern",
+  "element": "physical",
+  "damage_type": "magical",
+  "cast_type": "channel",
+  "windup_ticks": 160,
+  "active_ticks": 16,
+  "recovery_ticks": 10,
+  "dodge_cancelable": false,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 600,
+  "stamina_cost": 0,
+  "resource_cost": 0,
+  "resource_gain": 0,
+  "damage_multiplier": 3.6,
+  "heal_multiplier": 0.0,
+  "hit_count": 4,
+  "stagger_damage": 0.0,
+  "grants_super_armor": false,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "circle",
+    "range": 18.0,
+    "radius": 18.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 12
+  },
+  "telegraph": {
+    "shape": "circle",
+    "duration_ticks": 160,
+    "lock_ticks_before_end": 0,
+    "danger_level": "lethal",
+    "style": "eastern_bagua"
+  },
+  "effects": [
+    {
+      "type": "interruptible_stagger_check",
+      "success_stagger_ticks": 120
+    }
+  ],
+  "vfx_id": "vfx_boss_xuanxiao_wanjian",
+  "sound_id": "realmbridge:boss.xuanxiao_wanjian",
+  "animation_id": "phase3_wanjian"
+}

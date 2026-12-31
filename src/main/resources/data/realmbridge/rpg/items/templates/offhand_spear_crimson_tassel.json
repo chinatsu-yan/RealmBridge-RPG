@@ -1,0 +1,37 @@
+{
+  "id": "offhand_spear_crimson_tassel",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.offhand_spear_crimson_tassel.name",
+  "desc_key": "realmbridge.item.offhand_spear_crimson_tassel.desc",
+  "item_model": "offhand_spear_crimson_tassel",
+  "weapon_type": null,
+  "offhand_type": "spear_tassel",
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "spear_martial",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_atk": 12,
+    "stagger_power": 0.06,
+    "phys_def": 12
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

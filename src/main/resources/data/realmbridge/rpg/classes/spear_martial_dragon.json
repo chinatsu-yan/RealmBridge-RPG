@@ -1,0 +1,72 @@
+{
+  "id": "spear_martial_dragon",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "spear_martial",
+  "name_key": "realmbridge.class.spear_martial_dragon.name",
+  "desc_key": "realmbridge.class.spear_martial_dragon.desc",
+  "icon": "class_spear_martial_dragon",
+  "role": "melee_dps",
+  "stat_bonuses": {
+    "phys_atk": 54,
+    "haste": 0.1,
+    "move_speed": 0.08,
+    "phys_pen": 38,
+    "stagger_power": 0.16
+  },
+  "core_mechanic": {
+    "id": "dragon_pierce_chain",
+    "name_key": "realmbridge.mechanic.dragon_pierce_chain.name",
+    "desc_key": "realmbridge.mechanic.dragon_pierce_chain.desc",
+    "trigger": "on_skill_hit",
+    "params": {
+      "skill": "spear_martial_z_dragon_charge",
+      "cdr_refund_pct": 0.3,
+      "pen_bonus": 35,
+      "duration_ticks": 60
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "spear_martial_z_dragon_charge",
+      "damage_mult_add": 0.45,
+      "cooldown_ticks_delta": -15,
+      "stagger_add": 12.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "spear_martial_dragon_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.spear_martial_dragon_t1.name",
+      "desc_key": "realmbridge.talent.spear_martial_dragon_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "spear_martial_dragon_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.spear_martial_dragon_t2.name",
+      "desc_key": "realmbridge.talent.spear_martial_dragon_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "spear_martial_dragon_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.spear_martial_dragon_t3.name",
+      "desc_key": "realmbridge.talent.spear_martial_dragon_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

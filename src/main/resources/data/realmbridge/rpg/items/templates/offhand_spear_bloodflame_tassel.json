@@ -1,0 +1,53 @@
+{
+  "id": "offhand_spear_bloodflame_tassel",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.offhand_spear_bloodflame_tassel.name",
+  "desc_key": "realmbridge.item.offhand_spear_bloodflame_tassel.desc",
+  "item_model": "offhand_spear_bloodflame_tassel",
+  "weapon_type": null,
+  "offhand_type": "spear_tassel",
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "spear_martial",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 96,
+    "lifesteal": 0.07,
+    "phys_def": 65,
+    "haste": 0.1
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "bloodflame_tassel_proc",
+    "name_key": "realmbridge.effect.bloodflame_tassel_proc.name",
+    "desc_key": "realmbridge.effect.bloodflame_tassel_proc.desc",
+    "trigger": "on_low_hp",
+    "cooldown_ticks": 500,
+    "params": {
+      "hp_threshold": 0.4,
+      "shield_pct": 0.22
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

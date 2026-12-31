@@ -1,0 +1,38 @@
+{
+  "id": "mob_rift_void_construct",
+  "name_key": "realmbridge.mob.mob_rift_void_construct.name",
+  "system": "hybrid",
+  "tier": "veteran",
+  "model_archetype": "floating_construct",
+  "entity_model_id": "mob_rift_void_construct",
+  "element": "lightning",
+  "base_level": 26,
+  "base_stats": {
+    "max_hp": 2300,
+    "phys_atk": 92,
+    "magic_atk": 134,
+    "phys_def": 124,
+    "magic_def": 138,
+    "move_speed": 0.26,
+    "toughness": 260
+  },
+  "level_scaling": {
+    "hp_per_level": 207.0,
+    "atk_per_level": 10.7,
+    "def_per_level": 8.7
+  },
+  "ai_profile": "caster",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_talisman_seal",
+    "mob_skill_rift_slam"
+  ],
+  "xp_reward": 530,
+  "loot_table_id": "loot_region3_veteran"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "quest_main_12",
+  "quest_type": "main",
+  "chapter": 12,
+  "name_key": "realmbridge.quest.quest_main_12.name",
+  "desc_key": "realmbridge.quest.quest_main_12.desc",
+  "summary_key": "realmbridge.quest.quest_main_12.summary",
+  "region_id": "city_xinglan",
+  "giver_npc_id": "npc_western_mentor",
+  "turn_in_npc_id": "npc_eastern_mentor",
+  "required_level": 20,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_11"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_12_obj_1",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "unlock_specialization",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_12.obj_1",
+      "waypoint": [
+        28,
+        64,
+        12
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 3000,
+    "gold": 1600,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t3",
+        "count": 5
+      },
+      {
+        "item_id": "mat_affix_lock_seal",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

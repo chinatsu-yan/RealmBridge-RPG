@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realmbridge:item/accessory/acc_rift_yinyang_necklace"
+  }
+}

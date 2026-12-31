@@ -1,0 +1,37 @@
+{
+  "id": "mob_flame_imp_servant",
+  "name_key": "realmbridge.mob.mob_flame_imp_servant.name",
+  "system": "western",
+  "tier": "normal",
+  "model_archetype": "small_agile",
+  "entity_model_id": "mob_flame_imp_servant",
+  "element": "fire",
+  "base_level": 15,
+  "base_stats": {
+    "max_hp": 520,
+    "phys_atk": 40,
+    "magic_atk": 56,
+    "phys_def": 42,
+    "magic_def": 48,
+    "move_speed": 0.35,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 46.8,
+    "atk_per_level": 4.5,
+    "def_per_level": 2.9
+  },
+  "ai_profile": "caster",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_fire_bolt"
+  ],
+  "xp_reward": 120,
+  "loot_table_id": "loot_dungeon_ashen_mob"
+}

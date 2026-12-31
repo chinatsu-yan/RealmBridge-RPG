@@ -1,0 +1,58 @@
+{
+  "id": "paladin_x_aegis_bash",
+  "owner_type": "player",
+  "branch_id": "paladin",
+  "slot_type": "active_x",
+  "unlock_level": 1,
+  "name_key": "realmbridge.skill.paladin_x_aegis_bash.name",
+  "desc_key": "realmbridge.skill.paladin_x_aegis_bash.desc",
+  "icon": "skill_paladin_x",
+  "system": "western",
+  "element": "light",
+  "damage_type": "physical",
+  "cast_type": "windup",
+  "windup_ticks": 5,
+  "active_ticks": 5,
+  "recovery_ticks": 7,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 140,
+  "stamina_cost": 10,
+  "resource_cost": 0,
+  "resource_gain": 15,
+  "damage_multiplier": 1.75,
+  "heal_multiplier": 0.0,
+  "hit_count": 1,
+  "stagger_damage": 48.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 3.0,
+  "hitbox": {
+    "shape": "circle",
+    "range": 4.0,
+    "radius": 4.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 8
+  },
+  "telegraph": null,
+  "effects": [
+    {
+      "type": "taunt",
+      "duration_ticks": 120,
+      "target": "enemy"
+    },
+    {
+      "type": "shield",
+      "value": 0.14,
+      "duration_ticks": 100,
+      "target": "self"
+    }
+  ],
+  "vfx_id": "vfx_paladin_aegis_bash",
+  "sound_id": "realmbridge:skill.shield_bash",
+  "animation_id": "skill_x"
+}

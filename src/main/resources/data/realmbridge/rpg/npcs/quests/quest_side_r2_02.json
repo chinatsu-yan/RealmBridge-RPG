@@ -1,0 +1,59 @@
+{
+  "id": "quest_side_r2_02",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r2_02.name",
+  "desc_key": "realmbridge.quest.quest_side_r2_02.desc",
+  "summary_key": "realmbridge.quest.quest_side_r2_02.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_qinglan_hermit",
+  "turn_in_npc_id": "npc_qinglan_hermit",
+  "required_level": 16,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_side_r2_01"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r2_02_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_fallen_cultivator",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_side_r2_02.obj_1",
+      "waypoint": [
+        410,
+        69,
+        -55
+      ]
+    },
+    {
+      "objective_id": "quest_side_r2_02_obj_2",
+      "type": "COLLECT_ITEM",
+      "target_id": "quest_bamboo_talisman_shard",
+      "required_count": 4,
+      "desc_key": "realmbridge.quest.quest_side_r2_02.obj_2",
+      "waypoint": [
+        410,
+        69,
+        -55
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 1950,
+    "gold": 1100,
+    "items": [
+      {
+        "item_id": "relic_spirit_gourd",
+        "count": 1
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

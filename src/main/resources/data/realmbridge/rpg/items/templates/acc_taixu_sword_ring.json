@@ -1,0 +1,43 @@
+{
+  "id": "acc_taixu_sword_ring",
+  "category": "accessory",
+  "slot": "ring",
+  "system": "eastern",
+  "name_key": "realmbridge.item.acc_taixu_sword_ring.name",
+  "desc_key": "realmbridge.item.acc_taixu_sword_ring.desc",
+  "item_model": "acc_taixu_sword_ring",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": null,
+  "base_rarity": "legendary",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_atk": 54,
+    "crit_rate": 0.09,
+    "crit_dmg": 0.18,
+    "phys_pen": 32
+  },
+  "affix_pool_tags": [
+    "accessory",
+    "ring"
+  ],
+  "set_id": "set_celestial_jade",
+  "unique_effect": null,
+  "sell_price_gold": 448,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

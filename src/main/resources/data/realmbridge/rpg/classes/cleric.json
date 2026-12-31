@@ -1,0 +1,30 @@
+{
+  "id": "cleric",
+  "layer": "branch",
+  "system": "western",
+  "enabled_in_v1": false,
+  "unlock_level": 10,
+  "parent_id": "mage",
+  "name_key": "realmbridge.class.cleric.name",
+  "desc_key": "realmbridge.class.cleric.desc",
+  "icon": "class_cleric",
+  "role": "healer",
+  "primary_element": "light",
+  "allowed_weapon_types": [
+    "scepter"
+  ],
+  "allowed_offhand_types": [
+    "grimoire"
+  ],
+  "allowed_armor_weights": [
+    "light"
+  ],
+  "specialization_ids": [
+    "cleric_grace",
+    "cleric_discipline"
+  ],
+  "resource": null,
+  "skills": null,
+  "stat_bonuses": {},
+  "solo_stance": null
+}

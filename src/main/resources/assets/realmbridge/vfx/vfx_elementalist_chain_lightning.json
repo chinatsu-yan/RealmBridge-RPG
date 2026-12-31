@@ -1,0 +1,33 @@
+{
+  "id": "vfx_elementalist_chain_lightning",
+  "system": "western",
+  "element": "lightning",
+  "priority": 1,
+  "duration_ticks": 16,
+  "palette": {
+    "primary": "#818CF8",
+    "secondary": "#E0E7FF"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "line",
+      "particle": "realmbridge:lightning_arc",
+      "count": 20,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 16,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.18,
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/sword_qi_trail.png",
+    "width": 0.85,
+    "duration_ticks": 16
+  }
+}

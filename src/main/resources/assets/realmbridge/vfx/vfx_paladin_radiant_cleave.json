@@ -1,0 +1,42 @@
+{
+  "id": "vfx_paladin_radiant_cleave",
+  "system": "western",
+  "element": "light",
+  "priority": 1,
+  "duration_ticks": 14,
+  "palette": {
+    "primary": "#F4D584",
+    "secondary": "#FF6418"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "cone",
+      "particle": "realmbridge:holy_starburst",
+      "count": 18,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 14,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.22,
+  "slash_arc": {
+    "texture": "realmbridge:textures/vfx/slash/slash_west_holy.png",
+    "dual_layer_anti_washout": true,
+    "arc_degrees": 135.0,
+    "radius": 3.2,
+    "duration_ticks": 14
+  },
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_cone.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "elite_thunder_ring",
+  "name_key": "realmbridge.mob_affix.elite_thunder_ring.name",
+  "desc_key": "realmbridge.mob_affix.elite_thunder_ring.desc",
+  "flavor": "universal",
+  "element": "lightning",
+  "color_hex": "#818CF8",
+  "trigger_type": "periodic",
+  "interval_ticks": 180,
+  "hp_threshold": null,
+  "telegraph": {
+    "shape": "ring",
+    "duration_ticks": 28,
+    "lock_ticks_before_end": 0,
+    "danger_level": "high",
+    "style": "western_rune"
+  },
+  "vfx_id": "vfx_elite_thunder_ring",
+  "params": {
+    "inner_radius": 2.8,
+    "outer_radius": 7.5,
+    "dmg_mult": 1.35
+  }
+}

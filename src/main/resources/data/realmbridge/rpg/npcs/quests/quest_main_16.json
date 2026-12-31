@@ -1,0 +1,52 @@
+{
+  "id": "quest_main_16",
+  "quest_type": "main",
+  "chapter": 16,
+  "name_key": "realmbridge.quest.quest_main_16.name",
+  "desc_key": "realmbridge.quest.quest_main_16.desc",
+  "summary_key": "realmbridge.quest.quest_main_16.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_dungeon_quartermaster",
+  "turn_in_npc_id": "npc_dungeon_quartermaster",
+  "required_level": 28,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_15"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_16_obj_1",
+      "type": "COMPLETE_DUNGEON",
+      "target_id": "taixu_sword_tomb",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_16.obj_1",
+      "waypoint": [
+        140,
+        76,
+        -692
+      ],
+      "difficulty": "hard"
+    }
+  ],
+  "rewards": {
+    "xp": 9000,
+    "gold": 5000,
+    "items": [
+      {
+        "item_id": "blueprint_legendary_weapon",
+        "count": 1
+      },
+      {
+        "item_id": "token_taixu_token",
+        "count": 12
+      },
+      {
+        "item_id": "mat_affix_lock_seal",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

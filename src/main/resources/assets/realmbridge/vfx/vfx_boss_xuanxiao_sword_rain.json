@@ -1,0 +1,40 @@
+{
+  "id": "vfx_boss_xuanxiao_sword_rain",
+  "system": "eastern",
+  "element": "ice",
+  "priority": 0,
+  "duration_ticks": 44,
+  "palette": {
+    "primary": "#67E8F9",
+    "secondary": "#14B8A6"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:azure_lotus_petal",
+      "count": 48,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 44,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.4,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_track.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/loot_beam.png",
+    "width": 0.85,
+    "duration_ticks": 44
+  }
+}

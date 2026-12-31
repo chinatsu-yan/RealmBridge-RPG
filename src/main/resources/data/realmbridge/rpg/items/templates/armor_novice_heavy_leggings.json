@@ -1,0 +1,38 @@
+{
+  "id": "armor_novice_heavy_leggings",
+  "category": "armor",
+  "slot": "leggings",
+  "system": "universal",
+  "name_key": "realmbridge.item.armor_novice_heavy_leggings.name",
+  "desc_key": "realmbridge.item.armor_novice_heavy_leggings.desc",
+  "item_model": "armor_novice_heavy_leggings",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "heavy",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": null,
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 52,
+    "phys_def": 17,
+    "magic_def": 12
+  },
+  "affix_pool_tags": [
+    "armor",
+    "leggings",
+    "heavy"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 14,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

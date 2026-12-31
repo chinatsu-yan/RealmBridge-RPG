@@ -1,0 +1,58 @@
+{
+  "id": "warrior",
+  "layer": "archetype",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 1,
+  "parent_id": null,
+  "name_key": "realmbridge.class.warrior.name",
+  "desc_key": "realmbridge.class.warrior.desc",
+  "icon": "class_warrior",
+  "allowed_armor_weights": [
+    "heavy"
+  ],
+  "branch_ids": [
+    "paladin",
+    "berserker"
+  ],
+  "starter_weapon_id": "weapon_paladin_iron_greatsword",
+  "starter_offhand_id": "offhand_paladin_kite_shield",
+  "base_stats_lv1": {
+    "max_hp": 260,
+    "phys_atk": 24,
+    "magic_atk": 10,
+    "phys_def": 28,
+    "magic_def": 22,
+    "crit_rate": 0.06,
+    "crit_dmg": 1.5,
+    "haste": 0.0,
+    "cdr": 0.0,
+    "stagger_power": 1.1,
+    "move_speed": 1.0,
+    "max_stamina": 100,
+    "stamina_regen": 18
+  },
+  "growth_per_level": {
+    "max_hp": 72,
+    "phys_atk": 5.5,
+    "magic_atk": 2.0,
+    "phys_def": 6.5,
+    "magic_def": 5.0
+  },
+  "tier_milestone_bonuses": {
+    "lv10": {
+      "max_hp": 180,
+      "phys_def": 25
+    },
+    "lv20": {
+      "max_hp": 320,
+      "phys_atk": 28,
+      "phys_def": 45
+    },
+    "lv30": {
+      "max_hp": 450,
+      "phys_atk": 40,
+      "magic_def": 45
+    }
+  }
+}

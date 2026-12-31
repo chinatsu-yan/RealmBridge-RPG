@@ -1,0 +1,19 @@
+{
+  "id": "gem_east_light_t1",
+  "name_key": "realmbridge.gem.gem_east_light_t1.name",
+  "desc_key": "realmbridge.gem.gem_east_light_t1.desc",
+  "item_model": "gem_east_light_t1",
+  "system": "eastern",
+  "element": "light",
+  "tier": 1,
+  "rarity": "common",
+  "stats": {
+    "light_dmg": 0.025,
+    "phys_def": 14,
+    "magic_def": 14
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 200,
+  "upgrade_result_id": "gem_east_light_t2",
+  "unsocket_cost_gold": 0
+}

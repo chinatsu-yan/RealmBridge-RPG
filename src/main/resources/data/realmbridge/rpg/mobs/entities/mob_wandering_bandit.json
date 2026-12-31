@@ -1,0 +1,37 @@
+{
+  "id": "mob_wandering_bandit",
+  "name_key": "realmbridge.mob.mob_wandering_bandit.name",
+  "system": "eastern",
+  "tier": "normal",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_wandering_bandit",
+  "element": "physical",
+  "base_level": 6,
+  "base_stats": {
+    "max_hp": 240,
+    "phys_atk": 28,
+    "magic_atk": 14,
+    "phys_def": 20,
+    "magic_def": 18,
+    "move_speed": 0.33,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 21.6,
+    "atk_per_level": 2.2,
+    "def_per_level": 1.4
+  },
+  "ai_profile": "ranged_kite",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_arrow_volley"
+  ],
+  "xp_reward": 54,
+  "loot_table_id": "loot_region1_normal"
+}

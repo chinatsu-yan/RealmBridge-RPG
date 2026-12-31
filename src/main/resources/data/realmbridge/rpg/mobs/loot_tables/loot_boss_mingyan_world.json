@@ -1,0 +1,372 @@
+{
+  "id": "loot_boss_mingyan_world",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 580,
+    "max": 820
+  },
+  "guaranteed_drops": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min_count": 3,
+      "max_count": 5
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min_count": 2,
+      "max_count": 4
+    },
+    {
+      "item_id": "mat_affix_lock_seal",
+      "min_count": 1,
+      "max_count": 2
+    }
+  ],
+  "rolls": [
+    {
+      "pool_id": "rift_epic_gear",
+      "rolls": 2,
+      "chance": 1.0,
+      "entries": [
+        {
+          "item_id": "armor_rift_heavy_helmet",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_heavy_chestplate",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_heavy_leggings",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_heavy_boots",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_light_helmet",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_light_chestplate",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_light_leggings",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "armor_rift_light_boots",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_rift_yinyang_necklace",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_rift_spirit_ring",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "signature_relic",
+      "rolls": 1,
+      "chance": 0.65,
+      "entries": [
+        {
+          "item_id": "relic_yinyang_twin_core",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_fire_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_ice_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_lightning_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_nature_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_light_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_dark_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_west_physical_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_fire_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_ice_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_lightning_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_nature_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_light_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_dark_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_physical_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 20,
+            "epic": 72,
+            "legendary": 8
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": {
+    "item_id": "token_ashen_crest",
+    "count": 3,
+    "daily_bonus_count": 2
+  }
+}

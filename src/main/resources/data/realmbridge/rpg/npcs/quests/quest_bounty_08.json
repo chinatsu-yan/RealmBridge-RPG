@@ -1,0 +1,46 @@
+{
+  "id": "quest_bounty_08",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_08.name",
+  "desc_key": "realmbridge.quest.quest_bounty_08.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_08.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 15,
+  "max_level": 30,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_08_obj_1",
+      "type": "COMPLETE_DUNGEON",
+      "target_id": "ashen_sanctum",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_bounty_08.obj_1",
+      "waypoint": [
+        472,
+        70,
+        108
+      ],
+      "difficulty": "any"
+    }
+  ],
+  "rewards": {
+    "xp": 1900,
+    "gold": 1250,
+    "items": [
+      {
+        "item_id": "token_ashen_crest",
+        "count": 3
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

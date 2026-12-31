@@ -1,0 +1,45 @@
+{
+  "id": "quest_bounty_03",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_03.name",
+  "desc_key": "realmbridge.quest.quest_bounty_03.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_03.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 4,
+  "max_level": 14,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_03_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_ruin_skeleton",
+      "required_count": 8,
+      "desc_key": "realmbridge.quest.quest_bounty_03.obj_1",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 460,
+    "gold": 350,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 5
+      },
+      {
+        "item_id": "gem_west_light_t1",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

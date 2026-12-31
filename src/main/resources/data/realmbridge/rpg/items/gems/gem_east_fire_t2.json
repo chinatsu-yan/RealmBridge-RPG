@@ -1,0 +1,18 @@
+{
+  "id": "gem_east_fire_t2",
+  "name_key": "realmbridge.gem.gem_east_fire_t2.name",
+  "desc_key": "realmbridge.gem.gem_east_fire_t2.desc",
+  "item_model": "gem_east_fire_t2",
+  "system": "eastern",
+  "element": "fire",
+  "tier": 2,
+  "rarity": "uncommon",
+  "stats": {
+    "fire_dmg": 0.045,
+    "phys_atk": 18
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 600,
+  "upgrade_result_id": "gem_east_fire_t3",
+  "unsocket_cost_gold": 0
+}

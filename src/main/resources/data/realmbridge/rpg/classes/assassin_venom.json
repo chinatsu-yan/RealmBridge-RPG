@@ -1,0 +1,17 @@
+{
+  "id": "assassin_venom",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": false,
+  "unlock_level": 20,
+  "parent_id": "assassin",
+  "name_key": "realmbridge.class.assassin_venom.name",
+  "desc_key": "realmbridge.class.assassin_venom.desc",
+  "icon": "class_assassin_venom",
+  "role": "melee_dps",
+  "stat_bonuses": {},
+  "core_mechanic": null,
+  "skill_overrides": [],
+  "solo_stance": null,
+  "talents": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "weapon_paladin_dawnbreaker_greatsword",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "western",
+  "name_key": "realmbridge.item.weapon_paladin_dawnbreaker_greatsword.name",
+  "desc_key": "realmbridge.item.weapon_paladin_dawnbreaker_greatsword.desc",
+  "item_model": "weapon_paladin_dawnbreaker_greatsword",
+  "weapon_type": "greatsword",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "paladin",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 168,
+    "max_hp": 360,
+    "light_dmg": 0.18,
+    "stagger_power": 0.2,
+    "crit_rate": 0.08
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "dawnbreaker_pulse",
+    "name_key": "realmbridge.effect.dawnbreaker_pulse.name",
+    "desc_key": "realmbridge.effect.dawnbreaker_pulse.desc",
+    "trigger": "on_combo_3",
+    "cooldown_ticks": 80,
+    "params": {
+      "aoe_mult": 0.8,
+      "heal_pct": 0.04
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

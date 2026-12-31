@@ -1,0 +1,55 @@
+{
+  "id": "quest_main_03",
+  "quest_type": "main",
+  "chapter": 3,
+  "name_key": "realmbridge.quest.quest_main_03.name",
+  "desc_key": "realmbridge.quest.quest_main_03.desc",
+  "summary_key": "realmbridge.quest.quest_main_03.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_eastern_mentor",
+  "turn_in_npc_id": "npc_twilight_captain",
+  "required_level": 3,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_02"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_03_obj_1",
+      "type": "REACH_ZONE",
+      "target_id": "region_twilight_wilds",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_03.obj_1",
+      "waypoint": [
+        -210,
+        66,
+        12
+      ]
+    },
+    {
+      "objective_id": "quest_main_03_obj_2",
+      "type": "TALK_NPC",
+      "target_id": "npc_twilight_captain",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_03.obj_2",
+      "waypoint": [
+        -210,
+        66,
+        18
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 240,
+    "gold": 180,
+    "items": [
+      {
+        "item_id": "acc_starlight_necklace",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "vfx_elementalist_pyroblast",
+  "system": "western",
+  "element": "fire",
+  "priority": 1,
+  "duration_ticks": 20,
+  "palette": {
+    "primary": "#FF6418",
+    "secondary": "#FFE27A"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "sphere",
+      "particle": "realmbridge:black_flame_spark",
+      "count": 28,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 20,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.32,
+  "slash_arc": {
+    "texture": "realmbridge:textures/vfx/slash/slash_west_ember.png",
+    "dual_layer_anti_washout": true,
+    "arc_degrees": 135.0,
+    "radius": 3.2,
+    "duration_ticks": 14
+  },
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  }
+}

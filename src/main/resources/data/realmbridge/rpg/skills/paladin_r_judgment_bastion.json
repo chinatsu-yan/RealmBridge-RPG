@@ -1,0 +1,59 @@
+{
+  "id": "paladin_r_judgment_bastion",
+  "owner_type": "player",
+  "branch_id": "paladin",
+  "slot_type": "ultimate_r",
+  "unlock_level": 10,
+  "name_key": "realmbridge.skill.paladin_r_judgment_bastion.name",
+  "desc_key": "realmbridge.skill.paladin_r_judgment_bastion.desc",
+  "icon": "skill_paladin_r",
+  "system": "western",
+  "element": "light",
+  "damage_type": "physical",
+  "cast_type": "windup",
+  "windup_ticks": 12,
+  "active_ticks": 12,
+  "recovery_ticks": 10,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 700,
+  "stamina_cost": 0,
+  "resource_cost": 50,
+  "resource_gain": 0,
+  "damage_multiplier": 4.6,
+  "heal_multiplier": 0.0,
+  "hit_count": 2,
+  "stagger_damage": 85.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 8,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "circle",
+    "range": 7.0,
+    "radius": 7.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 16
+  },
+  "telegraph": {
+    "shape": "circle",
+    "duration_ticks": 14,
+    "lock_ticks_before_end": 0,
+    "danger_level": "high",
+    "style": "western_rune"
+  },
+  "effects": [
+    {
+      "type": "shield",
+      "value": 0.3,
+      "duration_ticks": 120,
+      "target": "ally"
+    }
+  ],
+  "vfx_id": "vfx_paladin_judgment_bastion",
+  "sound_id": "realmbridge:skill.holy_ult",
+  "animation_id": "skill_r"
+}

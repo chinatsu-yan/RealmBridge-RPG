@@ -1,0 +1,22 @@
+{
+  "id": "set_rift_harmony",
+  "name_key": "realmbridge.set.set_rift_harmony.name",
+  "desc_key": "realmbridge.set.set_rift_harmony.desc",
+  "system": "hybrid",
+  "piece_template_ids": [
+    "acc_rift_yinyang_necklace",
+    "acc_rift_spirit_ring"
+  ],
+  "bonuses": [
+    {
+      "required_pieces": 2,
+      "desc_key": "realmbridge.set.set_rift_harmony.bonus_2",
+      "stats": {
+        "all_elem_dmg": 0.08,
+        "haste": 0.08,
+        "stamina_regen": 4
+      },
+      "proc_effect": null
+    }
+  ]
+}

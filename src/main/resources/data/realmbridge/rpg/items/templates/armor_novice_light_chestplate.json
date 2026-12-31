@@ -1,0 +1,38 @@
+{
+  "id": "armor_novice_light_chestplate",
+  "category": "armor",
+  "slot": "chestplate",
+  "system": "universal",
+  "name_key": "realmbridge.item.armor_novice_light_chestplate.name",
+  "desc_key": "realmbridge.item.armor_novice_light_chestplate.desc",
+  "item_model": "armor_novice_light_chestplate",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "light",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": null,
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 43,
+    "phys_def": 12,
+    "magic_def": 21
+  },
+  "affix_pool_tags": [
+    "armor",
+    "chestplate",
+    "light"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 14,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

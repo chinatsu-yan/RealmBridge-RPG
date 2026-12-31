@@ -1,0 +1,24 @@
+{
+  "id": "elite_frostpulse",
+  "name_key": "realmbridge.mob_affix.elite_frostpulse.name",
+  "desc_key": "realmbridge.mob_affix.elite_frostpulse.desc",
+  "flavor": "eastern",
+  "element": "ice",
+  "color_hex": "#38BDF8",
+  "trigger_type": "periodic",
+  "interval_ticks": 180,
+  "hp_threshold": null,
+  "telegraph": {
+    "shape": "circle",
+    "duration_ticks": 24,
+    "lock_ticks_before_end": 0,
+    "danger_level": "normal",
+    "style": "eastern_bagua"
+  },
+  "vfx_id": "vfx_elite_frostpulse",
+  "params": {
+    "radius": 5.0,
+    "slow_pct": 0.35,
+    "duration_ticks": 60
+  }
+}

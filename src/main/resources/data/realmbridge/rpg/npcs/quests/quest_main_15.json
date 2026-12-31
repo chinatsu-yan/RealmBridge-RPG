@@ -1,0 +1,60 @@
+{
+  "id": "quest_main_15",
+  "quest_type": "main",
+  "chapter": 15,
+  "name_key": "realmbridge.quest.quest_main_15.name",
+  "desc_key": "realmbridge.quest.quest_main_15.desc",
+  "summary_key": "realmbridge.quest.quest_main_15.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_dungeon_quartermaster",
+  "turn_in_npc_id": "npc_dungeon_quartermaster",
+  "required_level": 25,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_14"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_15_obj_1",
+      "type": "COMPLETE_DUNGEON",
+      "target_id": "taixu_sword_tomb",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_15.obj_1",
+      "waypoint": [
+        140,
+        76,
+        -692
+      ],
+      "difficulty": "normal"
+    },
+    {
+      "objective_id": "quest_main_15_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "boss_xuanxiao",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_15.obj_2",
+      "waypoint": [
+        140,
+        76,
+        -692
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 5800,
+    "gold": 3200,
+    "items": [
+      {
+        "item_id": "token_taixu_token",
+        "count": 8
+      },
+      {
+        "item_id": "mat_enhance_stone_t3",
+        "count": 10
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

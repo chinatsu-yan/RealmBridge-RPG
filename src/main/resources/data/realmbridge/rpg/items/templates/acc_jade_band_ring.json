@@ -1,0 +1,36 @@
+{
+  "id": "acc_jade_band_ring",
+  "category": "accessory",
+  "slot": "ring",
+  "system": "eastern",
+  "name_key": "realmbridge.item.acc_jade_band_ring.name",
+  "desc_key": "realmbridge.item.acc_jade_band_ring.desc",
+  "item_model": "acc_jade_band_ring",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 5,
+  "item_level": 6,
+  "required_branch": null,
+  "base_rarity": "uncommon",
+  "bind_type": "none",
+  "base_stats": {
+    "magic_atk": 12,
+    "haste": 0.03
+  },
+  "affix_pool_tags": [
+    "accessory",
+    "ring"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 96,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

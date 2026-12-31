@@ -1,0 +1,52 @@
+{
+  "id": "relic_qinglian_sword_box",
+  "category": "relic",
+  "slot": "relic",
+  "system": "eastern",
+  "name_key": "realmbridge.item.relic_qinglian_sword_box.name",
+  "desc_key": "realmbridge.item.relic_qinglian_sword_box.desc",
+  "item_model": "relic_qinglian_sword_box",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 30,
+  "required_branch": null,
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 80,
+    "magic_atk": 65,
+    "haste": 0.12,
+    "crit_rate": 0.1
+  },
+  "affix_pool_tags": [
+    "relic"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "qinglian_box_proc",
+    "name_key": "realmbridge.effect.qinglian_box_proc.name",
+    "desc_key": "realmbridge.effect.qinglian_box_proc.desc",
+    "trigger": "on_skill_cast",
+    "cooldown_ticks": 80,
+    "params": {
+      "sword_count": 3,
+      "mult_per_sword": 0.45
+    }
+  },
+  "sell_price_gold": 750,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

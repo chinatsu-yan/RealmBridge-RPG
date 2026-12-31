@@ -1,0 +1,51 @@
+{
+  "id": "quest_main_14",
+  "quest_type": "main",
+  "chapter": 14,
+  "name_key": "realmbridge.quest.quest_main_14.name",
+  "desc_key": "realmbridge.quest.quest_main_14.desc",
+  "summary_key": "realmbridge.quest.quest_main_14.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_rift_observer",
+  "turn_in_npc_id": "npc_rift_observer",
+  "required_level": 22,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_13"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_14_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "boss_mingyan",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_14.obj_1",
+      "waypoint": [
+        0,
+        66,
+        -480
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 4200,
+    "gold": 2400,
+    "items": [
+      {
+        "item_id": "acc_rift_yinyang_necklace",
+        "count": 1
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 4
+      },
+      {
+        "item_id": "mat_affix_lock_seal",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

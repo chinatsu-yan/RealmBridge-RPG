@@ -1,0 +1,44 @@
+{
+  "id": "npc_rift_observer",
+  "name_key": "realmbridge.npc.npc_rift_observer.name",
+  "title_key": "realmbridge.npc.npc_rift_observer.title",
+  "system": "hybrid",
+  "role": "quest_giver",
+  "region_id": "region_rift_wasteland",
+  "pos": [
+    0,
+    65,
+    -240
+  ],
+  "yaw": 0.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_rift_observer.png",
+    "slim_arms": false,
+    "accessory_model": null,
+    "held_item_id": "weapon_elementalist_cinder_staff"
+  },
+  "dialogue_id": "dlg_npc_rift_observer",
+  "services": [
+    "shop"
+  ],
+  "shop_items": [
+    {
+      "offer_id": "rift_crystal_buy",
+      "item_id": "quest_rift_crystal",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 500,
+      "required_level": 20,
+      "daily_limit": 2
+    },
+    {
+      "offer_id": "rift_recall",
+      "item_id": "consumable_return_scroll",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 35,
+      "required_level": 1,
+      "daily_limit": 0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mob_demon_wolf",
+  "name_key": "realmbridge.mob.mob_demon_wolf.name",
+  "system": "eastern",
+  "tier": "normal",
+  "model_archetype": "quadruped",
+  "entity_model_id": "mob_demon_wolf",
+  "element": "dark",
+  "base_level": 13,
+  "base_stats": {
+    "max_hp": 540,
+    "phys_atk": 52,
+    "magic_atk": 24,
+    "phys_def": 42,
+    "magic_def": 36,
+    "move_speed": 0.4,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 48.6,
+    "atk_per_level": 4.2,
+    "def_per_level": 2.9
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_heavy_cleave"
+  ],
+  "xp_reward": 130,
+  "loot_table_id": "loot_region2_normal"
+}

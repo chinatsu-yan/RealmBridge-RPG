@@ -1,0 +1,71 @@
+{
+  "id": "quest_main_06",
+  "quest_type": "main",
+  "chapter": 6,
+  "name_key": "realmbridge.quest.quest_main_06.name",
+  "desc_key": "realmbridge.quest.quest_main_06.desc",
+  "summary_key": "realmbridge.quest.quest_main_06.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_twilight_captain",
+  "turn_in_npc_id": "npc_twilight_captain",
+  "required_level": 8,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_05"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_06_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_ruin_skeleton",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_main_06.obj_1",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    },
+    {
+      "objective_id": "quest_main_06_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_arcane_golem_minor",
+      "required_count": 3,
+      "desc_key": "realmbridge.quest.quest_main_06.obj_2",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    },
+    {
+      "objective_id": "quest_main_06_obj_3",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_twilight_alpha_wolf",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_06.obj_3",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 720,
+    "gold": 460,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 4
+      },
+      {
+        "item_id": "gem_west_fire_t1",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

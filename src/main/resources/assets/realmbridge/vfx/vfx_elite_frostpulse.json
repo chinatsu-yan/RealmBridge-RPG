@@ -1,0 +1,35 @@
+{
+  "id": "vfx_elite_frostpulse",
+  "system": "eastern",
+  "element": "ice",
+  "priority": 2,
+  "duration_ticks": 24,
+  "palette": {
+    "primary": "#38BDF8",
+    "secondary": "#67E8F9"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:frost_shard",
+      "count": 20,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 24,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "fixed"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "realmbridge:item/icon/weapon_elementalist_apprentice_staff"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "realmbridge:enhance_level",
+      "scale": 1.0,
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "realmbridge:item/3d/weapon_elementalist_apprentice_staff"
+      },
+      "entries": [
+        {
+          "threshold": 5.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/weapon_elementalist_apprentice_staff"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/overlay/weapon_elementalist_apprentice_staff_p5"
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 10.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/weapon_elementalist_apprentice_staff"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/overlay/weapon_elementalist_apprentice_staff_p10"
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 15.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/weapon_elementalist_apprentice_staff"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/overlay/weapon_elementalist_apprentice_staff_p15"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

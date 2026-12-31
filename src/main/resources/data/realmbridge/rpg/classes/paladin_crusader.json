@@ -1,0 +1,70 @@
+{
+  "id": "paladin_crusader",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "paladin",
+  "name_key": "realmbridge.class.paladin_crusader.name",
+  "desc_key": "realmbridge.class.paladin_crusader.desc",
+  "icon": "class_paladin_crusader",
+  "role": "support",
+  "stat_bonuses": {
+    "phys_atk": 45,
+    "light_dmg": 0.18,
+    "heal_power": 0.15,
+    "crit_rate": 0.06
+  },
+  "core_mechanic": {
+    "id": "crusader_retribution",
+    "name_key": "realmbridge.mechanic.crusader_retribution.name",
+    "desc_key": "realmbridge.mechanic.crusader_retribution.desc",
+    "trigger": "on_perfect_dodge",
+    "params": {
+      "next_skill_mult_bonus": 0.45,
+      "heal_hp_pct": 0.08,
+      "window_ticks": 80
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "paladin_z_radiant_cleave",
+      "damage_mult_add": 0.45,
+      "cooldown_ticks_delta": -10,
+      "stagger_add": 10.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "paladin_crusader_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.paladin_crusader_t1.name",
+      "desc_key": "realmbridge.talent.paladin_crusader_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "paladin_crusader_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.paladin_crusader_t2.name",
+      "desc_key": "realmbridge.talent.paladin_crusader_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "paladin_crusader_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.paladin_crusader_t3.name",
+      "desc_key": "realmbridge.talent.paladin_crusader_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

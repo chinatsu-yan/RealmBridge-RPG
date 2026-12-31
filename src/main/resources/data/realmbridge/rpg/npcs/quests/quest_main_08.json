@@ -1,0 +1,59 @@
+{
+  "id": "quest_main_08",
+  "quest_type": "main",
+  "chapter": 8,
+  "name_key": "realmbridge.quest.quest_main_08.name",
+  "desc_key": "realmbridge.quest.quest_main_08.desc",
+  "summary_key": "realmbridge.quest.quest_main_08.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_eastern_mentor",
+  "turn_in_npc_id": "npc_qinglan_hermit",
+  "required_level": 11,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_07"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_08_obj_1",
+      "type": "REACH_ZONE",
+      "target_id": "region_qinglan_bamboo",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_08.obj_1",
+      "waypoint": [
+        215,
+        68,
+        -10
+      ]
+    },
+    {
+      "objective_id": "quest_main_08_obj_2",
+      "type": "TALK_NPC",
+      "target_id": "npc_qinglan_hermit",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_08.obj_2",
+      "waypoint": [
+        215,
+        68,
+        -14
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 1050,
+    "gold": 620,
+    "items": [
+      {
+        "item_id": "acc_jade_band_ring",
+        "count": 1
+      },
+      {
+        "item_id": "consumable_qi_elixir_minor",
+        "count": 3
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

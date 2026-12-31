@@ -1,0 +1,23 @@
+{
+  "id": "set_celestial_jade",
+  "name_key": "realmbridge.set.set_celestial_jade.name",
+  "desc_key": "realmbridge.set.set_celestial_jade.desc",
+  "system": "eastern",
+  "piece_template_ids": [
+    "acc_taixu_jade_necklace",
+    "acc_taixu_sword_ring",
+    "acc_yuxiao_spirit_ring"
+  ],
+  "bonuses": [
+    {
+      "required_pieces": 2,
+      "desc_key": "realmbridge.set.set_celestial_jade.bonus_2",
+      "stats": {
+        "crit_rate": 0.08,
+        "crit_dmg": 0.15,
+        "move_speed": 0.06
+      },
+      "proc_effect": null
+    }
+  ]
+}

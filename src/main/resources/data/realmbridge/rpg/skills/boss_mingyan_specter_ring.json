@@ -1,0 +1,60 @@
+{
+  "id": "boss_mingyan_specter_ring",
+  "owner_type": "boss",
+  "branch_id": null,
+  "slot_type": "boss_skill",
+  "unlock_level": 20,
+  "name_key": "realmbridge.skill.boss_mingyan_specter_ring.name",
+  "desc_key": "realmbridge.skill.boss_mingyan_specter_ring.desc",
+  "icon": "skill_alchemy_spirit_c",
+  "system": "eastern",
+  "element": "dark",
+  "damage_type": "magical",
+  "cast_type": "windup",
+  "windup_ticks": 26,
+  "active_ticks": 8,
+  "recovery_ticks": 6,
+  "dodge_cancelable": false,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 140,
+  "stamina_cost": 0,
+  "resource_cost": 0,
+  "resource_gain": 0,
+  "damage_multiplier": 2.1,
+  "heal_multiplier": 0.0,
+  "hit_count": 1,
+  "stagger_damage": 0.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "ring",
+    "range": 10.0,
+    "radius": 10.0,
+    "inner_radius": 4.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 10
+  },
+  "telegraph": {
+    "shape": "ring",
+    "duration_ticks": 26,
+    "lock_ticks_before_end": 0,
+    "danger_level": "high",
+    "style": "eastern_bagua"
+  },
+  "effects": [
+    {
+      "type": "apply_status",
+      "status_id": "weaken",
+      "duration_ticks": 80,
+      "value": 0.15,
+      "target": "enemy"
+    }
+  ],
+  "vfx_id": "vfx_boss_mingyan_specter_ring",
+  "sound_id": "realmbridge:boss.mingyan_ring",
+  "animation_id": "specter_ring"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "relic_spirit_gourd",
+  "category": "relic",
+  "slot": "relic",
+  "system": "eastern",
+  "name_key": "realmbridge.item.relic_spirit_gourd.name",
+  "desc_key": "realmbridge.item.relic_spirit_gourd.desc",
+  "item_model": "relic_spirit_gourd",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 18,
+  "item_level": 20,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "max_hp": 180,
+    "heal_power": 0.14,
+    "heal_received": 0.14,
+    "stamina_regen": 5
+  },
+  "affix_pool_tags": [
+    "relic"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "spirit_gourd_proc",
+    "name_key": "realmbridge.effect.spirit_gourd_proc.name",
+    "desc_key": "realmbridge.effect.spirit_gourd_proc.desc",
+    "trigger": "on_flask_use",
+    "cooldown_ticks": 100,
+    "params": {
+      "resource_gain": 40,
+      "dmg_reduction": 0.12
+    }
+  },
+  "sell_price_gold": 500,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

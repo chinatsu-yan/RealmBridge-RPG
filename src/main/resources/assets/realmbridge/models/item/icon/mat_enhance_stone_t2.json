@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realmbridge:item/material/mat_enhance_stone_t2"
+  }
+}

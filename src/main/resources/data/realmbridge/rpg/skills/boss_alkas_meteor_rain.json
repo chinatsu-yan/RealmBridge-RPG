@@ -1,0 +1,60 @@
+{
+  "id": "boss_alkas_meteor_rain",
+  "owner_type": "boss",
+  "branch_id": null,
+  "slot_type": "boss_skill",
+  "unlock_level": 15,
+  "name_key": "realmbridge.skill.boss_alkas_meteor_rain.name",
+  "desc_key": "realmbridge.skill.boss_alkas_meteor_rain.desc",
+  "icon": "skill_elementalist_r",
+  "system": "western",
+  "element": "fire",
+  "damage_type": "magical",
+  "cast_type": "windup",
+  "windup_ticks": 32,
+  "active_ticks": 8,
+  "recovery_ticks": 6,
+  "dodge_cancelable": false,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 180,
+  "stamina_cost": 0,
+  "resource_cost": 0,
+  "resource_gain": 0,
+  "damage_multiplier": 2.0,
+  "heal_multiplier": 0.0,
+  "hit_count": 3,
+  "stagger_damage": 0.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "targeted_circle",
+    "range": 24.0,
+    "radius": 3.8,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 8
+  },
+  "telegraph": {
+    "shape": "tracking_circle",
+    "duration_ticks": 32,
+    "lock_ticks_before_end": 8,
+    "danger_level": "high",
+    "style": "western_rune"
+  },
+  "effects": [
+    {
+      "type": "apply_status",
+      "status_id": "burn",
+      "duration_ticks": 100,
+      "value": 0.3,
+      "target": "enemy"
+    }
+  ],
+  "vfx_id": "vfx_boss_alkas_meteor_rain",
+  "sound_id": "realmbridge:boss.alkas_meteor",
+  "animation_id": "phase2_ignite"
+}

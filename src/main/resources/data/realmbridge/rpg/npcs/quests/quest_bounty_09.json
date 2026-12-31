@@ -1,0 +1,41 @@
+{
+  "id": "quest_bounty_09",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_09.name",
+  "desc_key": "realmbridge.quest.quest_bounty_09.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_09.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 21,
+  "max_level": 30,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_09_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_hellflame_knight",
+      "required_count": 8,
+      "desc_key": "realmbridge.quest.quest_bounty_09.obj_1",
+      "waypoint": [
+        -120,
+        65,
+        -360
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 2200,
+    "gold": 1450,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t3",
+        "count": 5
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

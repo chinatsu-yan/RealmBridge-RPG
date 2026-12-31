@@ -1,0 +1,37 @@
+{
+  "id": "mob_yin_sword_wraith",
+  "name_key": "realmbridge.mob.mob_yin_sword_wraith.name",
+  "system": "eastern",
+  "tier": "veteran",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_yin_sword_wraith",
+  "element": "dark",
+  "base_level": 24,
+  "base_stats": {
+    "max_hp": 2050,
+    "phys_atk": 126,
+    "magic_atk": 86,
+    "phys_def": 112,
+    "magic_def": 118,
+    "move_speed": 0.36,
+    "toughness": 240
+  },
+  "level_scaling": {
+    "hp_per_level": 184.5,
+    "atk_per_level": 10.1,
+    "def_per_level": 7.8
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_sword_wave"
+  ],
+  "xp_reward": 470,
+  "loot_table_id": "loot_region3_veteran"
+}

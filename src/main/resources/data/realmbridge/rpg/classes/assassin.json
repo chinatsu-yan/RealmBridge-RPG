@@ -1,0 +1,30 @@
+{
+  "id": "assassin",
+  "layer": "branch",
+  "system": "western",
+  "enabled_in_v1": false,
+  "unlock_level": 10,
+  "parent_id": "ranger",
+  "name_key": "realmbridge.class.assassin.name",
+  "desc_key": "realmbridge.class.assassin.desc",
+  "icon": "class_assassin",
+  "role": "melee_dps",
+  "primary_element": "dark",
+  "allowed_weapon_types": [
+    "twin_daggers"
+  ],
+  "allowed_offhand_types": [
+    "quiver"
+  ],
+  "allowed_armor_weights": [
+    "medium"
+  ],
+  "specialization_ids": [
+    "assassin_nightblade",
+    "assassin_venom"
+  ],
+  "resource": null,
+  "skills": null,
+  "stat_bonuses": {},
+  "solo_stance": null
+}

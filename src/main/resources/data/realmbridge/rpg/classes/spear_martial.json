@@ -1,0 +1,80 @@
+{
+  "id": "spear_martial",
+  "layer": "branch",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 10,
+  "parent_id": "body_cultivator",
+  "name_key": "realmbridge.class.spear_martial.name",
+  "desc_key": "realmbridge.class.spear_martial.desc",
+  "icon": "class_spear_martial",
+  "role": "melee_dps",
+  "primary_element": "fire",
+  "allowed_weapon_types": [
+    "spear"
+  ],
+  "allowed_offhand_types": [
+    "spear_tassel"
+  ],
+  "allowed_armor_weights": [
+    "heavy",
+    "medium"
+  ],
+  "specialization_ids": [
+    "spear_martial_dragon",
+    "spear_martial_bloodflame"
+  ],
+  "resource": {
+    "id": "blood_qi",
+    "name_key": "realmbridge.resource.blood_qi.name",
+    "color_hex": "#EF4444",
+    "max_value": 100,
+    "initial_value": 10,
+    "regen_per_sec_combat": 3.0,
+    "regen_per_sec_idle": -3.0,
+    "decay_delay_ticks": 120,
+    "gain_on_basic_hit": [
+      9,
+      11,
+      18
+    ],
+    "gain_on_perfect_dodge": 22
+  },
+  "skills": {
+    "basic_combo": [
+      "spear_martial_basic_1",
+      "spear_martial_basic_2",
+      "spear_martial_basic_3"
+    ],
+    "slot_z": "spear_martial_z_dragon_charge",
+    "slot_x": "spear_martial_x_whirl_sweep",
+    "slot_c": "spear_martial_c_sky_vault",
+    "slot_v": "spear_martial_v_bloodflame_aura",
+    "slot_r": "spear_martial_r_overlord_breaker"
+  },
+  "stat_bonuses": {
+    "max_hp": 110,
+    "phys_atk": 35,
+    "phys_def": 18,
+    "stagger_power": 0.16
+  },
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [
+      {
+        "from_stat": "max_hp",
+        "to_stat": "phys_atk",
+        "ratio": 0.02
+      }
+    ],
+    "flat_bonuses": {
+      "lifesteal": 0.05,
+      "stagger_power": 0.12
+    },
+    "taunt_aoe_damage_mult": 0.0,
+    "heal_to_damage_ratio": 0.0,
+    "perfect_dodge_stamina_bonus": 12,
+    "perfect_dodge_resource_bonus": 12
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "quest_main_01",
+  "quest_type": "main",
+  "chapter": 1,
+  "name_key": "realmbridge.quest.quest_main_01.name",
+  "desc_key": "realmbridge.quest.quest_main_01.desc",
+  "summary_key": "realmbridge.quest.quest_main_01.summary",
+  "region_id": "city_xinglan",
+  "giver_npc_id": "npc_western_mentor",
+  "turn_in_npc_id": "npc_western_mentor",
+  "required_level": 1,
+  "max_level": null,
+  "prereq_quest_ids": [],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_01_obj_1",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "select_archetype",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_01.obj_1",
+      "waypoint": [
+        -28,
+        64,
+        12
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 120,
+    "gold": 100,
+    "items": [
+      {
+        "item_id": "consumable_return_scroll",
+        "count": 2
+      },
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 3
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

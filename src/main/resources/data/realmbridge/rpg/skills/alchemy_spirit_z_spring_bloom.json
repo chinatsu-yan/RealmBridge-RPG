@@ -1,0 +1,60 @@
+{
+  "id": "alchemy_spirit_z_spring_bloom",
+  "owner_type": "player",
+  "branch_id": "alchemy_spirit",
+  "slot_type": "active_z",
+  "unlock_level": 1,
+  "name_key": "realmbridge.skill.alchemy_spirit_z_spring_bloom.name",
+  "desc_key": "realmbridge.skill.alchemy_spirit_z_spring_bloom.desc",
+  "icon": "skill_alchemy_spirit_z",
+  "system": "eastern",
+  "element": "nature",
+  "damage_type": "heal",
+  "cast_type": "instant",
+  "windup_ticks": 4,
+  "active_ticks": 80,
+  "recovery_ticks": 6,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 140,
+  "stamina_cost": 0,
+  "resource_cost": 26,
+  "resource_gain": 0,
+  "damage_multiplier": 1.65,
+  "heal_multiplier": 1.9,
+  "hit_count": 4,
+  "stagger_damage": 20.0,
+  "grants_super_armor": false,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "targeted_circle",
+    "range": 18.0,
+    "radius": 6.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 8
+  },
+  "telegraph": {
+    "shape": "circle",
+    "duration_ticks": 80,
+    "lock_ticks_before_end": 0,
+    "danger_level": "normal",
+    "style": "eastern_bagua"
+  },
+  "effects": [
+    {
+      "type": "summon_zone",
+      "duration_ticks": 80,
+      "tick_interval_ticks": 20,
+      "solo_deals_damage": true,
+      "target": "ally"
+    }
+  ],
+  "vfx_id": "vfx_alchemy_spring_bloom",
+  "sound_id": "realmbridge:skill.spring_heal",
+  "animation_id": "skill_z"
+}

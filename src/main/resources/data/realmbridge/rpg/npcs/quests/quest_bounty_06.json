@@ -1,0 +1,45 @@
+{
+  "id": "quest_bounty_06",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_06.name",
+  "desc_key": "realmbridge.quest.quest_bounty_06.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_06.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 13,
+  "max_level": 24,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_06_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_rogue_talisman_puppet",
+      "required_count": 8,
+      "desc_key": "realmbridge.quest.quest_bounty_06.obj_1",
+      "waypoint": [
+        410,
+        69,
+        -55
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 1150,
+    "gold": 760,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 5
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

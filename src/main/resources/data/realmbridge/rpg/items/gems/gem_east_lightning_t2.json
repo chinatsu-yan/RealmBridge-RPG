@@ -1,0 +1,18 @@
+{
+  "id": "gem_east_lightning_t2",
+  "name_key": "realmbridge.gem.gem_east_lightning_t2.name",
+  "desc_key": "realmbridge.gem.gem_east_lightning_t2.desc",
+  "item_model": "gem_east_lightning_t2",
+  "system": "eastern",
+  "element": "lightning",
+  "tier": 2,
+  "rarity": "uncommon",
+  "stats": {
+    "lightning_dmg": 0.045,
+    "haste": 0.036
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 600,
+  "upgrade_result_id": "gem_east_lightning_t3",
+  "unsocket_cost_gold": 0
+}

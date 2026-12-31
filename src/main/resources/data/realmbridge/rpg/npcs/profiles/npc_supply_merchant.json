@@ -1,0 +1,90 @@
+{
+  "id": "npc_supply_merchant",
+  "name_key": "realmbridge.npc.npc_supply_merchant.name",
+  "title_key": "realmbridge.npc.npc_supply_merchant.title",
+  "system": "hybrid",
+  "role": "merchant",
+  "region_id": "city_xinglan",
+  "pos": [
+    18,
+    64,
+    -22
+  ],
+  "yaw": -135.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_supply_merchant.png",
+    "slim_arms": true,
+    "accessory_model": null,
+    "held_item_id": null
+  },
+  "dialogue_id": "dlg_npc_supply_merchant",
+  "services": [
+    "shop",
+    "flask_upgrade"
+  ],
+  "shop_items": [
+    {
+      "offer_id": "sup_recall",
+      "item_id": "consumable_return_scroll",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 35,
+      "required_level": 1,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "sup_hp_pot",
+      "item_id": "consumable_hp_potion_minor",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 40,
+      "required_level": 1,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "sup_qi_pill",
+      "item_id": "consumable_qi_elixir_minor",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 80,
+      "required_level": 1,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "sup_flask_ess",
+      "item_id": "mat_flask_upgrade_essence",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 1200,
+      "required_level": 12,
+      "daily_limit": 1
+    },
+    {
+      "offer_id": "sup_gem_w_fire",
+      "item_id": "gem_west_fire_t1",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 120,
+      "required_level": 1,
+      "daily_limit": 5
+    },
+    {
+      "offer_id": "sup_gem_e_phys",
+      "item_id": "gem_east_physical_t1",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 120,
+      "required_level": 1,
+      "daily_limit": 5
+    },
+    {
+      "offer_id": "sup_novice_neck",
+      "item_id": "acc_starlight_necklace",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 180,
+      "required_level": 5,
+      "daily_limit": 0
+    }
+  ]
+}

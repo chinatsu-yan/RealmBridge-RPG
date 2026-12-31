@@ -1,0 +1,61 @@
+{
+  "id": "quest_side_r3_02",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r3_02.name",
+  "desc_key": "realmbridge.quest.quest_side_r3_02.desc",
+  "summary_key": "realmbridge.quest.quest_side_r3_02.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_rift_observer",
+  "turn_in_npc_id": "npc_rift_observer",
+  "required_level": 24,
+  "max_level": null,
+  "prereq_quest_ids": [],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r3_02_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_rift_dual_warden",
+      "required_count": 2,
+      "desc_key": "realmbridge.quest.quest_side_r3_02.obj_1",
+      "waypoint": [
+        0,
+        68,
+        -620
+      ]
+    },
+    {
+      "objective_id": "quest_side_r3_02_obj_2",
+      "type": "COLLECT_ITEM",
+      "target_id": "quest_rift_crystal",
+      "required_count": 3,
+      "desc_key": "realmbridge.quest.quest_side_r3_02.obj_2",
+      "waypoint": [
+        0,
+        68,
+        -620
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 3900,
+    "gold": 2200,
+    "items": [
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 4
+      },
+      {
+        "item_id": "mat_affix_lock_seal",
+        "count": 2
+      },
+      {
+        "item_id": "acc_rift_spirit_ring",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "dlg_npc_eastern_mentor",
+  "npc_id": "npc_eastern_mentor",
+  "entry_node_id": "greeting",
+  "nodes": {
+    "greeting": {
+      "speaker_key": "realmbridge.npc.npc_eastern_mentor.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.greeting",
+      "options": [
+        {
+          "option_id": "opt_svc_class_select",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_svc_class_select",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "class_select"
+          }
+        },
+        {
+          "option_id": "opt_svc_branch_advance",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_svc_branch_advance",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "branch_advance"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_03",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_acc_quest_main_03",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_03"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_03"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_08",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_acc_quest_main_08",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_08"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_08"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_01",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_fin_quest_main_01",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_01"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_01"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_07",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_fin_quest_main_07",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_07"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_07"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_12",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_fin_quest_main_12",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_12"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_12"
+          }
+        },
+        {
+          "option_id": "opt_lore",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_lore",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "lore"
+          }
+        },
+        {
+          "option_id": "opt_bye",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_bye",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    },
+    "lore": {
+      "speaker_key": "realmbridge.npc.npc_eastern_mentor.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.lore",
+      "options": [
+        {
+          "option_id": "opt_back",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_back",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "greeting"
+          }
+        },
+        {
+          "option_id": "opt_lore_close",
+          "text_key": "realmbridge.dialogue.dlg_npc_eastern_mentor.opt_lore_close",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    }
+  }
+}

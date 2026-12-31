@@ -1,0 +1,70 @@
+{
+  "id": "elementalist_stormfrost",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "elementalist",
+  "name_key": "realmbridge.class.elementalist_stormfrost.name",
+  "desc_key": "realmbridge.class.elementalist_stormfrost.desc",
+  "icon": "class_elementalist_stormfrost",
+  "role": "magic_dps",
+  "stat_bonuses": {
+    "magic_atk": 50,
+    "ice_dmg": 0.18,
+    "lightning_dmg": 0.18,
+    "haste": 0.1,
+    "cdr": 0.08
+  },
+  "core_mechanic": {
+    "id": "stormfrost_shatter",
+    "name_key": "realmbridge.mechanic.stormfrost_shatter.name",
+    "desc_key": "realmbridge.mechanic.stormfrost_shatter.desc",
+    "trigger": "on_elemental_combo",
+    "params": {
+      "bonus_dmg_mult": 0.25,
+      "bonus_stagger": 18.0
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "elementalist_c_chain_lightning",
+      "damage_mult_add": 0.35,
+      "cooldown_ticks_delta": -20,
+      "stagger_add": 12.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "elementalist_stormfrost_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.elementalist_stormfrost_t1.name",
+      "desc_key": "realmbridge.talent.elementalist_stormfrost_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "elementalist_stormfrost_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.elementalist_stormfrost_t2.name",
+      "desc_key": "realmbridge.talent.elementalist_stormfrost_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "elementalist_stormfrost_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.elementalist_stormfrost_t3.name",
+      "desc_key": "realmbridge.talent.elementalist_stormfrost_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

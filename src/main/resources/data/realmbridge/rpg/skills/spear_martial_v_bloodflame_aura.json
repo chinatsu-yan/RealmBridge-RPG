@@ -1,0 +1,60 @@
+{
+  "id": "spear_martial_v_bloodflame_aura",
+  "owner_type": "player",
+  "branch_id": "spear_martial",
+  "slot_type": "active_v",
+  "unlock_level": 10,
+  "name_key": "realmbridge.skill.spear_martial_v_bloodflame_aura.name",
+  "desc_key": "realmbridge.skill.spear_martial_v_bloodflame_aura.desc",
+  "icon": "skill_spear_martial_v",
+  "system": "eastern",
+  "element": "fire",
+  "damage_type": "utility",
+  "cast_type": "instant",
+  "windup_ticks": 3,
+  "active_ticks": 4,
+  "recovery_ticks": 4,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 280,
+  "stamina_cost": 0,
+  "resource_cost": 30,
+  "resource_gain": 0,
+  "damage_multiplier": 0.8,
+  "heal_multiplier": 0.0,
+  "hit_count": 1,
+  "stagger_damage": 15.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "circle",
+    "range": 4.5,
+    "radius": 4.5,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 8
+  },
+  "telegraph": null,
+  "effects": [
+    {
+      "type": "shield",
+      "value": 0.2,
+      "duration_ticks": 160,
+      "target": "self"
+    },
+    {
+      "type": "apply_status",
+      "status_id": "bloodflame_buff",
+      "duration_ticks": 160,
+      "value": 0.2,
+      "target": "self"
+    }
+  ],
+  "vfx_id": "vfx_spear_bloodflame_aura",
+  "sound_id": "realmbridge:skill.bloodflame",
+  "animation_id": "skill_v"
+}

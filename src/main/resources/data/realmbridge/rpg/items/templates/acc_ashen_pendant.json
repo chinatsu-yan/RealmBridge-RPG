@@ -1,0 +1,43 @@
+{
+  "id": "acc_ashen_pendant",
+  "category": "accessory",
+  "slot": "necklace",
+  "system": "western",
+  "name_key": "realmbridge.item.acc_ashen_pendant.name",
+  "desc_key": "realmbridge.item.acc_ashen_pendant.desc",
+  "item_model": "acc_ashen_pendant",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 15,
+  "item_level": 16,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_atk": 28,
+    "magic_atk": 28,
+    "fire_dmg": 0.08,
+    "stagger_power": 0.08
+  },
+  "affix_pool_tags": [
+    "accessory",
+    "necklace"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 256,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

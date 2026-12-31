@@ -1,0 +1,140 @@
+{
+  "id": "region_twilight_wilds",
+  "name_key": "realmbridge.region.region_twilight_wilds.name",
+  "desc_key": "realmbridge.region.region_twilight_wilds.desc",
+  "system": "western",
+  "region_type": "wild_zone",
+  "dimension": "minecraft:overworld",
+  "level_range": {
+    "min": 1,
+    "max": 10
+  },
+  "bounds": {
+    "min_x": -640,
+    "min_y": 0,
+    "min_z": -320,
+    "max_x": -161,
+    "max_y": 256,
+    "max_z": 320
+  },
+  "rules": {
+    "pvp_enabled": false,
+    "block_break_allowed": false,
+    "block_place_allowed": false,
+    "natural_vanilla_spawns": false,
+    "combat_enabled": true,
+    "safe_regen_hp_pct_per_sec": 0.0
+  },
+  "waystones": [
+    {
+      "id": "ws_twilight_camp",
+      "name_key": "realmbridge.waystone.ws_twilight_camp.name",
+      "pos": [
+        -210,
+        66,
+        12
+      ],
+      "safe_radius": 16.0,
+      "default_unlocked": false
+    },
+    {
+      "id": "ws_twilight_ruins",
+      "name_key": "realmbridge.waystone.ws_twilight_ruins.name",
+      "pos": [
+        -480,
+        68,
+        -64
+      ],
+      "safe_radius": 16.0,
+      "default_unlocked": false
+    }
+  ],
+  "dungeon_portals": [],
+  "spawner_zones": [
+    {
+      "zone_id": "r1_goblin_glade",
+      "center": [
+        -280,
+        65,
+        60
+      ],
+      "radius": 28.0,
+      "max_active": 8,
+      "respawn_ticks": 300,
+      "elite_upgrade_chance": 0.06,
+      "entries": [
+        {
+          "mob_id": "mob_goblin_scout",
+          "weight": 60,
+          "min_level": 1,
+          "max_level": 4
+        },
+        {
+          "mob_id": "mob_corrupted_wolf",
+          "weight": 40,
+          "min_level": 2,
+          "max_level": 5
+        }
+      ]
+    },
+    {
+      "zone_id": "r1_wolf_hollow",
+      "center": [
+        -370,
+        66,
+        -40
+      ],
+      "radius": 30.0,
+      "max_active": 8,
+      "respawn_ticks": 320,
+      "elite_upgrade_chance": 0.08,
+      "entries": [
+        {
+          "mob_id": "mob_corrupted_wolf",
+          "weight": 55,
+          "min_level": 3,
+          "max_level": 6
+        },
+        {
+          "mob_id": "mob_wandering_bandit",
+          "weight": 45,
+          "min_level": 4,
+          "max_level": 7
+        }
+      ]
+    },
+    {
+      "zone_id": "r1_frontier_ruins",
+      "center": [
+        -520,
+        68,
+        -80
+      ],
+      "radius": 32.0,
+      "max_active": 8,
+      "respawn_ticks": 360,
+      "elite_upgrade_chance": 0.12,
+      "entries": [
+        {
+          "mob_id": "mob_ruin_skeleton",
+          "weight": 50,
+          "min_level": 5,
+          "max_level": 8
+        },
+        {
+          "mob_id": "mob_arcane_golem_minor",
+          "weight": 35,
+          "min_level": 7,
+          "max_level": 10
+        },
+        {
+          "mob_id": "mob_twilight_alpha_wolf",
+          "weight": 15,
+          "min_level": 9,
+          "max_level": 10
+        }
+      ]
+    }
+  ],
+  "world_boss_altar": null
+}

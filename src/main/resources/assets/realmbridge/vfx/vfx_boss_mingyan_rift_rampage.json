@@ -1,0 +1,40 @@
+{
+  "id": "vfx_boss_mingyan_rift_rampage",
+  "system": "hybrid",
+  "element": "fire",
+  "priority": 0,
+  "duration_ticks": 54,
+  "palette": {
+    "primary": "#FF6418",
+    "secondary": "#67E8F9"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:black_flame_spark",
+      "count": 56,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 54,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.6,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_fusion_rift.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/holy_beam.png",
+    "width": 0.85,
+    "duration_ticks": 54
+  }
+}

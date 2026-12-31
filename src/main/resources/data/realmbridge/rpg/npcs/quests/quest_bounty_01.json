@@ -1,0 +1,41 @@
+{
+  "id": "quest_bounty_01",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_01.name",
+  "desc_key": "realmbridge.quest.quest_bounty_01.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_01.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 1,
+  "max_level": 12,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_01_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_goblin_scout",
+      "required_count": 10,
+      "desc_key": "realmbridge.quest.quest_bounty_01.obj_1",
+      "waypoint": [
+        -280,
+        65,
+        60
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 350,
+    "gold": 280,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 4
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

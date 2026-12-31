@@ -1,0 +1,40 @@
+{
+  "id": "vfx_boss_alkas_phase2_ignite",
+  "system": "western",
+  "element": "fire",
+  "priority": 0,
+  "duration_ticks": 48,
+  "palette": {
+    "primary": "#FF6418",
+    "secondary": "#2A0D30"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:black_flame_spark",
+      "count": 54,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 48,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.55,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_ring.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "shield": {
+    "texture": "realmbridge:textures/vfx/shield/energy_swirl_gold.png",
+    "fresnel_power": 2.0,
+    "duration_ticks": 48
+  }
+}

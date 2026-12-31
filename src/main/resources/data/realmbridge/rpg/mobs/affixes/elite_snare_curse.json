@@ -1,0 +1,23 @@
+{
+  "id": "elite_snare_curse",
+  "name_key": "realmbridge.mob_affix.elite_snare_curse.name",
+  "desc_key": "realmbridge.mob_affix.elite_snare_curse.desc",
+  "flavor": "hybrid",
+  "element": "dark",
+  "color_hex": "#A855F7",
+  "trigger_type": "periodic",
+  "interval_ticks": 200,
+  "hp_threshold": null,
+  "telegraph": {
+    "shape": "tracking_circle",
+    "duration_ticks": 30,
+    "lock_ticks_before_end": 10,
+    "danger_level": "high",
+    "style": "eastern_bagua"
+  },
+  "vfx_id": "vfx_elite_snare_curse",
+  "params": {
+    "radius": 2.8,
+    "root_duration_ticks": 50
+  }
+}

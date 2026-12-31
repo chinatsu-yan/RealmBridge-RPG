@@ -1,0 +1,263 @@
+{
+  "id": "loot_region1_normal",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 8,
+    "max": 18
+  },
+  "guaranteed_drops": [
+    {
+      "item_id": "quest_corrupted_wolf_fang",
+      "min_count": 1,
+      "max_count": 1,
+      "quest_id": "quest_main_04",
+      "chance": 0.85
+    },
+    {
+      "item_id": "quest_goblin_order",
+      "min_count": 1,
+      "max_count": 1,
+      "quest_id": "quest_side_r1_01",
+      "chance": 0.7
+    }
+  ],
+  "rolls": [
+    {
+      "pool_id": "gear",
+      "rolls": 1,
+      "chance": 0.22,
+      "entries": [
+        {
+          "item_id": "weapon_paladin_iron_greatsword",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_paladin_kite_shield",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_elementalist_apprentice_staff",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_elementalist_novice_grimoire",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_marksman_hunter_longbow",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_marksman_leather_quiver",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_blade_qingfeng_jian",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_blade_bamboo_sword_case",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_spear_ironwood_spear",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_spear_crimson_tassel",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "weapon_alchemy_bamboo_flute",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "offhand_alchemy_clay_censer",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "armor_novice_light_helmet",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "armor_novice_medium_chestplate",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "armor_novice_heavy_boots",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "mats",
+      "rolls": 1,
+      "chance": 0.35,
+      "entries": [
+        {
+          "item_id": "mat_enhance_stone_t1",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 2,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "consumable_hp_potion_minor",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 2,
+          "rarity_weights": {
+            "common": 65,
+            "uncommon": 30,
+            "rare": 5,
+            "epic": 0,
+            "legendary": 0
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": null
+}

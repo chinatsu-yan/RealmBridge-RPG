@@ -1,0 +1,37 @@
+{
+  "id": "mob_ashen_fallen_knight",
+  "name_key": "realmbridge.mob.mob_ashen_fallen_knight.name",
+  "system": "western",
+  "tier": "veteran",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_ashen_fallen_knight",
+  "element": "fire",
+  "base_level": 15,
+  "base_stats": {
+    "max_hp": 960,
+    "phys_atk": 62,
+    "magic_atk": 34,
+    "phys_def": 72,
+    "magic_def": 56,
+    "move_speed": 0.29,
+    "toughness": 140
+  },
+  "level_scaling": {
+    "hp_per_level": 86.4,
+    "atk_per_level": 5.0,
+    "def_per_level": 5.0
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_heavy_cleave"
+  ],
+  "xp_reward": 200,
+  "loot_table_id": "loot_dungeon_ashen_mob"
+}

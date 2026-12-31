@@ -1,0 +1,45 @@
+{
+  "id": "quest_side_r1_01",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r1_01.name",
+  "desc_key": "realmbridge.quest.quest_side_r1_01.desc",
+  "summary_key": "realmbridge.quest.quest_side_r1_01.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_twilight_captain",
+  "turn_in_npc_id": "npc_twilight_captain",
+  "required_level": 3,
+  "max_level": null,
+  "prereq_quest_ids": [],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r1_01_obj_1",
+      "type": "COLLECT_ITEM",
+      "target_id": "quest_goblin_order",
+      "required_count": 3,
+      "desc_key": "realmbridge.quest.quest_side_r1_01.obj_1",
+      "waypoint": [
+        -280,
+        65,
+        60
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 320,
+    "gold": 220,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 4
+      },
+      {
+        "item_id": "gem_west_physical_t1",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

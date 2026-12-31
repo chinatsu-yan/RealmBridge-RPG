@@ -1,0 +1,43 @@
+{
+  "id": "armor_radiant_leggings",
+  "category": "armor",
+  "slot": "leggings",
+  "system": "western",
+  "name_key": "realmbridge.item.armor_radiant_leggings.name",
+  "desc_key": "realmbridge.item.armor_radiant_leggings.desc",
+  "item_model": "armor_radiant_leggings",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "heavy",
+  "required_level": 15,
+  "item_level": 16,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 170,
+    "phys_def": 52,
+    "magic_def": 41
+  },
+  "affix_pool_tags": [
+    "armor",
+    "leggings",
+    "heavy"
+  ],
+  "set_id": "set_radiant_vow",
+  "unique_effect": null,
+  "sell_price_gold": 224,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

@@ -1,0 +1,36 @@
+{
+  "id": "weapon_paladin_iron_greatsword",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "western",
+  "name_key": "realmbridge.item.weapon_paladin_iron_greatsword.name",
+  "desc_key": "realmbridge.item.weapon_paladin_iron_greatsword.desc",
+  "item_model": "weapon_paladin_iron_greatsword",
+  "weapon_type": "greatsword",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "paladin",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_atk": 22,
+    "max_hp": 40
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

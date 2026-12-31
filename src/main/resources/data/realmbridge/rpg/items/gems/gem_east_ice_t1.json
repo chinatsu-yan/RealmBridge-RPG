@@ -1,0 +1,18 @@
+{
+  "id": "gem_east_ice_t1",
+  "name_key": "realmbridge.gem.gem_east_ice_t1.name",
+  "desc_key": "realmbridge.gem.gem_east_ice_t1.desc",
+  "item_model": "gem_east_ice_t1",
+  "system": "eastern",
+  "element": "ice",
+  "tier": 1,
+  "rarity": "common",
+  "stats": {
+    "ice_dmg": 0.025,
+    "magic_atk": 10
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 200,
+  "upgrade_result_id": "gem_east_ice_t2",
+  "unsocket_cost_gold": 0
+}

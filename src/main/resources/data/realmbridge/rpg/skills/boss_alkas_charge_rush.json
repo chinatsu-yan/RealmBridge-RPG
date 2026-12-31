@@ -1,0 +1,58 @@
+{
+  "id": "boss_alkas_charge_rush",
+  "owner_type": "boss",
+  "branch_id": null,
+  "slot_type": "boss_skill",
+  "unlock_level": 15,
+  "name_key": "realmbridge.skill.boss_alkas_charge_rush.name",
+  "desc_key": "realmbridge.skill.boss_alkas_charge_rush.desc",
+  "icon": "skill_paladin_x",
+  "system": "western",
+  "element": "fire",
+  "damage_type": "physical",
+  "cast_type": "windup",
+  "windup_ticks": 24,
+  "active_ticks": 16,
+  "recovery_ticks": 8,
+  "dodge_cancelable": false,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 180,
+  "stamina_cost": 0,
+  "resource_cost": 0,
+  "resource_gain": 0,
+  "damage_multiplier": 2.1,
+  "heal_multiplier": 0.0,
+  "hit_count": 1,
+  "stagger_damage": 0.0,
+  "grants_super_armor": true,
+  "iframe_ticks": 0,
+  "dash_distance": 14.0,
+  "hitbox": {
+    "shape": "line",
+    "range": 14.0,
+    "radius": 3.2,
+    "inner_radius": 0.0,
+    "width": 3.4,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": true,
+    "max_targets": 8
+  },
+  "telegraph": {
+    "shape": "line",
+    "duration_ticks": 24,
+    "lock_ticks_before_end": 0,
+    "danger_level": "high",
+    "style": "western_rune"
+  },
+  "effects": [
+    {
+      "type": "knockback",
+      "value": 1.8,
+      "target": "enemy"
+    }
+  ],
+  "vfx_id": "vfx_boss_alkas_charge_rush",
+  "sound_id": "realmbridge:boss.alkas_charge",
+  "animation_id": "charge_rush"
+}

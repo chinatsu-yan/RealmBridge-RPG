@@ -1,0 +1,69 @@
+{
+  "id": "blade_duelist_flash",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "blade_duelist",
+  "name_key": "realmbridge.class.blade_duelist_flash.name",
+  "desc_key": "realmbridge.class.blade_duelist_flash.desc",
+  "icon": "class_blade_duelist_flash",
+  "role": "melee_dps",
+  "stat_bonuses": {
+    "phys_atk": 50,
+    "haste": 0.16,
+    "crit_rate": 0.08,
+    "move_speed": 0.08
+  },
+  "core_mechanic": {
+    "id": "flash_afterimage_echo",
+    "name_key": "realmbridge.mechanic.flash_afterimage_echo.name",
+    "desc_key": "realmbridge.mechanic.flash_afterimage_echo.desc",
+    "trigger": "on_combo_finisher",
+    "params": {
+      "echo_delay_ticks": 12,
+      "echo_mult": 0.45
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "blade_duelist_z_flash_step",
+      "damage_mult_add": 0.35,
+      "cooldown_ticks_delta": -20,
+      "stagger_add": 6.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "blade_duelist_flash_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.blade_duelist_flash_t1.name",
+      "desc_key": "realmbridge.talent.blade_duelist_flash_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "blade_duelist_flash_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.blade_duelist_flash_t2.name",
+      "desc_key": "realmbridge.talent.blade_duelist_flash_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "blade_duelist_flash_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.blade_duelist_flash_t3.name",
+      "desc_key": "realmbridge.talent.blade_duelist_flash_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

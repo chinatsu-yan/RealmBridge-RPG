@@ -1,0 +1,52 @@
+{
+  "id": "common_dodge_roll",
+  "owner_type": "universal",
+  "branch_id": null,
+  "slot_type": "dodge",
+  "unlock_level": 1,
+  "name_key": "realmbridge.skill.common_dodge_roll.name",
+  "desc_key": "realmbridge.skill.common_dodge_roll.desc",
+  "icon": "skill_common_dodge",
+  "system": "universal",
+  "element": "physical",
+  "damage_type": "utility",
+  "cast_type": "instant",
+  "windup_ticks": 0,
+  "active_ticks": 7,
+  "recovery_ticks": 5,
+  "dodge_cancelable": false,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 12,
+  "stamina_cost": 30,
+  "resource_cost": 0,
+  "resource_gain": 0,
+  "damage_multiplier": 0.0,
+  "heal_multiplier": 0.0,
+  "hit_count": 1,
+  "stagger_damage": 0.0,
+  "grants_super_armor": false,
+  "iframe_ticks": 7,
+  "dash_distance": 4.0,
+  "hitbox": {
+    "shape": "self",
+    "range": 0.0,
+    "radius": 0.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 1
+  },
+  "telegraph": null,
+  "effects": [
+    {
+      "type": "perfect_dodge_window",
+      "duration_ticks": 7,
+      "stamina_refund": 15
+    }
+  ],
+  "vfx_id": "vfx_dodge_afterimage",
+  "sound_id": "realmbridge:action.dodge_roll",
+  "animation_id": "dodge_roll"
+}

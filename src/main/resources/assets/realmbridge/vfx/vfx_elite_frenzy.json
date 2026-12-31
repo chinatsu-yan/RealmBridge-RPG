@@ -1,0 +1,33 @@
+{
+  "id": "vfx_elite_frenzy",
+  "system": "universal",
+  "element": "fire",
+  "priority": 2,
+  "duration_ticks": 30,
+  "palette": {
+    "primary": "#DC2626",
+    "secondary": "#F97316"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "spiral",
+      "particle": "realmbridge:blood_spear_spark",
+      "count": 18,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 30,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "shield": {
+    "texture": "realmbridge:textures/vfx/shield/energy_swirl_gold.png",
+    "fresnel_power": 2.0,
+    "duration_ticks": 30
+  }
+}

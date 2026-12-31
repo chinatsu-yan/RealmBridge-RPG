@@ -1,0 +1,71 @@
+{
+  "id": "quest_main_13",
+  "quest_type": "main",
+  "chapter": 13,
+  "name_key": "realmbridge.quest.quest_main_13.name",
+  "desc_key": "realmbridge.quest.quest_main_13.desc",
+  "summary_key": "realmbridge.quest.quest_main_13.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_rift_observer",
+  "turn_in_npc_id": "npc_rift_observer",
+  "required_level": 21,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_12"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_13_obj_1",
+      "type": "REACH_ZONE",
+      "target_id": "region_rift_wasteland",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_13.obj_1",
+      "waypoint": [
+        0,
+        65,
+        -236
+      ]
+    },
+    {
+      "objective_id": "quest_main_13_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_hellflame_knight",
+      "required_count": 5,
+      "desc_key": "realmbridge.quest.quest_main_13.obj_2",
+      "waypoint": [
+        -120,
+        65,
+        -360
+      ]
+    },
+    {
+      "objective_id": "quest_main_13_obj_3",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_yin_sword_wraith",
+      "required_count": 5,
+      "desc_key": "realmbridge.quest.quest_main_13.obj_3",
+      "waypoint": [
+        120,
+        66,
+        -420
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 3400,
+    "gold": 1850,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t3",
+        "count": 6
+      },
+      {
+        "item_id": "quest_rift_crystal",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

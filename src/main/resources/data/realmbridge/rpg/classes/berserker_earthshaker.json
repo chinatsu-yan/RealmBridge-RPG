@@ -1,0 +1,17 @@
+{
+  "id": "berserker_earthshaker",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": false,
+  "unlock_level": 20,
+  "parent_id": "berserker",
+  "name_key": "realmbridge.class.berserker_earthshaker.name",
+  "desc_key": "realmbridge.class.berserker_earthshaker.desc",
+  "icon": "class_berserker_earthshaker",
+  "role": "melee_dps",
+  "stat_bonuses": {},
+  "core_mechanic": null,
+  "skill_overrides": [],
+  "solo_stance": null,
+  "talents": []
+}

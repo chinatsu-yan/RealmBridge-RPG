@@ -1,0 +1,219 @@
+{
+  "id": "dlg_npc_rift_observer",
+  "npc_id": "npc_rift_observer",
+  "entry_node_id": "greeting",
+  "nodes": {
+    "greeting": {
+      "speaker_key": "realmbridge.npc.npc_rift_observer.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.greeting",
+      "options": [
+        {
+          "option_id": "opt_svc_shop",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_svc_shop",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "shop"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_13",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_acc_quest_main_13",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_13"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_13"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_14",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_acc_quest_main_14",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_14"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_14"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_side_r3_01",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_acc_quest_side_r3_01",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_side_r3_01"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_side_r3_01"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_side_r3_02",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_acc_quest_side_r3_02",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_side_r3_02"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_side_r3_02"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_side_r3_03",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_acc_quest_side_r3_03",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_side_r3_03"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_side_r3_03"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_13",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_fin_quest_main_13",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_13"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_13"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_14",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_fin_quest_main_14",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_14"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_14"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_side_r3_01",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_fin_quest_side_r3_01",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_side_r3_01"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_side_r3_01"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_side_r3_02",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_fin_quest_side_r3_02",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_side_r3_02"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_side_r3_02"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_side_r3_03",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_fin_quest_side_r3_03",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_side_r3_03"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_side_r3_03"
+          }
+        },
+        {
+          "option_id": "opt_lore",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_lore",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "lore"
+          }
+        },
+        {
+          "option_id": "opt_bye",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_bye",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    },
+    "lore": {
+      "speaker_key": "realmbridge.npc.npc_rift_observer.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.lore",
+      "options": [
+        {
+          "option_id": "opt_back",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_back",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "greeting"
+          }
+        },
+        {
+          "option_id": "opt_lore_close",
+          "text_key": "realmbridge.dialogue.dlg_npc_rift_observer.opt_lore_close",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    }
+  }
+}

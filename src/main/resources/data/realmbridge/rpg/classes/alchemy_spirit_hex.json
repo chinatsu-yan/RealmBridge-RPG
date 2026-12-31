@@ -1,0 +1,69 @@
+{
+  "id": "alchemy_spirit_hex",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "alchemy_spirit",
+  "name_key": "realmbridge.class.alchemy_spirit_hex.name",
+  "desc_key": "realmbridge.class.alchemy_spirit_hex.desc",
+  "icon": "class_alchemy_spirit_hex",
+  "role": "support",
+  "stat_bonuses": {
+    "magic_atk": 56,
+    "nature_dmg": 0.22,
+    "dark_dmg": 0.16,
+    "crit_rate": 0.06
+  },
+  "core_mechanic": {
+    "id": "hex_soul_siphon",
+    "name_key": "realmbridge.mechanic.hex_soul_siphon.name",
+    "desc_key": "realmbridge.mechanic.hex_soul_siphon.desc",
+    "trigger": "on_dot_damage",
+    "params": {
+      "siphon_heal_ratio": 0.18,
+      "armor_shred_pct": 0.12
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "alchemy_spirit_c_venom_hex",
+      "damage_mult_add": 0.55,
+      "cooldown_ticks_delta": -20,
+      "stagger_add": 10.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "alchemy_spirit_hex_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.alchemy_spirit_hex_t1.name",
+      "desc_key": "realmbridge.talent.alchemy_spirit_hex_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "alchemy_spirit_hex_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.alchemy_spirit_hex_t2.name",
+      "desc_key": "realmbridge.talent.alchemy_spirit_hex_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "alchemy_spirit_hex_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.alchemy_spirit_hex_t3.name",
+      "desc_key": "realmbridge.talent.alchemy_spirit_hex_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

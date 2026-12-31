@@ -1,0 +1,45 @@
+{
+  "id": "quest_bounty_04",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_04.name",
+  "desc_key": "realmbridge.quest.quest_bounty_04.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_04.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 7,
+  "max_level": 15,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_04_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_twilight_alpha_wolf",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_bounty_04.obj_1",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 650,
+    "gold": 480,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 2
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

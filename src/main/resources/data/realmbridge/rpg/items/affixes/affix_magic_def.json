@@ -1,0 +1,64 @@
+{
+  "id": "affix_magic_def",
+  "name_key": "realmbridge.affix.affix_magic_def.name",
+  "stat_key": "magic_def",
+  "operation": "flat",
+  "allowed_slots": [
+    "helmet",
+    "chestplate",
+    "leggings",
+    "boots",
+    "offhand",
+    "relic"
+  ],
+  "slot_weights": {
+    "helmet": 120,
+    "chestplate": 120,
+    "leggings": 80,
+    "boots": 80,
+    "offhand": 80,
+    "relic": 80
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "min_ilvl": 1,
+      "max_ilvl": 6,
+      "weight": 100,
+      "min_value": 8,
+      "max_value": 12
+    },
+    {
+      "tier": 2,
+      "min_ilvl": 7,
+      "max_ilvl": 12,
+      "weight": 90,
+      "min_value": 18,
+      "max_value": 26
+    },
+    {
+      "tier": 3,
+      "min_ilvl": 13,
+      "max_ilvl": 18,
+      "weight": 80,
+      "min_value": 32,
+      "max_value": 46
+    },
+    {
+      "tier": 4,
+      "min_ilvl": 19,
+      "max_ilvl": 24,
+      "weight": 65,
+      "min_value": 50,
+      "max_value": 72
+    },
+    {
+      "tier": 5,
+      "min_ilvl": 25,
+      "max_ilvl": 30,
+      "weight": 45,
+      "min_value": 74,
+      "max_value": 107
+    }
+  ]
+}

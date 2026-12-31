@@ -1,0 +1,12 @@
+{
+  "id": "loot_prop_empty",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 0,
+    "max": 0
+  },
+  "guaranteed_drops": [],
+  "rolls": [],
+  "pity_token": null
+}

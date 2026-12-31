@@ -1,0 +1,132 @@
+{
+  "combat.basic_swing": {
+    "subtitle": "subtitles.realmbridge.combat.basic_swing",
+    "sounds": [
+      {
+        "name": "realmbridge:combat/basic_swing_1",
+        "volume": 0.85,
+        "pitch": 1.0
+      },
+      {
+        "name": "realmbridge:combat/basic_swing_2",
+        "volume": 0.85,
+        "pitch": 1.0
+      },
+      {
+        "name": "realmbridge:combat/basic_swing_3",
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "combat.dodge": {
+    "subtitle": "subtitles.realmbridge.combat.dodge",
+    "sounds": [
+      {
+        "name": "realmbridge:combat/dodge_1",
+        "volume": 0.78,
+        "pitch": 1.0
+      },
+      {
+        "name": "realmbridge:combat/dodge_2",
+        "volume": 0.78,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "combat.perfect_dodge": {
+    "subtitle": "subtitles.realmbridge.combat.perfect_dodge",
+    "sounds": [
+      {
+        "name": "realmbridge:combat/perfect_dodge",
+        "volume": 0.95,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "combat.stagger_break": {
+    "subtitle": "subtitles.realmbridge.combat.stagger_break",
+    "sounds": [
+      {
+        "name": "realmbridge:combat/stagger_break",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "combat.flask_use": {
+    "subtitle": "subtitles.realmbridge.combat.flask_use",
+    "sounds": [
+      {
+        "name": "realmbridge:combat/flask_use",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "skill.holy_slash": {
+    "subtitle": "subtitles.realmbridge.skill.holy_slash",
+    "sounds": [
+      {
+        "name": "realmbridge:skill/holy_slash_1",
+        "volume": 0.92,
+        "pitch": 1.0
+      },
+      {
+        "name": "realmbridge:skill/holy_slash_2",
+        "volume": 0.92,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "skill.arcane_cast": {
+    "subtitle": "subtitles.realmbridge.skill.arcane_cast",
+    "sounds": [
+      {
+        "name": "realmbridge:skill/arcane_cast_1",
+        "volume": 0.88,
+        "pitch": 1.0
+      },
+      {
+        "name": "realmbridge:skill/arcane_cast_2",
+        "volume": 0.88,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "skill.sword_qi": {
+    "subtitle": "subtitles.realmbridge.skill.sword_qi",
+    "sounds": [
+      {
+        "name": "realmbridge:skill/sword_qi_1",
+        "volume": 0.92,
+        "pitch": 1.0
+      },
+      {
+        "name": "realmbridge:skill/sword_qi_2",
+        "volume": 0.92,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "boss.alkas_ignite": {
+    "subtitle": "subtitles.realmbridge.boss.alkas_ignite",
+    "sounds": [
+      {
+        "name": "realmbridge:boss/alkas_ignite",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "boss.pillar_shatter": {
+    "subtitle": "subtitles.realmbridge.boss.pillar_shatter",
+    "sounds": [
+      {
+        "name": "realmbridge:boss/pillar_shatter",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  }
+}

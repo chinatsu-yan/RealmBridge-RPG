@@ -1,0 +1,47 @@
+{
+  "id": "quest_main_07",
+  "quest_type": "main",
+  "chapter": 7,
+  "name_key": "realmbridge.quest.quest_main_07.name",
+  "desc_key": "realmbridge.quest.quest_main_07.desc",
+  "summary_key": "realmbridge.quest.quest_main_07.summary",
+  "region_id": "city_xinglan",
+  "giver_npc_id": "npc_western_mentor",
+  "turn_in_npc_id": "npc_western_mentor",
+  "required_level": 10,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_06"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_07_obj_1",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "advance_branch",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_07.obj_1",
+      "waypoint": [
+        -28,
+        64,
+        12
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 900,
+    "gold": 580,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 6
+      },
+      {
+        "item_id": "mat_inherit_scroll",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

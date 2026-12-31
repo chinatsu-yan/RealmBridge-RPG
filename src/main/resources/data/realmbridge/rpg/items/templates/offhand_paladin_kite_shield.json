@@ -1,0 +1,37 @@
+{
+  "id": "offhand_paladin_kite_shield",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "western",
+  "name_key": "realmbridge.item.offhand_paladin_kite_shield.name",
+  "desc_key": "realmbridge.item.offhand_paladin_kite_shield.desc",
+  "item_model": "offhand_paladin_kite_shield",
+  "weapon_type": null,
+  "offhand_type": "shield",
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "paladin",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_def": 24,
+    "magic_def": 16,
+    "max_hp": 55
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

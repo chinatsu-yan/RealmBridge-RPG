@@ -1,0 +1,54 @@
+{
+  "id": "weapon_blade_taixu_lotus_jian",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.weapon_blade_taixu_lotus_jian.name",
+  "desc_key": "realmbridge.item.weapon_blade_taixu_lotus_jian.desc",
+  "item_model": "weapon_blade_taixu_lotus_jian",
+  "weapon_type": "jian",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "blade_duelist",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 188,
+    "crit_rate": 0.12,
+    "crit_dmg": 0.28,
+    "haste": 0.12,
+    "stagger_power": 0.18
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "taixu_lotus_proc",
+    "name_key": "realmbridge.effect.taixu_lotus_proc.name",
+    "desc_key": "realmbridge.effect.taixu_lotus_proc.desc",
+    "trigger": "on_perfect_dodge",
+    "cooldown_ticks": 40,
+    "params": {
+      "mult": 1.2,
+      "stagger": 25.0
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

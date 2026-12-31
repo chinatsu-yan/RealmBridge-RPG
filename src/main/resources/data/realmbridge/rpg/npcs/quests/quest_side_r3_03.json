@@ -1,0 +1,57 @@
+{
+  "id": "quest_side_r3_03",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r3_03.name",
+  "desc_key": "realmbridge.quest.quest_side_r3_03.desc",
+  "summary_key": "realmbridge.quest.quest_side_r3_03.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_rift_observer",
+  "turn_in_npc_id": "npc_dungeon_quartermaster",
+  "required_level": 26,
+  "max_level": null,
+  "prereq_quest_ids": [],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r3_03_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_array_guardian_puppet",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_side_r3_03.obj_1",
+      "waypoint": [
+        140,
+        76,
+        -692
+      ]
+    },
+    {
+      "objective_id": "quest_side_r3_03_obj_2",
+      "type": "COLLECT_ITEM",
+      "target_id": "quest_sword_soul_fragment",
+      "required_count": 3,
+      "desc_key": "realmbridge.quest.quest_side_r3_03.obj_2",
+      "waypoint": [
+        140,
+        76,
+        -692
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 4800,
+    "gold": 2800,
+    "items": [
+      {
+        "item_id": "token_taixu_token",
+        "count": 6
+      },
+      {
+        "item_id": "gem_east_physical_t3",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

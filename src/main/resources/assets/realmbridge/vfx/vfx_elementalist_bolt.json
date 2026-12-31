@@ -1,0 +1,33 @@
+{
+  "id": "vfx_elementalist_bolt",
+  "system": "western",
+  "element": "fire",
+  "priority": 1,
+  "duration_ticks": 12,
+  "palette": {
+    "primary": "#FF6418",
+    "secondary": "#FFE27A"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "trail",
+      "particle": "realmbridge:black_flame_spark",
+      "count": 10,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 12,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/sword_qi_trail.png",
+    "width": 0.85,
+    "duration_ticks": 12
+  }
+}

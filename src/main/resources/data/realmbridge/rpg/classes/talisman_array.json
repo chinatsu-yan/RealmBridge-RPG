@@ -1,0 +1,30 @@
+{
+  "id": "talisman_array",
+  "layer": "branch",
+  "system": "eastern",
+  "enabled_in_v1": false,
+  "unlock_level": 10,
+  "parent_id": "daoist",
+  "name_key": "realmbridge.class.talisman_array.name",
+  "desc_key": "realmbridge.class.talisman_array.desc",
+  "icon": "class_talisman_array",
+  "role": "magic_dps",
+  "primary_element": "lightning",
+  "allowed_weapon_types": [
+    "talisman_banner"
+  ],
+  "allowed_offhand_types": [
+    "censer"
+  ],
+  "allowed_armor_weights": [
+    "light"
+  ],
+  "specialization_ids": [
+    "talisman_array_thunder",
+    "talisman_array_bagua"
+  ],
+  "resource": null,
+  "skills": null,
+  "stat_bonuses": {},
+  "solo_stance": null
+}

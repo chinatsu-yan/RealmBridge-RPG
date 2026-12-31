@@ -1,0 +1,99 @@
+{
+  "id": "dlg_npc_forge_master",
+  "npc_id": "npc_forge_master",
+  "entry_node_id": "greeting",
+  "nodes": {
+    "greeting": {
+      "speaker_key": "realmbridge.npc.npc_forge_master.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_forge_master.greeting",
+      "options": [
+        {
+          "option_id": "opt_svc_enhance",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_svc_enhance",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "enhance"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_05",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_acc_quest_main_05",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_05"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_05"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_05",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_fin_quest_main_05",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_05"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_05"
+          }
+        },
+        {
+          "option_id": "opt_lore",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_lore",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "lore"
+          }
+        },
+        {
+          "option_id": "opt_bye",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_bye",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    },
+    "lore": {
+      "speaker_key": "realmbridge.npc.npc_forge_master.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_forge_master.lore",
+      "options": [
+        {
+          "option_id": "opt_back",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_back",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "greeting"
+          }
+        },
+        {
+          "option_id": "opt_lore_close",
+          "text_key": "realmbridge.dialogue.dlg_npc_forge_master.opt_lore_close",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    }
+  }
+}

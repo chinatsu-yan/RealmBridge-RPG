@@ -1,0 +1,36 @@
+{
+  "id": "weapon_alchemy_bamboo_flute",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.weapon_alchemy_bamboo_flute.name",
+  "desc_key": "realmbridge.item.weapon_alchemy_bamboo_flute.desc",
+  "item_model": "weapon_alchemy_bamboo_flute",
+  "weapon_type": "jade_flute",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "alchemy_spirit",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "magic_atk": 22,
+    "heal_power": 0.08
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

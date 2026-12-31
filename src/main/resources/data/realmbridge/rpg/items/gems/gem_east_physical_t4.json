@@ -1,0 +1,18 @@
+{
+  "id": "gem_east_physical_t4",
+  "name_key": "realmbridge.gem.gem_east_physical_t4.name",
+  "desc_key": "realmbridge.gem.gem_east_physical_t4.desc",
+  "item_model": "gem_east_physical_t4",
+  "system": "eastern",
+  "element": "physical",
+  "tier": 4,
+  "rarity": "epic",
+  "stats": {
+    "physical_dmg": 0.105,
+    "stagger_power": 0.126
+  },
+  "upgrade_cost_count": null,
+  "upgrade_cost_gold": 0,
+  "upgrade_result_id": null,
+  "unsocket_cost_gold": 0
+}

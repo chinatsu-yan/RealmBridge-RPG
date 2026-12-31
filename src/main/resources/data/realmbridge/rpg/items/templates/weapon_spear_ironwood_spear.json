@@ -1,0 +1,36 @@
+{
+  "id": "weapon_spear_ironwood_spear",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.weapon_spear_ironwood_spear.name",
+  "desc_key": "realmbridge.item.weapon_spear_ironwood_spear.desc",
+  "item_model": "weapon_spear_ironwood_spear",
+  "weapon_type": "spear",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "spear_martial",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "phys_atk": 24,
+    "max_hp": 35
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

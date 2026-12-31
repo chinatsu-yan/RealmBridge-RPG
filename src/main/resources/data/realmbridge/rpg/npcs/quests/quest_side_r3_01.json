@@ -1,0 +1,57 @@
+{
+  "id": "quest_side_r3_01",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r3_01.name",
+  "desc_key": "realmbridge.quest.quest_side_r3_01.desc",
+  "summary_key": "realmbridge.quest.quest_side_r3_01.summary",
+  "region_id": "region_rift_wasteland",
+  "giver_npc_id": "npc_rift_observer",
+  "turn_in_npc_id": "npc_rift_observer",
+  "required_level": 22,
+  "max_level": null,
+  "prereq_quest_ids": [],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r3_01_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_hellflame_knight",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_side_r3_01.obj_1",
+      "waypoint": [
+        -120,
+        65,
+        -360
+      ]
+    },
+    {
+      "objective_id": "quest_side_r3_01_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_rift_void_construct",
+      "required_count": 5,
+      "desc_key": "realmbridge.quest.quest_side_r3_01.obj_2",
+      "waypoint": [
+        -120,
+        65,
+        -360
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 3300,
+    "gold": 1900,
+    "items": [
+      {
+        "item_id": "relic_dragonheart_orb",
+        "count": 1
+      },
+      {
+        "item_id": "mat_enhance_stone_t3",
+        "count": 5
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

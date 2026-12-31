@@ -1,0 +1,38 @@
+{
+  "id": "mob_rift_dual_warden",
+  "name_key": "realmbridge.mob.mob_rift_dual_warden.name",
+  "system": "hybrid",
+  "tier": "elite",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_rift_dual_warden",
+  "element": "dark",
+  "base_level": 28,
+  "base_stats": {
+    "max_hp": 4600,
+    "phys_atk": 152,
+    "magic_atk": 140,
+    "phys_def": 165,
+    "magic_def": 160,
+    "move_speed": 0.31,
+    "toughness": 440
+  },
+  "level_scaling": {
+    "hp_per_level": 414.0,
+    "atk_per_level": 12.2,
+    "def_per_level": 11.6
+  },
+  "ai_profile": "elite_bruiser",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 2,
+    "max": 2
+  },
+  "skill_ids": [
+    "mob_skill_rift_slam",
+    "mob_skill_sword_wave"
+  ],
+  "xp_reward": 1150,
+  "loot_table_id": "loot_region3_elite"
+}

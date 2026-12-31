@@ -1,0 +1,160 @@
+{
+  "id": "region_rift_wasteland",
+  "name_key": "realmbridge.region.region_rift_wasteland.name",
+  "desc_key": "realmbridge.region.region_rift_wasteland.desc",
+  "system": "hybrid",
+  "region_type": "wild_zone",
+  "dimension": "minecraft:overworld",
+  "level_range": {
+    "min": 21,
+    "max": 30
+  },
+  "bounds": {
+    "min_x": -320,
+    "min_y": 0,
+    "min_z": -800,
+    "max_x": 320,
+    "max_y": 256,
+    "max_z": -161
+  },
+  "rules": {
+    "pvp_enabled": false,
+    "block_break_allowed": false,
+    "block_place_allowed": false,
+    "natural_vanilla_spawns": false,
+    "combat_enabled": true,
+    "safe_regen_hp_pct_per_sec": 0.0
+  },
+  "waystones": [
+    {
+      "id": "ws_rift_outpost",
+      "name_key": "realmbridge.waystone.ws_rift_outpost.name",
+      "pos": [
+        0,
+        65,
+        -236
+      ],
+      "safe_radius": 18.0,
+      "default_unlocked": false
+    },
+    {
+      "id": "ws_taixu_gate",
+      "name_key": "realmbridge.waystone.ws_taixu_gate.name",
+      "pos": [
+        128,
+        76,
+        -680
+      ],
+      "safe_radius": 18.0,
+      "default_unlocked": false
+    }
+  ],
+  "dungeon_portals": [
+    {
+      "dungeon_id": "taixu_sword_tomb",
+      "pos": [
+        140,
+        76,
+        -692
+      ],
+      "name_key": "realmbridge.portal.r3_taixu.name"
+    }
+  ],
+  "spawner_zones": [
+    {
+      "zone_id": "r3_flame_fault",
+      "center": [
+        -120,
+        65,
+        -360
+      ],
+      "radius": 34.0,
+      "max_active": 8,
+      "respawn_ticks": 360,
+      "elite_upgrade_chance": 0.16,
+      "entries": [
+        {
+          "mob_id": "mob_hellflame_knight",
+          "weight": 60,
+          "min_level": 21,
+          "max_level": 26
+        },
+        {
+          "mob_id": "mob_rift_void_construct",
+          "weight": 40,
+          "min_level": 23,
+          "max_level": 27
+        }
+      ]
+    },
+    {
+      "zone_id": "r3_sword_scar",
+      "center": [
+        120,
+        66,
+        -420
+      ],
+      "radius": 34.0,
+      "max_active": 8,
+      "respawn_ticks": 360,
+      "elite_upgrade_chance": 0.16,
+      "entries": [
+        {
+          "mob_id": "mob_yin_sword_wraith",
+          "weight": 60,
+          "min_level": 22,
+          "max_level": 27
+        },
+        {
+          "mob_id": "mob_rift_void_construct",
+          "weight": 40,
+          "min_level": 24,
+          "max_level": 28
+        }
+      ]
+    },
+    {
+      "zone_id": "r3_abyss_verge",
+      "center": [
+        0,
+        68,
+        -620
+      ],
+      "radius": 36.0,
+      "max_active": 7,
+      "respawn_ticks": 420,
+      "elite_upgrade_chance": 0.22,
+      "entries": [
+        {
+          "mob_id": "mob_hellflame_knight",
+          "weight": 35,
+          "min_level": 25,
+          "max_level": 29
+        },
+        {
+          "mob_id": "mob_yin_sword_wraith",
+          "weight": 35,
+          "min_level": 25,
+          "max_level": 29
+        },
+        {
+          "mob_id": "mob_rift_dual_warden",
+          "weight": 30,
+          "min_level": 27,
+          "max_level": 30
+        }
+      ]
+    }
+  ],
+  "world_boss_altar": {
+    "boss_id": "boss_mingyan",
+    "pos": [
+      0,
+      66,
+      -480
+    ],
+    "respawn_ticks": 36000,
+    "summon_item_id": "quest_rift_crystal",
+    "announce_radius": 240.0
+  }
+}

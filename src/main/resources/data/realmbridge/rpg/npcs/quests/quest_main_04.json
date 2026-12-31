@@ -1,0 +1,71 @@
+{
+  "id": "quest_main_04",
+  "quest_type": "main",
+  "chapter": 4,
+  "name_key": "realmbridge.quest.quest_main_04.name",
+  "desc_key": "realmbridge.quest.quest_main_04.desc",
+  "summary_key": "realmbridge.quest.quest_main_04.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_twilight_captain",
+  "turn_in_npc_id": "npc_twilight_captain",
+  "required_level": 4,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_03"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_04_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_goblin_scout",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_main_04.obj_1",
+      "waypoint": [
+        -280,
+        65,
+        60
+      ]
+    },
+    {
+      "objective_id": "quest_main_04_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_corrupted_wolf",
+      "required_count": 5,
+      "desc_key": "realmbridge.quest.quest_main_04.obj_2",
+      "waypoint": [
+        -370,
+        66,
+        -40
+      ]
+    },
+    {
+      "objective_id": "quest_main_04_obj_3",
+      "type": "COLLECT_ITEM",
+      "target_id": "quest_corrupted_wolf_fang",
+      "required_count": 4,
+      "desc_key": "realmbridge.quest.quest_main_04.obj_3",
+      "waypoint": [
+        -370,
+        66,
+        -40
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 380,
+    "gold": 260,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 5
+      },
+      {
+        "item_id": "acc_iron_signet_ring",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

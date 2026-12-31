@@ -1,0 +1,60 @@
+{
+  "id": "quest_main_10",
+  "quest_type": "main",
+  "chapter": 10,
+  "name_key": "realmbridge.quest.quest_main_10.name",
+  "desc_key": "realmbridge.quest.quest_main_10.desc",
+  "summary_key": "realmbridge.quest.quest_main_10.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_dungeon_quartermaster",
+  "turn_in_npc_id": "npc_dungeon_quartermaster",
+  "required_level": 15,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_09"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_10_obj_1",
+      "type": "COMPLETE_DUNGEON",
+      "target_id": "ashen_sanctum",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_10.obj_1",
+      "waypoint": [
+        472,
+        70,
+        108
+      ],
+      "difficulty": "normal"
+    },
+    {
+      "objective_id": "quest_main_10_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "boss_alkas",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_10.obj_2",
+      "waypoint": [
+        472,
+        70,
+        108
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 2400,
+    "gold": 1300,
+    "items": [
+      {
+        "item_id": "token_ashen_crest",
+        "count": 6
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 3
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

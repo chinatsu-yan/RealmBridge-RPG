@@ -1,0 +1,225 @@
+{
+  "id": "boss_xuanxiao",
+  "name_key": "realmbridge.boss.boss_xuanxiao.name",
+  "title_key": "realmbridge.boss.boss_xuanxiao.title",
+  "system": "eastern",
+  "entity_model_id": "boss_xuanxiao",
+  "emissive_texture": "textures/entity/boss/boss_xuanxiao_emissive.png",
+  "hitbox_width": 1.3,
+  "hitbox_height": 4.0,
+  "uses_part_entities": false,
+  "part_sockets": [],
+  "part_socket_configs": [],
+  "encounter_type": "dungeon_boss",
+  "dynamic_participant_scaling": false,
+  "difficulties": {
+    "normal": {
+      "level": 25,
+      "base_stats": {
+        "max_hp": 26000,
+        "phys_atk": 195,
+        "magic_atk": 180,
+        "phys_def": 185,
+        "magic_def": 185,
+        "toughness": 720
+      },
+      "stagger_duration_ticks": 100,
+      "stagger_damage_mult": 1.35,
+      "loot_table_id": "loot_boss_xuanxiao_normal"
+    },
+    "hard": {
+      "level": 30,
+      "base_stats": {
+        "max_hp": 42000,
+        "phys_atk": 265,
+        "magic_atk": 245,
+        "phys_def": 245,
+        "magic_def": 245,
+        "toughness": 920
+      },
+      "stagger_duration_ticks": 100,
+      "stagger_damage_mult": 1.35,
+      "loot_table_id": "loot_boss_xuanxiao_hard"
+    }
+  },
+  "party_scaling": {
+    "1": {
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "toughness_mult": 1.0
+    },
+    "2": {
+      "hp_mult": 1.65,
+      "atk_mult": 1.05,
+      "toughness_mult": 1.35
+    },
+    "3": {
+      "hp_mult": 2.3,
+      "atk_mult": 1.1,
+      "toughness_mult": 1.7
+    },
+    "4": {
+      "hp_mult": 2.9,
+      "atk_mult": 1.15,
+      "toughness_mult": 2.0
+    }
+  },
+  "element_affinities": {
+    "weak_to": [
+      "fire",
+      "dark"
+    ],
+    "resistant_to": [
+      "physical",
+      "lightning"
+    ]
+  },
+  "animations": {
+    "idle": "idle",
+    "move": "move_glide",
+    "staggered": "staggered",
+    "death": "death",
+    "sword_pierce": "sword_pierce",
+    "triple_blink_slash": "triple_blink_slash",
+    "blade_storm": "blade_storm",
+    "phase2_bagua_ascend": "phase2_bagua_ascend",
+    "phase3_wanjian": "phase3_wanjian"
+  },
+  "phases": [
+    {
+      "phase_id": "phase_1_sword_arts",
+      "trigger_hp_pct": 1.0,
+      "hard_only": false,
+      "transition_skill_id": null,
+      "skill_rotation": [
+        {
+          "skill_id": "boss_xuanxiao_sword_pierce",
+          "weight": 35,
+          "cooldown_ticks": 90,
+          "min_range": 0.0,
+          "max_range": 20.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_triple_blink",
+          "weight": 35,
+          "cooldown_ticks": 180,
+          "min_range": 0.0,
+          "max_range": 14.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_blade_storm",
+          "weight": 30,
+          "cooldown_ticks": 160,
+          "min_range": 0.0,
+          "max_range": 10.0,
+          "hard_only": false
+        }
+      ],
+      "mechanic": null
+    },
+    {
+      "phase_id": "phase_2_bagua_array",
+      "trigger_hp_pct": 0.6,
+      "hard_only": false,
+      "transition_skill_id": "boss_xuanxiao_bagua_ascend",
+      "skill_rotation": [
+        {
+          "skill_id": "boss_xuanxiao_sword_pierce",
+          "weight": 30,
+          "cooldown_ticks": 85,
+          "min_range": 0.0,
+          "max_range": 20.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_triple_blink",
+          "weight": 35,
+          "cooldown_ticks": 165,
+          "min_range": 0.0,
+          "max_range": 14.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_blade_storm",
+          "weight": 25,
+          "cooldown_ticks": 150,
+          "min_range": 0.0,
+          "max_range": 10.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_sword_rain",
+          "weight": 10,
+          "cooldown_ticks": 300,
+          "min_range": 0.0,
+          "max_range": 24.0,
+          "hard_only": false
+        }
+      ],
+      "mechanic": {
+        "id": "bagua_array_nodes",
+        "prop_entity_id": "prop_bagua_node",
+        "count_by_party_size": {
+          "1": 2,
+          "2": 3,
+          "3": 4,
+          "4": 4
+        },
+        "time_limit_ticks": 360,
+        "fail_skill_id": "boss_xuanxiao_sword_rain",
+        "solo_adaptation_rule": "sequential_step_2_nodes_within_360_ticks"
+      }
+    },
+    {
+      "phase_id": "phase_3_wanjian_guizong",
+      "trigger_hp_pct": 0.25,
+      "hard_only": true,
+      "transition_skill_id": "boss_xuanxiao_wanjian",
+      "skill_rotation": [
+        {
+          "skill_id": "boss_xuanxiao_wanjian",
+          "weight": 25,
+          "cooldown_ticks": 600,
+          "min_range": 0.0,
+          "max_range": 20.0,
+          "hard_only": true
+        },
+        {
+          "skill_id": "boss_xuanxiao_triple_blink",
+          "weight": 35,
+          "cooldown_ticks": 150,
+          "min_range": 0.0,
+          "max_range": 14.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_sword_pierce",
+          "weight": 20,
+          "cooldown_ticks": 80,
+          "min_range": 0.0,
+          "max_range": 20.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_xuanxiao_blade_storm",
+          "weight": 20,
+          "cooldown_ticks": 140,
+          "min_range": 0.0,
+          "max_range": 10.0,
+          "hard_only": false
+        }
+      ],
+      "mechanic": {
+        "id": "wanjian_interrupt_check",
+        "prop_entity_id": null,
+        "channel_ticks": 160,
+        "base_interrupt_stagger": 140.0,
+        "execute_stagger_ticks": 120,
+        "solo_adaptation_rule": "1x_stagger_threshold_for_solo_reliable_interrupt"
+      }
+    }
+  ],
+  "xp_reward": 4200
+}

@@ -1,0 +1,234 @@
+{
+  "id": "dlg_npc_qinglan_hermit",
+  "npc_id": "npc_qinglan_hermit",
+  "entry_node_id": "greeting",
+  "nodes": {
+    "greeting": {
+      "speaker_key": "realmbridge.npc.npc_qinglan_hermit.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.greeting",
+      "options": [
+        {
+          "option_id": "opt_svc_shop",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_svc_shop",
+          "option_type": "service",
+          "conditions": [],
+          "action": {
+            "type": "open_service",
+            "target": "shop"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_09",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_acc_quest_main_09",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_09"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_09"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_main_11",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_acc_quest_main_11",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_main_11"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_main_11"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_side_r2_01",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_acc_quest_side_r2_01",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_side_r2_01"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_side_r2_01"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_side_r2_02",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_acc_quest_side_r2_02",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_side_r2_02"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_side_r2_02"
+          }
+        },
+        {
+          "option_id": "opt_acc_quest_side_r2_03",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_acc_quest_side_r2_03",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_available",
+              "quest_id": "quest_side_r2_03"
+            }
+          ],
+          "action": {
+            "type": "accept_quest",
+            "target": "quest_side_r2_03"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_08",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_fin_quest_main_08",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_08"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_08"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_09",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_fin_quest_main_09",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_09"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_09"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_main_11",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_fin_quest_main_11",
+          "option_type": "main_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_main_11"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_main_11"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_side_r2_01",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_fin_quest_side_r2_01",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_side_r2_01"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_side_r2_01"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_side_r2_02",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_fin_quest_side_r2_02",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_side_r2_02"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_side_r2_02"
+          }
+        },
+        {
+          "option_id": "opt_fin_quest_side_r2_03",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_fin_quest_side_r2_03",
+          "option_type": "side_quest",
+          "conditions": [
+            {
+              "type": "quest_ready",
+              "quest_id": "quest_side_r2_03"
+            }
+          ],
+          "action": {
+            "type": "complete_quest",
+            "target": "quest_side_r2_03"
+          }
+        },
+        {
+          "option_id": "opt_lore",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_lore",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "lore"
+          }
+        },
+        {
+          "option_id": "opt_bye",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_bye",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    },
+    "lore": {
+      "speaker_key": "realmbridge.npc.npc_qinglan_hermit.name",
+      "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.lore",
+      "options": [
+        {
+          "option_id": "opt_back",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_back",
+          "option_type": "dialogue",
+          "conditions": [],
+          "action": {
+            "type": "goto",
+            "target": "greeting"
+          }
+        },
+        {
+          "option_id": "opt_lore_close",
+          "text_key": "realmbridge.dialogue.dlg_npc_qinglan_hermit.opt_lore_close",
+          "option_type": "close",
+          "conditions": [],
+          "action": {
+            "type": "close",
+            "target": ""
+          }
+        }
+      ]
+    }
+  }
+}

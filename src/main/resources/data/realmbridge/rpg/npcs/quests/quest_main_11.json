@@ -1,0 +1,47 @@
+{
+  "id": "quest_main_11",
+  "quest_type": "main",
+  "chapter": 11,
+  "name_key": "realmbridge.quest.quest_main_11.name",
+  "desc_key": "realmbridge.quest.quest_main_11.desc",
+  "summary_key": "realmbridge.quest.quest_main_11.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_qinglan_hermit",
+  "turn_in_npc_id": "npc_qinglan_hermit",
+  "required_level": 17,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_10"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_11_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_bamboo_demon_general",
+      "required_count": 2,
+      "desc_key": "realmbridge.quest.quest_main_11.obj_1",
+      "waypoint": [
+        540,
+        72,
+        -120
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 2600,
+    "gold": 1400,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 10
+      },
+      {
+        "item_id": "mat_flask_upgrade_essence",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "affix_crit_rate",
+  "name_key": "realmbridge.affix.affix_crit_rate.name",
+  "stat_key": "crit_rate",
+  "operation": "flat",
+  "allowed_slots": [
+    "mainhand",
+    "offhand",
+    "helmet",
+    "necklace",
+    "ring",
+    "relic"
+  ],
+  "slot_weights": {
+    "mainhand": 120,
+    "offhand": 120,
+    "helmet": 80,
+    "necklace": 80,
+    "ring": 80,
+    "relic": 80
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "min_ilvl": 1,
+      "max_ilvl": 6,
+      "weight": 100,
+      "min_value": 0.015,
+      "max_value": 0.0217
+    },
+    {
+      "tier": 2,
+      "min_ilvl": 7,
+      "max_ilvl": 12,
+      "weight": 90,
+      "min_value": 0.025,
+      "max_value": 0.0362
+    },
+    {
+      "tier": 3,
+      "min_ilvl": 13,
+      "max_ilvl": 18,
+      "weight": 80,
+      "min_value": 0.04,
+      "max_value": 0.058
+    },
+    {
+      "tier": 4,
+      "min_ilvl": 19,
+      "max_ilvl": 24,
+      "weight": 65,
+      "min_value": 0.055,
+      "max_value": 0.0798
+    },
+    {
+      "tier": 5,
+      "min_ilvl": 25,
+      "max_ilvl": 30,
+      "weight": 45,
+      "min_value": 0.075,
+      "max_value": 0.1087
+    }
+  ]
+}

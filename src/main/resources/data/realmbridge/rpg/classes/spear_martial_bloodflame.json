@@ -1,0 +1,70 @@
+{
+  "id": "spear_martial_bloodflame",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "spear_martial",
+  "name_key": "realmbridge.class.spear_martial_bloodflame.name",
+  "desc_key": "realmbridge.class.spear_martial_bloodflame.desc",
+  "icon": "class_spear_martial_bloodflame",
+  "role": "melee_dps",
+  "stat_bonuses": {
+    "max_hp": 220,
+    "phys_atk": 52,
+    "fire_dmg": 0.2,
+    "lifesteal": 0.06
+  },
+  "core_mechanic": {
+    "id": "bloodflame_undying",
+    "name_key": "realmbridge.mechanic.bloodflame_undying.name",
+    "desc_key": "realmbridge.mechanic.bloodflame_undying.desc",
+    "trigger": "passive_missing_hp",
+    "params": {
+      "dmg_per_10pct_missing": 0.04,
+      "lifesteal_per_10pct": 0.03,
+      "shield_pct": 0.18
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "spear_martial_x_whirl_sweep",
+      "damage_mult_add": 0.45,
+      "cooldown_ticks_delta": -10,
+      "stagger_add": 14.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "spear_martial_bloodflame_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.spear_martial_bloodflame_t1.name",
+      "desc_key": "realmbridge.talent.spear_martial_bloodflame_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "spear_martial_bloodflame_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.spear_martial_bloodflame_t2.name",
+      "desc_key": "realmbridge.talent.spear_martial_bloodflame_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "spear_martial_bloodflame_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.spear_martial_bloodflame_t3.name",
+      "desc_key": "realmbridge.talent.spear_martial_bloodflame_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

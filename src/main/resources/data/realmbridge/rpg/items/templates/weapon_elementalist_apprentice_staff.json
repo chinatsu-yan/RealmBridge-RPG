@@ -1,0 +1,36 @@
+{
+  "id": "weapon_elementalist_apprentice_staff",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "western",
+  "name_key": "realmbridge.item.weapon_elementalist_apprentice_staff.name",
+  "desc_key": "realmbridge.item.weapon_elementalist_apprentice_staff.desc",
+  "item_model": "weapon_elementalist_apprentice_staff",
+  "weapon_type": "staff",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "elementalist",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "magic_atk": 25,
+    "crit_rate": 0.03
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

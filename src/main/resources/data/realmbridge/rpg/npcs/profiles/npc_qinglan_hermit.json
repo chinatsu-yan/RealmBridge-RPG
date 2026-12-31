@@ -1,0 +1,44 @@
+{
+  "id": "npc_qinglan_hermit",
+  "name_key": "realmbridge.npc.npc_qinglan_hermit.name",
+  "title_key": "realmbridge.npc.npc_qinglan_hermit.title",
+  "system": "eastern",
+  "role": "quest_giver",
+  "region_id": "region_qinglan_bamboo",
+  "pos": [
+    215,
+    68,
+    -14
+  ],
+  "yaw": -90.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_qinglan_hermit.png",
+    "slim_arms": true,
+    "accessory_model": "npc_daoist_crown",
+    "held_item_id": "weapon_alchemy_emerald_flute"
+  },
+  "dialogue_id": "dlg_npc_qinglan_hermit",
+  "services": [
+    "shop"
+  ],
+  "shop_items": [
+    {
+      "offer_id": "ql_pill",
+      "item_id": "consumable_qi_elixir_minor",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 80,
+      "required_level": 11,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "ql_recall",
+      "item_id": "consumable_return_scroll",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 35,
+      "required_level": 1,
+      "daily_limit": 0
+    }
+  ]
+}

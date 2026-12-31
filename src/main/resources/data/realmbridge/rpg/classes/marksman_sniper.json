@@ -1,0 +1,70 @@
+{
+  "id": "marksman_sniper",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "marksman",
+  "name_key": "realmbridge.class.marksman_sniper.name",
+  "desc_key": "realmbridge.class.marksman_sniper.desc",
+  "icon": "class_marksman_sniper",
+  "role": "ranged_dps",
+  "stat_bonuses": {
+    "phys_atk": 58,
+    "crit_rate": 0.12,
+    "crit_dmg": 0.28,
+    "phys_pen": 45
+  },
+  "core_mechanic": {
+    "id": "sniper_weakpoint",
+    "name_key": "realmbridge.mechanic.sniper_weakpoint.name",
+    "desc_key": "realmbridge.mechanic.sniper_weakpoint.desc",
+    "trigger": "on_marked_hit",
+    "params": {
+      "guaranteed_crit": true,
+      "bonus_pen_pct": 0.3,
+      "bonus_stagger": 20.0
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "marksman_x_piercing_snipe",
+      "damage_mult_add": 0.7,
+      "cooldown_ticks_delta": -10,
+      "stagger_add": 15.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "marksman_sniper_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.marksman_sniper_t1.name",
+      "desc_key": "realmbridge.talent.marksman_sniper_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "marksman_sniper_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.marksman_sniper_t2.name",
+      "desc_key": "realmbridge.talent.marksman_sniper_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "marksman_sniper_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.marksman_sniper_t3.name",
+      "desc_key": "realmbridge.talent.marksman_sniper_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

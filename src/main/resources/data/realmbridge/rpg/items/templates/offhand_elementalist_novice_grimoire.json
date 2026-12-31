@@ -1,0 +1,37 @@
+{
+  "id": "offhand_elementalist_novice_grimoire",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "western",
+  "name_key": "realmbridge.item.offhand_elementalist_novice_grimoire.name",
+  "desc_key": "realmbridge.item.offhand_elementalist_novice_grimoire.desc",
+  "item_model": "offhand_elementalist_novice_grimoire",
+  "weapon_type": null,
+  "offhand_type": "grimoire",
+  "armor_weight": "none",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": "elementalist",
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "magic_atk": 14,
+    "cdr": 0.03,
+    "magic_def": 14
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 18,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

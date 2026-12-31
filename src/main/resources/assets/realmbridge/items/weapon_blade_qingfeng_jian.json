@@ -1,0 +1,77 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "fixed"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "realmbridge:item/icon/weapon_blade_qingfeng_jian"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "realmbridge:enhance_level",
+      "scale": 1.0,
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "realmbridge:item/3d/weapon_blade_qingfeng_jian"
+      },
+      "entries": [
+        {
+          "threshold": 5.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/weapon_blade_qingfeng_jian"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/overlay/weapon_blade_qingfeng_jian_p5"
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 10.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/weapon_blade_qingfeng_jian"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/overlay/weapon_blade_qingfeng_jian_p10"
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 15.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/weapon_blade_qingfeng_jian"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "realmbridge:item/3d/overlay/weapon_blade_qingfeng_jian_p15"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vfx_blade_lotus_flurry",
+  "system": "eastern",
+  "element": "ice",
+  "priority": 1,
+  "duration_ticks": 22,
+  "palette": {
+    "primary": "#14B8A6",
+    "secondary": "#67E8F9"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "spiral",
+      "particle": "realmbridge:azure_lotus_petal",
+      "count": 28,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 22,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "slash_arc": {
+    "texture": "realmbridge:textures/vfx/slash/slash_east_ink_jade.png",
+    "dual_layer_anti_washout": true,
+    "arc_degrees": 135.0,
+    "radius": 3.2,
+    "duration_ticks": 14
+  },
+  "afterimage": {
+    "sample_interval_ticks": 2,
+    "max_ghosts": 4,
+    "start_alpha": 0.55,
+    "tint": "#14B8A6"
+  }
+}

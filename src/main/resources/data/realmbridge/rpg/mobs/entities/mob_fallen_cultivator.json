@@ -1,0 +1,37 @@
+{
+  "id": "mob_fallen_cultivator",
+  "name_key": "realmbridge.mob.mob_fallen_cultivator.name",
+  "system": "eastern",
+  "tier": "veteran",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_fallen_cultivator",
+  "element": "physical",
+  "base_level": 17,
+  "base_stats": {
+    "max_hp": 1150,
+    "phys_atk": 74,
+    "magic_atk": 58,
+    "phys_def": 72,
+    "magic_def": 66,
+    "move_speed": 0.34,
+    "toughness": 175
+  },
+  "level_scaling": {
+    "hp_per_level": 103.5,
+    "atk_per_level": 5.9,
+    "def_per_level": 5.0
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_sword_wave"
+  ],
+  "xp_reward": 260,
+  "loot_table_id": "loot_region2_veteran"
+}

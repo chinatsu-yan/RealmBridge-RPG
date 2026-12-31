@@ -1,0 +1,44 @@
+{
+  "id": "armor_taixu_helmet",
+  "category": "armor",
+  "slot": "helmet",
+  "system": "eastern",
+  "name_key": "realmbridge.item.armor_taixu_helmet.name",
+  "desc_key": "realmbridge.item.armor_taixu_helmet.desc",
+  "item_model": "armor_taixu_helmet",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "medium",
+  "required_level": 25,
+  "item_level": 27,
+  "required_branch": null,
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "max_hp": 238,
+    "phys_def": 64,
+    "magic_def": 60,
+    "crit_dmg": 0.08
+  },
+  "affix_pool_tags": [
+    "armor",
+    "helmet",
+    "medium"
+  ],
+  "set_id": "set_taixu_sword",
+  "unique_effect": null,
+  "sell_price_gold": 378,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

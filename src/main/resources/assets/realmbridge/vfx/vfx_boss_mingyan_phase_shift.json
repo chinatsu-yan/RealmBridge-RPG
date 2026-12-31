@@ -1,0 +1,40 @@
+{
+  "id": "vfx_boss_mingyan_phase_shift",
+  "system": "hybrid",
+  "element": "dark",
+  "priority": 0,
+  "duration_ticks": 36,
+  "palette": {
+    "primary": "#FF6418",
+    "secondary": "#14B8A6"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:talisman_seal",
+      "count": 44,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 36,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.5,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_fusion_rift.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "shield": {
+    "texture": "realmbridge:textures/vfx/shield/stagger_ring.png",
+    "fresnel_power": 2.0,
+    "duration_ticks": 36
+  }
+}

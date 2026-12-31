@@ -1,0 +1,28 @@
+{
+  "id": "npc_eastern_mentor",
+  "name_key": "realmbridge.npc.npc_eastern_mentor.name",
+  "title_key": "realmbridge.npc.npc_eastern_mentor.title",
+  "system": "eastern",
+  "role": "class_mentor",
+  "region_id": "city_xinglan",
+  "pos": [
+    28,
+    64,
+    12
+  ],
+  "yaw": 90.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_eastern_mentor.png",
+    "slim_arms": false,
+    "accessory_model": "npc_daoist_crown",
+    "held_item_id": "weapon_blade_liuguang_jian"
+  },
+  "dialogue_id": "dlg_npc_eastern_mentor",
+  "services": [
+    "class_select",
+    "branch_advance",
+    "spec_select",
+    "respec"
+  ],
+  "shop_items": []
+}

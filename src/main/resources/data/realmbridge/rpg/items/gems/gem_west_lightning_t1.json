@@ -1,0 +1,18 @@
+{
+  "id": "gem_west_lightning_t1",
+  "name_key": "realmbridge.gem.gem_west_lightning_t1.name",
+  "desc_key": "realmbridge.gem.gem_west_lightning_t1.desc",
+  "item_model": "gem_west_lightning_t1",
+  "system": "western",
+  "element": "lightning",
+  "tier": 1,
+  "rarity": "common",
+  "stats": {
+    "lightning_dmg": 0.025,
+    "haste": 0.02
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 200,
+  "upgrade_result_id": "gem_west_lightning_t2",
+  "unsocket_cost_gold": 0
+}

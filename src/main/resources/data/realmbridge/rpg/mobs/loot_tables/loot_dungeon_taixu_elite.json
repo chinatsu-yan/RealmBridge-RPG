@@ -1,0 +1,324 @@
+{
+  "id": "loot_dungeon_taixu_elite",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 260,
+    "max": 400
+  },
+  "guaranteed_drops": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min_count": 2,
+      "max_count": 4
+    },
+    {
+      "item_id": "token_taixu_token",
+      "min_count": 1,
+      "max_count": 2
+    }
+  ],
+  "rolls": [
+    {
+      "pool_id": "gear",
+      "rolls": 1,
+      "chance": 0.9,
+      "entries": [
+        {
+          "item_id": "weapon_paladin_dawnbreaker_greatsword",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_paladin_ember_bulwark",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_elementalist_astral_archstaff",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_elementalist_primordial_tome",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_marksman_soulpiercer_bow",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_marksman_starfall_quiver",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_blade_taixu_lotus_jian",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_blade_celestial_sword_case",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_spear_overlord_halberd",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_spear_bloodflame_tassel",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "weapon_alchemy_spirit_jade_flute",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "offhand_alchemy_bagua_furnace",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_taixu_jade_necklace",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_taixu_sword_ring",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "acc_yuxiao_spirit_ring",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "gems",
+      "rolls": 1,
+      "chance": 0.7,
+      "entries": [
+        {
+          "item_id": "gem_east_fire_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_ice_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_lightning_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_nature_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_light_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_dark_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        },
+        {
+          "item_id": "gem_east_physical_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 40,
+            "epic": 52,
+            "legendary": 8
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": null
+}

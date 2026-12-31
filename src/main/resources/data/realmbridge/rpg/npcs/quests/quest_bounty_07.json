@@ -1,0 +1,45 @@
+{
+  "id": "quest_bounty_07",
+  "quest_type": "daily_bounty",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_bounty_07.name",
+  "desc_key": "realmbridge.quest.quest_bounty_07.desc",
+  "summary_key": "realmbridge.quest.quest_bounty_07.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_bounty_board",
+  "turn_in_npc_id": "npc_bounty_board",
+  "required_level": 16,
+  "max_level": 26,
+  "prereq_quest_ids": [],
+  "repeatable": true,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_bounty_07_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_bamboo_demon_general",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_bounty_07.obj_1",
+      "waypoint": [
+        540,
+        72,
+        -120
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 1550,
+    "gold": 980,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 6
+      },
+      {
+        "item_id": "token_ashen_crest",
+        "count": 2
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

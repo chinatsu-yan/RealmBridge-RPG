@@ -1,0 +1,30 @@
+{
+  "id": "flying_sword",
+  "layer": "branch",
+  "system": "eastern",
+  "enabled_in_v1": false,
+  "unlock_level": 10,
+  "parent_id": "sword_cultivator",
+  "name_key": "realmbridge.class.flying_sword.name",
+  "desc_key": "realmbridge.class.flying_sword.desc",
+  "icon": "class_flying_sword",
+  "role": "ranged_dps",
+  "primary_element": "physical",
+  "allowed_weapon_types": [
+    "flying_sword_blade"
+  ],
+  "allowed_offhand_types": [
+    "sword_case"
+  ],
+  "allowed_armor_weights": [
+    "medium"
+  ],
+  "specialization_ids": [
+    "flying_sword_myriad",
+    "flying_sword_lotus_array"
+  ],
+  "resource": null,
+  "skills": null,
+  "stat_bonuses": {},
+  "solo_stance": null
+}

@@ -1,0 +1,53 @@
+{
+  "id": "weapon_elementalist_astral_archstaff",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "western",
+  "name_key": "realmbridge.item.weapon_elementalist_astral_archstaff.name",
+  "desc_key": "realmbridge.item.weapon_elementalist_astral_archstaff.desc",
+  "item_model": "weapon_elementalist_astral_archstaff",
+  "weapon_type": "staff",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "elementalist",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "magic_atk": 192,
+    "all_elem_dmg": 0.16,
+    "crit_rate": 0.1,
+    "crit_dmg": 0.22
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "astral_resonance_proc",
+    "name_key": "realmbridge.effect.astral_resonance_proc.name",
+    "desc_key": "realmbridge.effect.astral_resonance_proc.desc",
+    "trigger": "on_skill_cast",
+    "cooldown_ticks": 60,
+    "params": {
+      "bonus_dmg": 0.25,
+      "mana_refund": 15
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

@@ -1,0 +1,58 @@
+{
+  "id": "affix_phys_pen",
+  "name_key": "realmbridge.affix.affix_phys_pen.name",
+  "stat_key": "phys_pen",
+  "operation": "flat",
+  "allowed_slots": [
+    "mainhand",
+    "ring",
+    "necklace"
+  ],
+  "slot_weights": {
+    "mainhand": 120,
+    "ring": 120,
+    "necklace": 80
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "min_ilvl": 1,
+      "max_ilvl": 6,
+      "weight": 100,
+      "min_value": 6,
+      "max_value": 9
+    },
+    {
+      "tier": 2,
+      "min_ilvl": 7,
+      "max_ilvl": 12,
+      "weight": 90,
+      "min_value": 12,
+      "max_value": 17
+    },
+    {
+      "tier": 3,
+      "min_ilvl": 13,
+      "max_ilvl": 18,
+      "weight": 80,
+      "min_value": 20,
+      "max_value": 29
+    },
+    {
+      "tier": 4,
+      "min_ilvl": 19,
+      "max_ilvl": 24,
+      "weight": 65,
+      "min_value": 32,
+      "max_value": 46
+    },
+    {
+      "tier": 5,
+      "min_ilvl": 25,
+      "max_ilvl": 30,
+      "weight": 45,
+      "min_value": 46,
+      "max_value": 67
+    }
+  ]
+}

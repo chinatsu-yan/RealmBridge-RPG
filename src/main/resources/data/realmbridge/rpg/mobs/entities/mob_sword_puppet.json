@@ -1,0 +1,37 @@
+{
+  "id": "mob_sword_puppet",
+  "name_key": "realmbridge.mob.mob_sword_puppet.name",
+  "system": "eastern",
+  "tier": "veteran",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_sword_puppet",
+  "element": "physical",
+  "base_level": 25,
+  "base_stats": {
+    "max_hp": 2100,
+    "phys_atk": 124,
+    "magic_atk": 65,
+    "phys_def": 128,
+    "magic_def": 112,
+    "move_speed": 0.33,
+    "toughness": 240
+  },
+  "level_scaling": {
+    "hp_per_level": 189.0,
+    "atk_per_level": 9.9,
+    "def_per_level": 9.0
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [
+    "mob_skill_sword_wave"
+  ],
+  "xp_reward": 480,
+  "loot_table_id": "loot_dungeon_taixu_mob"
+}

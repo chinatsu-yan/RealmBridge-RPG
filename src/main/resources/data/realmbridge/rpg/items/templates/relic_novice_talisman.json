@@ -1,0 +1,46 @@
+{
+  "id": "relic_novice_talisman",
+  "category": "relic",
+  "slot": "relic",
+  "system": "universal",
+  "name_key": "realmbridge.item.relic_novice_talisman.name",
+  "desc_key": "realmbridge.item.relic_novice_talisman.desc",
+  "item_model": "relic_novice_talisman",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 8,
+  "item_level": 10,
+  "required_branch": null,
+  "base_rarity": "rare",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "max_hp": 90,
+    "phys_def": 18,
+    "magic_def": 18
+  },
+  "affix_pool_tags": [
+    "relic"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "novice_ward",
+    "name_key": "realmbridge.effect.novice_ward.name",
+    "desc_key": "realmbridge.effect.novice_ward.desc",
+    "trigger": "on_low_hp",
+    "cooldown_ticks": 900,
+    "params": {
+      "hp_threshold": 0.35,
+      "shield_pct": 0.15
+    }
+  },
+  "sell_price_gold": 250,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

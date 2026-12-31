@@ -1,0 +1,243 @@
+{
+  "id": "loot_dungeon_taixu_mob",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 85,
+    "max": 140
+  },
+  "guaranteed_drops": [
+    {
+      "item_id": "quest_sword_soul_fragment",
+      "min_count": 1,
+      "max_count": 1,
+      "quest_id": "quest_side_r3_03",
+      "chance": 0.75
+    }
+  ],
+  "rolls": [
+    {
+      "pool_id": "mats",
+      "rolls": 1,
+      "chance": 0.5,
+      "entries": [
+        {
+          "item_id": "mat_enhance_stone_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "mat_reforge_stone",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        }
+      ]
+    },
+    {
+      "pool_id": "gems",
+      "rolls": 1,
+      "chance": 0.3,
+      "entries": [
+        {
+          "item_id": "gem_east_fire_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_ice_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_lightning_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_nature_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_light_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_dark_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_physical_t2",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_fire_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_ice_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_lightning_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_nature_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_light_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_dark_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "gem_east_physical_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": null
+}

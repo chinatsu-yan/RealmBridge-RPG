@@ -1,0 +1,35 @@
+{
+  "id": "prop_holy_flame_pillar",
+  "name_key": "realmbridge.mob.prop_holy_flame_pillar.name",
+  "system": "western",
+  "tier": "prop",
+  "model_archetype": "prop",
+  "entity_model_id": "prop_holy_flame_pillar",
+  "element": "fire",
+  "base_level": 15,
+  "base_stats": {
+    "max_hp": 620,
+    "phys_atk": 0,
+    "magic_atk": 0,
+    "phys_def": 35,
+    "magic_def": 35,
+    "move_speed": 0.0,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 55.8,
+    "atk_per_level": 0.0,
+    "def_per_level": 2.5
+  },
+  "ai_profile": "stationary_prop",
+  "aggro_radius": 0.0,
+  "leash_radius": 0.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [],
+  "xp_reward": 0,
+  "loot_table_id": "loot_prop_empty"
+}

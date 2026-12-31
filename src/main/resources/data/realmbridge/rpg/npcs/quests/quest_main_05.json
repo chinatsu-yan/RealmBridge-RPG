@@ -1,0 +1,51 @@
+{
+  "id": "quest_main_05",
+  "quest_type": "main",
+  "chapter": 5,
+  "name_key": "realmbridge.quest.quest_main_05.name",
+  "desc_key": "realmbridge.quest.quest_main_05.desc",
+  "summary_key": "realmbridge.quest.quest_main_05.summary",
+  "region_id": "city_xinglan",
+  "giver_npc_id": "npc_forge_master",
+  "turn_in_npc_id": "npc_forge_master",
+  "required_level": 6,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_04"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_05_obj_1",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "enhance_item",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_05.obj_1",
+      "waypoint": [
+        -18,
+        64,
+        -22
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 460,
+    "gold": 320,
+    "items": [
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 6
+      },
+      {
+        "item_id": "mat_reforge_stone",
+        "count": 2
+      },
+      {
+        "item_id": "mat_flask_upgrade_essence",
+        "count": 1
+      }
+    ],
+    "unlock_flask_charge": true
+  }
+}

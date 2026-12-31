@@ -1,0 +1,73 @@
+{
+  "id": "elementalist",
+  "layer": "branch",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 10,
+  "parent_id": "mage",
+  "name_key": "realmbridge.class.elementalist.name",
+  "desc_key": "realmbridge.class.elementalist.desc",
+  "icon": "class_elementalist",
+  "role": "magic_dps",
+  "primary_element": "fire",
+  "allowed_weapon_types": [
+    "staff"
+  ],
+  "allowed_offhand_types": [
+    "grimoire"
+  ],
+  "allowed_armor_weights": [
+    "light"
+  ],
+  "specialization_ids": [
+    "elementalist_pyromancer",
+    "elementalist_stormfrost"
+  ],
+  "resource": {
+    "id": "mana",
+    "name_key": "realmbridge.resource.mana.name",
+    "color_hex": "#38BDF8",
+    "max_value": 120,
+    "initial_value": 120,
+    "regen_per_sec_combat": 8.0,
+    "regen_per_sec_idle": 18.0,
+    "decay_delay_ticks": 0,
+    "gain_on_basic_hit": [
+      6,
+      8,
+      16
+    ],
+    "gain_on_perfect_dodge": 22
+  },
+  "skills": {
+    "basic_combo": [
+      "elementalist_basic_1",
+      "elementalist_basic_2",
+      "elementalist_basic_3"
+    ],
+    "slot_z": "elementalist_z_pyroblast",
+    "slot_x": "elementalist_x_frost_nova",
+    "slot_c": "elementalist_c_chain_lightning",
+    "slot_v": "elementalist_v_arcane_blink",
+    "slot_r": "elementalist_r_cataclysm"
+  },
+  "stat_bonuses": {
+    "magic_atk": 38,
+    "crit_rate": 0.05,
+    "cdr": 0.05,
+    "all_elem_dmg": 0.08
+  },
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [],
+    "flat_bonuses": {
+      "shield_power": 0.12,
+      "stagger_power": 0.1
+    },
+    "taunt_aoe_damage_mult": 0.0,
+    "heal_to_damage_ratio": 0.0,
+    "perfect_dodge_stamina_bonus": 10,
+    "perfect_dodge_resource_bonus": 15
+  }
+}

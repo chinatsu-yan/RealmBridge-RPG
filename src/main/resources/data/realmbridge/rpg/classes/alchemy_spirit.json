@@ -1,0 +1,81 @@
+{
+  "id": "alchemy_spirit",
+  "layer": "branch",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 10,
+  "parent_id": "daoist",
+  "name_key": "realmbridge.class.alchemy_spirit.name",
+  "desc_key": "realmbridge.class.alchemy_spirit.desc",
+  "icon": "class_alchemy_spirit",
+  "role": "healer",
+  "primary_element": "nature",
+  "allowed_weapon_types": [
+    "jade_flute"
+  ],
+  "allowed_offhand_types": [
+    "censer"
+  ],
+  "allowed_armor_weights": [
+    "light"
+  ],
+  "specialization_ids": [
+    "alchemy_spirit_apothecary",
+    "alchemy_spirit_hex"
+  ],
+  "resource": {
+    "id": "spirit_qi",
+    "name_key": "realmbridge.resource.spirit_qi.name",
+    "color_hex": "#10B981",
+    "max_value": 120,
+    "initial_value": 120,
+    "regen_per_sec_combat": 8.5,
+    "regen_per_sec_idle": 18.0,
+    "decay_delay_ticks": 0,
+    "gain_on_basic_hit": [
+      7,
+      9,
+      16
+    ],
+    "gain_on_perfect_dodge": 25
+  },
+  "skills": {
+    "basic_combo": [
+      "alchemy_spirit_basic_1",
+      "alchemy_spirit_basic_2",
+      "alchemy_spirit_basic_3"
+    ],
+    "slot_z": "alchemy_spirit_z_spring_bloom",
+    "slot_x": "alchemy_spirit_x_danfire_shield",
+    "slot_c": "alchemy_spirit_c_venom_hex",
+    "slot_v": "alchemy_spirit_v_purify_mist",
+    "slot_r": "alchemy_spirit_r_immortal_cauldron"
+  },
+  "stat_bonuses": {
+    "magic_atk": 30,
+    "heal_power": 0.18,
+    "shield_power": 0.12,
+    "cdr": 0.06
+  },
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [
+      {
+        "from_stat": "heal_power",
+        "to_stat": "magic_atk",
+        "ratio": 95.0
+      }
+    ],
+    "flat_bonuses": {
+      "magic_atk": 25,
+      "fire_dmg": 0.18,
+      "nature_dmg": 0.18,
+      "stagger_power": 0.25
+    },
+    "taunt_aoe_damage_mult": 0.0,
+    "heal_to_damage_ratio": 1.15,
+    "perfect_dodge_stamina_bonus": 12,
+    "perfect_dodge_resource_bonus": 18
+  }
+}

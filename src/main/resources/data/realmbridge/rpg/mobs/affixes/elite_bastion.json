@@ -1,0 +1,18 @@
+{
+  "id": "elite_bastion",
+  "name_key": "realmbridge.mob_affix.elite_bastion.name",
+  "desc_key": "realmbridge.mob_affix.elite_bastion.desc",
+  "flavor": "universal",
+  "element": "light",
+  "color_hex": "#F4D584",
+  "trigger_type": "periodic",
+  "interval_ticks": 280,
+  "hp_threshold": null,
+  "telegraph": null,
+  "vfx_id": "vfx_elite_bastion",
+  "params": {
+    "shield_hp_pct": 0.25,
+    "duration_ticks": 140,
+    "grants_super_armor": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "armor_novice_medium_leggings",
+  "category": "armor",
+  "slot": "leggings",
+  "system": "universal",
+  "name_key": "realmbridge.item.armor_novice_medium_leggings.name",
+  "desc_key": "realmbridge.item.armor_novice_medium_leggings.desc",
+  "item_model": "armor_novice_medium_leggings",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "medium",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": null,
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 40,
+    "phys_def": 12,
+    "magic_def": 11
+  },
+  "affix_pool_tags": [
+    "armor",
+    "leggings",
+    "medium"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 14,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vfx_alchemy_purify_mist",
+  "system": "eastern",
+  "element": "light",
+  "priority": 1,
+  "duration_ticks": 28,
+  "palette": {
+    "primary": "#67E8F9",
+    "secondary": "#10B981"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "ring",
+      "particle": "realmbridge:pillfire_mist",
+      "count": 26,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 28,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_ring.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  }
+}

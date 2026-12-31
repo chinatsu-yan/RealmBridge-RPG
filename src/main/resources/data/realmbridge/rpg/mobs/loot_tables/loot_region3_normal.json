@@ -1,0 +1,46 @@
+{
+  "id": "loot_region3_normal",
+  "personal_loot": true,
+  "smart_weapon_class_bias": 0.7,
+  "gold": {
+    "min": 55,
+    "max": 95
+  },
+  "guaranteed_drops": [],
+  "rolls": [
+    {
+      "pool_id": "mats",
+      "rolls": 1,
+      "chance": 0.45,
+      "entries": [
+        {
+          "item_id": "mat_enhance_stone_t3",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        },
+        {
+          "item_id": "mat_reforge_stone",
+          "weight": 10,
+          "min_count": 1,
+          "max_count": 1,
+          "rarity_weights": {
+            "common": 0,
+            "uncommon": 20,
+            "rare": 55,
+            "epic": 25,
+            "legendary": 0
+          }
+        }
+      ]
+    }
+  ],
+  "pity_token": null
+}

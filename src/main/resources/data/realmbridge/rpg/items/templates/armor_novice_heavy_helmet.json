@@ -1,0 +1,38 @@
+{
+  "id": "armor_novice_heavy_helmet",
+  "category": "armor",
+  "slot": "helmet",
+  "system": "universal",
+  "name_key": "realmbridge.item.armor_novice_heavy_helmet.name",
+  "desc_key": "realmbridge.item.armor_novice_heavy_helmet.desc",
+  "item_model": "armor_novice_heavy_helmet",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "heavy",
+  "required_level": 1,
+  "item_level": 1,
+  "required_branch": null,
+  "base_rarity": "common",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 46,
+    "phys_def": 15,
+    "magic_def": 11
+  },
+  "affix_pool_tags": [
+    "armor",
+    "helmet",
+    "heavy"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 14,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t1",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

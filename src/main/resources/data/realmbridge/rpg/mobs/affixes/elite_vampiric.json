@@ -1,0 +1,17 @@
+{
+  "id": "elite_vampiric",
+  "name_key": "realmbridge.mob_affix.elite_vampiric.name",
+  "desc_key": "realmbridge.mob_affix.elite_vampiric.desc",
+  "flavor": "western",
+  "element": "dark",
+  "color_hex": "#DC2626",
+  "trigger_type": "on_hit",
+  "interval_ticks": 0,
+  "hp_threshold": 0.4,
+  "telegraph": null,
+  "vfx_id": "vfx_elite_vampiric",
+  "params": {
+    "lifesteal_pct": 0.2,
+    "low_hp_haste": 0.25
+  }
+}

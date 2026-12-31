@@ -1,0 +1,59 @@
+{
+  "id": "quest_main_02",
+  "quest_type": "main",
+  "chapter": 2,
+  "name_key": "realmbridge.quest.quest_main_02.name",
+  "desc_key": "realmbridge.quest.quest_main_02.desc",
+  "summary_key": "realmbridge.quest.quest_main_02.summary",
+  "region_id": "city_xinglan",
+  "giver_npc_id": "npc_western_mentor",
+  "turn_in_npc_id": "npc_western_mentor",
+  "required_level": 2,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_main_01"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_main_02_obj_1",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "basic_combo_3",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_02.obj_1",
+      "waypoint": null
+    },
+    {
+      "objective_id": "quest_main_02_obj_2",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "perfect_dodge",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_02.obj_2",
+      "waypoint": null
+    },
+    {
+      "objective_id": "quest_main_02_obj_3",
+      "type": "ACTION_TUTORIAL",
+      "target_id": "use_flask",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_main_02.obj_3",
+      "waypoint": null
+    }
+  ],
+  "rewards": {
+    "xp": 180,
+    "gold": 150,
+    "items": [
+      {
+        "item_id": "consumable_hp_potion_minor",
+        "count": 3
+      },
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 3
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vfx_elementalist_arcane_blink",
+  "system": "western",
+  "element": "lightning",
+  "priority": 1,
+  "duration_ticks": 12,
+  "palette": {
+    "primary": "#818CF8",
+    "secondary": "#38BDF8"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "burst",
+      "particle": "realmbridge:lightning_arc",
+      "count": 16,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 12,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "afterimage": {
+    "sample_interval_ticks": 2,
+    "max_ghosts": 4,
+    "start_alpha": 0.55,
+    "tint": "#818CF8"
+  }
+}

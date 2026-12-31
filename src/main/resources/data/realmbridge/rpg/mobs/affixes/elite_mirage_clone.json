@@ -1,0 +1,18 @@
+{
+  "id": "elite_mirage_clone",
+  "name_key": "realmbridge.mob_affix.elite_mirage_clone.name",
+  "desc_key": "realmbridge.mob_affix.elite_mirage_clone.desc",
+  "flavor": "eastern",
+  "element": "dark",
+  "color_hex": "#14B8A6",
+  "trigger_type": "hp_threshold",
+  "interval_ticks": 0,
+  "hp_threshold": 0.6,
+  "telegraph": null,
+  "vfx_id": "vfx_elite_mirage_clone",
+  "params": {
+    "clone_count": 2,
+    "clone_hp_pct": 0.22,
+    "clone_atk_pct": 0.45
+  }
+}

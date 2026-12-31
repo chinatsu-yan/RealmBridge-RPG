@@ -1,0 +1,60 @@
+{
+  "id": "paladin_c_consecration",
+  "owner_type": "player",
+  "branch_id": "paladin",
+  "slot_type": "active_c",
+  "unlock_level": 10,
+  "name_key": "realmbridge.skill.paladin_c_consecration.name",
+  "desc_key": "realmbridge.skill.paladin_c_consecration.desc",
+  "icon": "skill_paladin_c",
+  "system": "western",
+  "element": "light",
+  "damage_type": "physical",
+  "cast_type": "instant",
+  "windup_ticks": 4,
+  "active_ticks": 120,
+  "recovery_ticks": 6,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 220,
+  "stamina_cost": 0,
+  "resource_cost": 25,
+  "resource_gain": 0,
+  "damage_multiplier": 0.55,
+  "heal_multiplier": 0.0,
+  "hit_count": 6,
+  "stagger_damage": 30.0,
+  "grants_super_armor": false,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "circle",
+    "range": 5.5,
+    "radius": 5.5,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 12
+  },
+  "telegraph": {
+    "shape": "circle",
+    "duration_ticks": 120,
+    "lock_ticks_before_end": 0,
+    "danger_level": "normal",
+    "style": "western_rune"
+  },
+  "effects": [
+    {
+      "type": "summon_zone",
+      "duration_ticks": 120,
+      "tick_interval_ticks": 20,
+      "dmg_reduction": 0.15,
+      "target": "ally"
+    }
+  ],
+  "vfx_id": "vfx_paladin_consecration",
+  "sound_id": "realmbridge:skill.consecration",
+  "animation_id": "skill_c"
+}

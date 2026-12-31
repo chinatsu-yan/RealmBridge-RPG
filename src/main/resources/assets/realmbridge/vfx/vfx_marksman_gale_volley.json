@@ -1,0 +1,40 @@
+{
+  "id": "vfx_marksman_gale_volley",
+  "system": "western",
+  "element": "physical",
+  "priority": 1,
+  "duration_ticks": 16,
+  "palette": {
+    "primary": "#4ADE80",
+    "secondary": "#E0F2FE"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "cone",
+      "particle": "realmbridge:rpg_vfx",
+      "count": 18,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 16,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0,
+  "slash_arc": {
+    "texture": "realmbridge:textures/vfx/slash/slash_west_steel.png",
+    "dual_layer_anti_washout": true,
+    "arc_degrees": 135.0,
+    "radius": 3.2,
+    "duration_ticks": 14
+  },
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/sword_qi_trail.png",
+    "width": 0.85,
+    "duration_ticks": 16
+  }
+}

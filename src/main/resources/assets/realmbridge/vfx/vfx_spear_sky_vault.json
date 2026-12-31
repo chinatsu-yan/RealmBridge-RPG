@@ -1,0 +1,40 @@
+{
+  "id": "vfx_spear_sky_vault",
+  "system": "eastern",
+  "element": "fire",
+  "priority": 1,
+  "duration_ticks": 18,
+  "palette": {
+    "primary": "#F59E0B",
+    "secondary": "#DC2626"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "burst",
+      "particle": "realmbridge:blood_spear_spark",
+      "count": 22,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 18,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.32,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_east_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "shield": {
+    "texture": "realmbridge:textures/vfx/shield/stagger_ring.png",
+    "fresnel_power": 2.0,
+    "duration_ticks": 18
+  }
+}

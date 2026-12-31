@@ -1,0 +1,40 @@
+{
+  "id": "vfx_marksman_piercing_snipe",
+  "system": "western",
+  "element": "light",
+  "priority": 1,
+  "duration_ticks": 16,
+  "palette": {
+    "primary": "#FDE047",
+    "secondary": "#38BDF8"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "line",
+      "particle": "realmbridge:holy_starburst",
+      "count": 20,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 16,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.25,
+  "telegraph": {
+    "outline_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_line.png",
+    "fill_texture": "realmbridge:textures/vfx/telegraph/telegraph_west_circle_fill.png",
+    "y_offset_outline": 0.025,
+    "y_offset_fill": 0.03,
+    "pulse_threshold": 0.88
+  },
+  "beam": {
+    "texture": "realmbridge:textures/vfx/beam/sword_qi_trail.png",
+    "width": 0.85,
+    "duration_ticks": 16
+  }
+}

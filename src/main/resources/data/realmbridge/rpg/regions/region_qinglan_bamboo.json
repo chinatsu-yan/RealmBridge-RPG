@@ -1,0 +1,144 @@
+{
+  "id": "region_qinglan_bamboo",
+  "name_key": "realmbridge.region.region_qinglan_bamboo.name",
+  "desc_key": "realmbridge.region.region_qinglan_bamboo.desc",
+  "system": "eastern",
+  "region_type": "wild_zone",
+  "dimension": "minecraft:overworld",
+  "level_range": {
+    "min": 11,
+    "max": 20
+  },
+  "bounds": {
+    "min_x": 161,
+    "min_y": 0,
+    "min_z": -320,
+    "max_x": 640,
+    "max_y": 256,
+    "max_z": 320
+  },
+  "rules": {
+    "pvp_enabled": false,
+    "block_break_allowed": false,
+    "block_place_allowed": false,
+    "natural_vanilla_spawns": false,
+    "combat_enabled": true,
+    "safe_regen_hp_pct_per_sec": 0.0
+  },
+  "waystones": [
+    {
+      "id": "ws_qinglan_pavilion",
+      "name_key": "realmbridge.waystone.ws_qinglan_pavilion.name",
+      "pos": [
+        215,
+        68,
+        -10
+      ],
+      "safe_radius": 16.0,
+      "default_unlocked": false
+    },
+    {
+      "id": "ws_ashen_gate",
+      "name_key": "realmbridge.waystone.ws_ashen_gate.name",
+      "pos": [
+        460,
+        70,
+        96
+      ],
+      "safe_radius": 16.0,
+      "default_unlocked": false
+    }
+  ],
+  "dungeon_portals": [
+    {
+      "dungeon_id": "ashen_sanctum",
+      "pos": [
+        472,
+        70,
+        108
+      ],
+      "name_key": "realmbridge.portal.r2_ashen.name"
+    }
+  ],
+  "spawner_zones": [
+    {
+      "zone_id": "r2_bamboo_trail",
+      "center": [
+        290,
+        68,
+        40
+      ],
+      "radius": 30.0,
+      "max_active": 8,
+      "respawn_ticks": 320,
+      "elite_upgrade_chance": 0.1,
+      "entries": [
+        {
+          "mob_id": "mob_mountain_spirit",
+          "weight": 55,
+          "min_level": 11,
+          "max_level": 14
+        },
+        {
+          "mob_id": "mob_demon_wolf",
+          "weight": 45,
+          "min_level": 12,
+          "max_level": 15
+        }
+      ]
+    },
+    {
+      "zone_id": "r2_talisman_grove",
+      "center": [
+        410,
+        69,
+        -55
+      ],
+      "radius": 32.0,
+      "max_active": 8,
+      "respawn_ticks": 360,
+      "elite_upgrade_chance": 0.14,
+      "entries": [
+        {
+          "mob_id": "mob_rogue_talisman_puppet",
+          "weight": 55,
+          "min_level": 14,
+          "max_level": 18
+        },
+        {
+          "mob_id": "mob_fallen_cultivator",
+          "weight": 45,
+          "min_level": 15,
+          "max_level": 19
+        }
+      ]
+    },
+    {
+      "zone_id": "r2_mist_sanctuary",
+      "center": [
+        540,
+        72,
+        -120
+      ],
+      "radius": 30.0,
+      "max_active": 6,
+      "respawn_ticks": 400,
+      "elite_upgrade_chance": 0.18,
+      "entries": [
+        {
+          "mob_id": "mob_fallen_cultivator",
+          "weight": 60,
+          "min_level": 17,
+          "max_level": 20
+        },
+        {
+          "mob_id": "mob_bamboo_demon_general",
+          "weight": 40,
+          "min_level": 18,
+          "max_level": 20
+        }
+      ]
+    }
+  ],
+  "world_boss_altar": null
+}

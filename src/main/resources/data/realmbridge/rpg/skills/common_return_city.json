@@ -1,0 +1,51 @@
+{
+  "id": "common_return_city",
+  "owner_type": "universal",
+  "branch_id": null,
+  "slot_type": "utility",
+  "unlock_level": 1,
+  "name_key": "realmbridge.skill.common_return_city.name",
+  "desc_key": "realmbridge.skill.common_return_city.desc",
+  "icon": "skill_common_return_city",
+  "system": "universal",
+  "element": "light",
+  "damage_type": "utility",
+  "cast_type": "channel",
+  "windup_ticks": 60,
+  "active_ticks": 1,
+  "recovery_ticks": 0,
+  "dodge_cancelable": true,
+  "combo_window_ticks": 0,
+  "cooldown_ticks": 600,
+  "stamina_cost": 0,
+  "resource_cost": 0,
+  "resource_gain": 0,
+  "damage_multiplier": 0.0,
+  "heal_multiplier": 0.0,
+  "hit_count": 1,
+  "stagger_damage": 0.0,
+  "grants_super_armor": false,
+  "iframe_ticks": 0,
+  "dash_distance": 0.0,
+  "hitbox": {
+    "shape": "self",
+    "range": 0.0,
+    "radius": 0.0,
+    "inner_radius": 0.0,
+    "width": 0.0,
+    "angle_deg": 0.0,
+    "projectile_speed": 0.0,
+    "piercing": false,
+    "max_targets": 1
+  },
+  "telegraph": null,
+  "effects": [
+    {
+      "type": "teleport_hub",
+      "region_id": "city_xinglan"
+    }
+  ],
+  "vfx_id": "vfx_return_city_circle",
+  "sound_id": "realmbridge:action.recall",
+  "animation_id": "channel_recall"
+}

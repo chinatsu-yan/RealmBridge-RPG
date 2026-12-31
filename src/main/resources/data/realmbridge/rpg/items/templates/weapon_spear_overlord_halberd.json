@@ -1,0 +1,54 @@
+{
+  "id": "weapon_spear_overlord_halberd",
+  "category": "weapon",
+  "slot": "mainhand",
+  "system": "eastern",
+  "name_key": "realmbridge.item.weapon_spear_overlord_halberd.name",
+  "desc_key": "realmbridge.item.weapon_spear_overlord_halberd.desc",
+  "item_model": "weapon_spear_overlord_halberd",
+  "weapon_type": "spear",
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "spear_martial",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 186,
+    "fire_dmg": 0.18,
+    "max_hp": 280,
+    "stagger_power": 0.24,
+    "crit_dmg": 0.22
+  },
+  "affix_pool_tags": [
+    "weapon",
+    "mainhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "overlord_halberd_proc",
+    "name_key": "realmbridge.effect.overlord_halberd_proc.name",
+    "desc_key": "realmbridge.effect.overlord_halberd_proc.desc",
+    "trigger": "on_stagger_break",
+    "cooldown_ticks": 100,
+    "params": {
+      "heal_pct": 0.15,
+      "reset_skill": "spear_martial_z_dragon_charge"
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

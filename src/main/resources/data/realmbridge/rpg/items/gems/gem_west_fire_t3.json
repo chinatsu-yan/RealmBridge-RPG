@@ -1,0 +1,18 @@
+{
+  "id": "gem_west_fire_t3",
+  "name_key": "realmbridge.gem.gem_west_fire_t3.name",
+  "desc_key": "realmbridge.gem.gem_west_fire_t3.desc",
+  "item_model": "gem_west_fire_t3",
+  "system": "western",
+  "element": "fire",
+  "tier": 3,
+  "rarity": "rare",
+  "stats": {
+    "fire_dmg": 0.07,
+    "phys_atk": 28
+  },
+  "upgrade_cost_count": 3,
+  "upgrade_cost_gold": 1800,
+  "upgrade_result_id": "gem_west_fire_t4",
+  "unsocket_cost_gold": 0
+}

@@ -1,0 +1,44 @@
+{
+  "id": "armor_rift_light_boots",
+  "category": "armor",
+  "slot": "boots",
+  "system": "hybrid",
+  "name_key": "realmbridge.item.armor_rift_light_boots.name",
+  "desc_key": "realmbridge.item.armor_rift_light_boots.desc",
+  "item_model": "armor_rift_light_boots",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "light",
+  "required_level": 20,
+  "item_level": 20,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 112,
+    "phys_def": 26,
+    "magic_def": 44,
+    "move_speed": 0.05
+  },
+  "affix_pool_tags": [
+    "armor",
+    "boots",
+    "light"
+  ],
+  "set_id": null,
+  "unique_effect": null,
+  "sell_price_gold": 280,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

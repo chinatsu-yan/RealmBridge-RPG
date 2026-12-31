@@ -1,0 +1,71 @@
+{
+  "id": "blade_duelist_iaido",
+  "layer": "specialization",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "blade_duelist",
+  "name_key": "realmbridge.class.blade_duelist_iaido.name",
+  "desc_key": "realmbridge.class.blade_duelist_iaido.desc",
+  "icon": "class_blade_duelist_iaido",
+  "role": "melee_dps",
+  "stat_bonuses": {
+    "phys_atk": 60,
+    "crit_dmg": 0.25,
+    "stagger_power": 0.22,
+    "physical_dmg": 0.14
+  },
+  "core_mechanic": {
+    "id": "iaido_sword_clarity",
+    "name_key": "realmbridge.mechanic.iaido_sword_clarity.name",
+    "desc_key": "realmbridge.mechanic.iaido_sword_clarity.desc",
+    "trigger": "on_perfect_dodge",
+    "params": {
+      "reset_skill": "blade_duelist_x_crescent_draw",
+      "bonus_mult": 0.5,
+      "stagger_mult": 2.0,
+      "window_ticks": 60
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "blade_duelist_x_crescent_draw",
+      "damage_mult_add": 0.65,
+      "cooldown_ticks_delta": 0,
+      "stagger_add": 24.0
+    }
+  ],
+  "solo_stance": null,
+  "talents": [
+    {
+      "id": "blade_duelist_iaido_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.blade_duelist_iaido_t1.name",
+      "desc_key": "realmbridge.talent.blade_duelist_iaido_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "blade_duelist_iaido_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.blade_duelist_iaido_t2.name",
+      "desc_key": "realmbridge.talent.blade_duelist_iaido_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "blade_duelist_iaido_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.blade_duelist_iaido_t3.name",
+      "desc_key": "realmbridge.talent.blade_duelist_iaido_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

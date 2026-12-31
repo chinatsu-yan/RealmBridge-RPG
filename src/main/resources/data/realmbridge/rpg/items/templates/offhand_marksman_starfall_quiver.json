@@ -1,0 +1,52 @@
+{
+  "id": "offhand_marksman_starfall_quiver",
+  "category": "offhand",
+  "slot": "offhand",
+  "system": "western",
+  "name_key": "realmbridge.item.offhand_marksman_starfall_quiver.name",
+  "desc_key": "realmbridge.item.offhand_marksman_starfall_quiver.desc",
+  "item_model": "offhand_marksman_starfall_quiver",
+  "weapon_type": null,
+  "offhand_type": "quiver",
+  "armor_weight": "none",
+  "required_level": 25,
+  "item_level": 28,
+  "required_branch": "marksman",
+  "base_rarity": "legendary",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "phys_atk": 96,
+    "haste": 0.12,
+    "move_speed": 0.08,
+    "stagger_power": 0.14
+  },
+  "affix_pool_tags": [
+    "offhand",
+    "offhand"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "starfall_quiver_proc",
+    "name_key": "realmbridge.effect.starfall_quiver_proc.name",
+    "desc_key": "realmbridge.effect.starfall_quiver_proc.desc",
+    "trigger": "on_dodge",
+    "cooldown_ticks": 60,
+    "params": {
+      "crit_dmg": 0.25
+    }
+  },
+  "sell_price_gold": 504,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

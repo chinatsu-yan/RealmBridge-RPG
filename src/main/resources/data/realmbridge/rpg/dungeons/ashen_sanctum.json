@@ -1,0 +1,289 @@
+{
+  "id": "ashen_sanctum",
+  "name_key": "realmbridge.dungeon.ashen_sanctum.name",
+  "desc_key": "realmbridge.dungeon.ashen_sanctum.desc",
+  "system": "western",
+  "structure_template": "realmbridge:dungeons/ashen_sanctum",
+  "slot_size": 256,
+  "slot_dimensions": [
+    256,
+    128,
+    256
+  ],
+  "slot_stride": 1024,
+  "entry_region_id": "region_qinglan_bamboo",
+  "target_duration_ticks": 14400,
+  "time_limit_ticks": 36000,
+  "party_size": {
+    "min": 1,
+    "max": 4
+  },
+  "party_scaling": {
+    "1": {
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "toughness_mult": 1.0
+    },
+    "2": {
+      "hp_mult": 1.65,
+      "atk_mult": 1.05,
+      "toughness_mult": 1.35
+    },
+    "3": {
+      "hp_mult": 2.3,
+      "atk_mult": 1.1,
+      "toughness_mult": 1.7
+    },
+    "4": {
+      "hp_mult": 2.9,
+      "atk_mult": 1.15,
+      "toughness_mult": 2.0
+    }
+  },
+  "difficulties": {
+    "normal": {
+      "required_level": 15,
+      "recommended_ilvl": 14,
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "revives": 5,
+      "boss_id": "boss_alkas",
+      "completion_loot_table_id": "loot_boss_alkas_normal",
+      "daily_bonus_loot_table_id": "loot_dungeon_ashen_elite",
+      "clear_xp": 2200
+    },
+    "hard": {
+      "required_level": 22,
+      "recommended_ilvl": 20,
+      "hp_mult": 1.5,
+      "atk_mult": 1.35,
+      "revives": 3,
+      "boss_id": "boss_alkas",
+      "completion_loot_table_id": "loot_boss_alkas_hard",
+      "daily_bonus_loot_table_id": "loot_boss_alkas_normal",
+      "clear_xp": 4500
+    }
+  },
+  "solo_revive_rules": {
+    "skip_downed_state": true,
+    "respawn_invuln_ticks": 60,
+    "preserve_boss_hp_until_out_of_revives": true
+  },
+  "checkpoints": [
+    {
+      "id": "ashen_cp_0",
+      "index": 0,
+      "offset": [
+        128,
+        64,
+        20
+      ],
+      "refill_flask": true,
+      "unlock_after_room_id": null
+    },
+    {
+      "id": "ashen_cp_1",
+      "index": 1,
+      "offset": [
+        128,
+        64,
+        128
+      ],
+      "refill_flask": true,
+      "unlock_after_room_id": "ashen_room_2_courtyard"
+    },
+    {
+      "id": "ashen_cp_2",
+      "index": 2,
+      "offset": [
+        128,
+        64,
+        178
+      ],
+      "refill_flask": true,
+      "unlock_after_room_id": "ashen_room_2_courtyard"
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": "ashen_room_1_corridor",
+      "name_key": "realmbridge.dungeon.ashen_sanctum.room_1",
+      "bounds_min": [
+        96,
+        58,
+        16
+      ],
+      "bounds_max": [
+        160,
+        96,
+        92
+      ],
+      "waves": [
+        {
+          "wave_index": 1,
+          "delay_ticks": 20,
+          "spawns": [
+            {
+              "mob_id": "mob_ashen_fallen_knight",
+              "count": 2,
+              "offset": [
+                122,
+                64,
+                48
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_flame_imp_servant",
+              "count": 3,
+              "offset": [
+                134,
+                64,
+                54
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        },
+        {
+          "wave_index": 2,
+          "delay_ticks": 40,
+          "spawns": [
+            {
+              "mob_id": "mob_ashen_fallen_knight",
+              "count": 3,
+              "offset": [
+                128,
+                64,
+                72
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_flame_imp_servant",
+              "count": 2,
+              "offset": [
+                128,
+                64,
+                78
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "light_holy_braziers",
+          "type": "interact_objects",
+          "required_count": 2,
+          "prop_entity_id": null,
+          "unlocks_gate": "gate_corridor"
+        }
+      ],
+      "boss_spawn": null
+    },
+    {
+      "room_id": "ashen_room_2_courtyard",
+      "name_key": "realmbridge.dungeon.ashen_sanctum.room_2",
+      "bounds_min": [
+        92,
+        58,
+        94
+      ],
+      "bounds_max": [
+        164,
+        102,
+        168
+      ],
+      "waves": [
+        {
+          "wave_index": 1,
+          "delay_ticks": 20,
+          "spawns": [
+            {
+              "mob_id": "mob_blackflame_inquisitor",
+              "count": 1,
+              "offset": [
+                128,
+                64,
+                134
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_flame_imp_servant",
+              "count": 3,
+              "offset": [
+                120,
+                64,
+                138
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        }
+      ],
+      "mechanics": [],
+      "boss_spawn": null
+    },
+    {
+      "room_id": "ashen_room_3_nave",
+      "name_key": "realmbridge.dungeon.ashen_sanctum.room_3",
+      "bounds_min": [
+        88,
+        58,
+        172
+      ],
+      "bounds_max": [
+        168,
+        112,
+        244
+      ],
+      "waves": [],
+      "mechanics": [
+        {
+          "id": "alkas_p2_pillars",
+          "type": "boss_phase_props",
+          "required_count": 1,
+          "prop_entity_id": "prop_holy_flame_pillar",
+          "unlocks_gate": null
+        }
+      ],
+      "boss_spawn": {
+        "boss_id": "boss_alkas",
+        "offset": [
+          128,
+          64,
+          214
+        ]
+      }
+    }
+  ],
+  "grading_thresholds": {
+    "S": {
+      "max_ticks": 12000,
+      "max_deaths": 0,
+      "min_staggers": 2,
+      "bonus_gold_mult": 1.35
+    },
+    "A": {
+      "max_ticks": 16800,
+      "max_deaths": 1,
+      "min_staggers": 1,
+      "bonus_gold_mult": 1.2
+    },
+    "B": {
+      "max_ticks": 24000,
+      "max_deaths": 3,
+      "min_staggers": 0,
+      "bonus_gold_mult": 1.1
+    },
+    "C": {
+      "max_ticks": 36000,
+      "max_deaths": 5,
+      "min_staggers": 0,
+      "bonus_gold_mult": 1.0
+    }
+  }
+}

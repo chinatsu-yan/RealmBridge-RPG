@@ -1,0 +1,18 @@
+{
+  "id": "elite_frenzy",
+  "name_key": "realmbridge.mob_affix.elite_frenzy.name",
+  "desc_key": "realmbridge.mob_affix.elite_frenzy.desc",
+  "flavor": "universal",
+  "element": "fire",
+  "color_hex": "#F59E0B",
+  "trigger_type": "ramp_over_time",
+  "interval_ticks": 100,
+  "hp_threshold": null,
+  "telegraph": null,
+  "vfx_id": "vfx_elite_frenzy",
+  "params": {
+    "haste_per_stack": 0.08,
+    "speed_per_stack": 0.05,
+    "max_stacks": 5
+  }
+}

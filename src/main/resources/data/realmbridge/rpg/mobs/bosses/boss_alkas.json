@@ -1,0 +1,177 @@
+{
+  "id": "boss_alkas",
+  "name_key": "realmbridge.boss.boss_alkas.name",
+  "title_key": "realmbridge.boss.boss_alkas.title",
+  "system": "western",
+  "entity_model_id": "boss_alkas",
+  "emissive_texture": "textures/entity/boss/boss_alkas_emissive.png",
+  "hitbox_width": 1.5,
+  "hitbox_height": 3.8,
+  "uses_part_entities": false,
+  "part_sockets": [],
+  "part_socket_configs": [],
+  "encounter_type": "dungeon_boss",
+  "dynamic_participant_scaling": false,
+  "difficulties": {
+    "normal": {
+      "level": 15,
+      "base_stats": {
+        "max_hp": 11500,
+        "phys_atk": 110,
+        "magic_atk": 95,
+        "phys_def": 115,
+        "magic_def": 95,
+        "toughness": 450
+      },
+      "stagger_duration_ticks": 90,
+      "stagger_damage_mult": 1.35,
+      "loot_table_id": "loot_boss_alkas_normal"
+    },
+    "hard": {
+      "level": 22,
+      "base_stats": {
+        "max_hp": 24000,
+        "phys_atk": 180,
+        "magic_atk": 155,
+        "phys_def": 170,
+        "magic_def": 145,
+        "toughness": 680
+      },
+      "stagger_duration_ticks": 90,
+      "stagger_damage_mult": 1.35,
+      "loot_table_id": "loot_boss_alkas_hard"
+    }
+  },
+  "party_scaling": {
+    "1": {
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "toughness_mult": 1.0
+    },
+    "2": {
+      "hp_mult": 1.65,
+      "atk_mult": 1.05,
+      "toughness_mult": 1.35
+    },
+    "3": {
+      "hp_mult": 2.3,
+      "atk_mult": 1.1,
+      "toughness_mult": 1.7
+    },
+    "4": {
+      "hp_mult": 2.9,
+      "atk_mult": 1.15,
+      "toughness_mult": 2.0
+    }
+  },
+  "element_affinities": {
+    "weak_to": [
+      "ice",
+      "light"
+    ],
+    "resistant_to": [
+      "fire",
+      "dark"
+    ]
+  },
+  "animations": {
+    "idle": "idle",
+    "move": "walk",
+    "staggered": "staggered",
+    "death": "death",
+    "slash_cleave": "slash_cleave",
+    "charge_rush": "charge_rush",
+    "shield_slam": "shield_slam",
+    "phase2_ignite": "phase2_ignite"
+  },
+  "phases": [
+    {
+      "phase_id": "phase_1",
+      "trigger_hp_pct": 1.0,
+      "hard_only": false,
+      "transition_skill_id": null,
+      "skill_rotation": [
+        {
+          "skill_id": "boss_alkas_slash_cleave",
+          "weight": 40,
+          "cooldown_ticks": 100,
+          "min_range": 0.0,
+          "max_range": 7.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_alkas_shield_slam",
+          "weight": 30,
+          "cooldown_ticks": 140,
+          "min_range": 0.0,
+          "max_range": 6.5,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_alkas_charge_rush",
+          "weight": 30,
+          "cooldown_ticks": 180,
+          "min_range": 5.0,
+          "max_range": 16.0,
+          "hard_only": false
+        }
+      ],
+      "mechanic": null
+    },
+    {
+      "phase_id": "phase_2_ashen_sanctum",
+      "trigger_hp_pct": 0.55,
+      "hard_only": false,
+      "transition_skill_id": "boss_alkas_phase2_ignite",
+      "skill_rotation": [
+        {
+          "skill_id": "boss_alkas_slash_cleave",
+          "weight": 30,
+          "cooldown_ticks": 90,
+          "min_range": 0.0,
+          "max_range": 7.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_alkas_meteor_rain",
+          "weight": 30,
+          "cooldown_ticks": 160,
+          "min_range": 0.0,
+          "max_range": 24.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_alkas_charge_rush",
+          "weight": 20,
+          "cooldown_ticks": 170,
+          "min_range": 5.0,
+          "max_range": 16.0,
+          "hard_only": false
+        },
+        {
+          "skill_id": "boss_alkas_holy_judgment",
+          "weight": 20,
+          "cooldown_ticks": 260,
+          "min_range": 0.0,
+          "max_range": 24.0,
+          "hard_only": true
+        }
+      ],
+      "mechanic": {
+        "id": "holy_flame_pillars",
+        "prop_entity_id": "prop_holy_flame_pillar",
+        "count_by_party_size": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 3
+        },
+        "hard_solo_count": 2,
+        "pillar_hp_mult_solo": 0.7,
+        "boss_damage_reduction_while_active": 0.65,
+        "solo_adaptation_rule": "solo_low_hp_pillars_and_dodgeable_judgment"
+      }
+    }
+  ],
+  "xp_reward": 1800
+}

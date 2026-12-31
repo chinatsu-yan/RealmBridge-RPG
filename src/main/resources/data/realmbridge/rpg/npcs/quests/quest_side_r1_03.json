@@ -1,0 +1,59 @@
+{
+  "id": "quest_side_r1_03",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r1_03.name",
+  "desc_key": "realmbridge.quest.quest_side_r1_03.desc",
+  "summary_key": "realmbridge.quest.quest_side_r1_03.summary",
+  "region_id": "region_twilight_wilds",
+  "giver_npc_id": "npc_twilight_captain",
+  "turn_in_npc_id": "npc_twilight_captain",
+  "required_level": 8,
+  "max_level": null,
+  "prereq_quest_ids": [
+    "quest_side_r1_01"
+  ],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r1_03_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_twilight_alpha_wolf",
+      "required_count": 1,
+      "desc_key": "realmbridge.quest.quest_side_r1_03.obj_1",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    },
+    {
+      "objective_id": "quest_side_r1_03_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_arcane_golem_minor",
+      "required_count": 2,
+      "desc_key": "realmbridge.quest.quest_side_r1_03.obj_2",
+      "waypoint": [
+        -520,
+        68,
+        -80
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 780,
+    "gold": 480,
+    "items": [
+      {
+        "item_id": "relic_novice_talisman",
+        "count": 1
+      },
+      {
+        "item_id": "mat_enhance_stone_t1",
+        "count": 6
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

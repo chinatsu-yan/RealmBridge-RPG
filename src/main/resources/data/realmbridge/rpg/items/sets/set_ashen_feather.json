@@ -1,0 +1,39 @@
+{
+  "id": "set_ashen_feather",
+  "name_key": "realmbridge.set.set_ashen_feather.name",
+  "desc_key": "realmbridge.set.set_ashen_feather.desc",
+  "system": "western",
+  "piece_template_ids": [
+    "armor_ashen_helmet",
+    "armor_ashen_chestplate",
+    "armor_ashen_leggings",
+    "armor_ashen_boots"
+  ],
+  "bonuses": [
+    {
+      "required_pieces": 2,
+      "desc_key": "realmbridge.set.set_ashen_feather.bonus_2",
+      "stats": {
+        "crit_rate": 0.1,
+        "fire_dmg": 0.1
+      },
+      "proc_effect": null
+    },
+    {
+      "required_pieces": 4,
+      "desc_key": "realmbridge.set.set_ashen_feather.bonus_4",
+      "stats": {
+        "crit_dmg": 0.12
+      },
+      "proc_effect": {
+        "id": "ashen_feather_4pc",
+        "trigger": "on_combo_3",
+        "cooldown_ticks": 60,
+        "params": {
+          "detonate_mult": 0.65,
+          "radius": 3.5
+        }
+      }
+    }
+  ]
+}

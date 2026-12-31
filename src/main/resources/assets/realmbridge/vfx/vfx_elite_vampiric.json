@@ -1,0 +1,28 @@
+{
+  "id": "vfx_elite_vampiric",
+  "system": "western",
+  "element": "dark",
+  "priority": 2,
+  "duration_ticks": 20,
+  "palette": {
+    "primary": "#DC2626",
+    "secondary": "#7E22CE"
+  },
+  "render_layers": {
+    "shader_safe_mode": "entity_translucent_emissive",
+    "depth_write": false
+  },
+  "emitters": [
+    {
+      "type": "spiral",
+      "particle": "realmbridge:blood_spear_spark",
+      "count": 18,
+      "speed": 0.22,
+      "spread": 0.65,
+      "lifetime_ticks": 20,
+      "scale": 1.0,
+      "full_bright": true
+    }
+  ],
+  "camera_shake": 0.0
+}

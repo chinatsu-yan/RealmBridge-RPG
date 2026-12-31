@@ -1,0 +1,37 @@
+{
+  "id": "mob_rogue_talisman_puppet",
+  "name_key": "realmbridge.mob.mob_rogue_talisman_puppet.name",
+  "system": "eastern",
+  "tier": "veteran",
+  "model_archetype": "humanoid",
+  "entity_model_id": "mob_rogue_talisman_puppet",
+  "element": "lightning",
+  "base_level": 15,
+  "base_stats": {
+    "max_hp": 980,
+    "phys_atk": 56,
+    "magic_atk": 68,
+    "phys_def": 64,
+    "magic_def": 68,
+    "move_speed": 0.27,
+    "toughness": 150
+  },
+  "level_scaling": {
+    "hp_per_level": 88.2,
+    "atk_per_level": 5.4,
+    "def_per_level": 4.5
+  },
+  "ai_profile": "caster",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 1
+  },
+  "skill_ids": [
+    "mob_skill_talisman_seal"
+  ],
+  "xp_reward": 215,
+  "loot_table_id": "loot_region2_veteran"
+}

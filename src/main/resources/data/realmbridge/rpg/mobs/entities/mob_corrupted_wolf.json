@@ -1,0 +1,35 @@
+{
+  "id": "mob_corrupted_wolf",
+  "name_key": "realmbridge.mob.mob_corrupted_wolf.name",
+  "system": "western",
+  "tier": "normal",
+  "model_archetype": "quadruped",
+  "entity_model_id": "mob_corrupted_wolf",
+  "element": "dark",
+  "base_level": 3,
+  "base_stats": {
+    "max_hp": 165,
+    "phys_atk": 20,
+    "magic_atk": 8,
+    "phys_def": 14,
+    "magic_def": 12,
+    "move_speed": 0.38,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 14.8,
+    "atk_per_level": 1.6,
+    "def_per_level": 1.0
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [],
+  "xp_reward": 34,
+  "loot_table_id": "loot_region1_normal"
+}

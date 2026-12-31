@@ -1,0 +1,40 @@
+{
+  "id": "set_yuxiao_cloud",
+  "name_key": "realmbridge.set.set_yuxiao_cloud.name",
+  "desc_key": "realmbridge.set.set_yuxiao_cloud.desc",
+  "system": "eastern",
+  "piece_template_ids": [
+    "armor_yuxiao_helmet",
+    "armor_yuxiao_chestplate",
+    "armor_yuxiao_leggings",
+    "armor_yuxiao_boots"
+  ],
+  "bonuses": [
+    {
+      "required_pieces": 2,
+      "desc_key": "realmbridge.set.set_yuxiao_cloud.bonus_2",
+      "stats": {
+        "heal_power": 0.12,
+        "cdr": 0.1
+      },
+      "proc_effect": null
+    },
+    {
+      "required_pieces": 4,
+      "desc_key": "realmbridge.set.set_yuxiao_cloud.bonus_4",
+      "stats": {
+        "all_elem_dmg": 0.1
+      },
+      "proc_effect": {
+        "id": "yuxiao_cloud_4pc",
+        "trigger": "on_skill_cast",
+        "cooldown_ticks": 160,
+        "params": {
+          "duration_ticks": 100,
+          "ally_dmg": 0.1,
+          "solo_dmg_mult": 2.0
+        }
+      }
+    }
+  ]
+}

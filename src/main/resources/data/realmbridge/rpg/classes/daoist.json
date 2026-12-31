@@ -1,0 +1,60 @@
+{
+  "id": "daoist",
+  "layer": "archetype",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 1,
+  "parent_id": null,
+  "name_key": "realmbridge.class.daoist.name",
+  "desc_key": "realmbridge.class.daoist.desc",
+  "icon": "class_daoist",
+  "allowed_armor_weights": [
+    "light"
+  ],
+  "branch_ids": [
+    "alchemy_spirit",
+    "talisman_array"
+  ],
+  "starter_weapon_id": "weapon_alchemy_bamboo_flute",
+  "starter_offhand_id": "offhand_alchemy_clay_censer",
+  "base_stats_lv1": {
+    "max_hp": 210,
+    "phys_atk": 11,
+    "magic_atk": 26,
+    "phys_def": 16,
+    "magic_def": 28,
+    "crit_rate": 0.07,
+    "crit_dmg": 1.5,
+    "haste": 0.02,
+    "cdr": 0.04,
+    "heal_power": 1.1,
+    "stagger_power": 1.0,
+    "move_speed": 1.0,
+    "max_stamina": 100,
+    "stamina_regen": 18
+  },
+  "growth_per_level": {
+    "max_hp": 54,
+    "phys_atk": 1.6,
+    "magic_atk": 6.6,
+    "phys_def": 3.8,
+    "magic_def": 6.4
+  },
+  "tier_milestone_bonuses": {
+    "lv10": {
+      "max_hp": 135,
+      "magic_atk": 22,
+      "heal_power": 0.06
+    },
+    "lv20": {
+      "max_hp": 245,
+      "magic_atk": 42,
+      "cdr": 0.05
+    },
+    "lv30": {
+      "max_hp": 350,
+      "magic_atk": 62,
+      "heal_power": 0.1
+    }
+  }
+}

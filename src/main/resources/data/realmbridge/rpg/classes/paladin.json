@@ -1,0 +1,90 @@
+{
+  "id": "paladin",
+  "layer": "branch",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 10,
+  "parent_id": "warrior",
+  "name_key": "realmbridge.class.paladin.name",
+  "desc_key": "realmbridge.class.paladin.desc",
+  "icon": "class_paladin",
+  "role": "tank",
+  "primary_element": "light",
+  "allowed_weapon_types": [
+    "greatsword"
+  ],
+  "allowed_offhand_types": [
+    "shield"
+  ],
+  "allowed_armor_weights": [
+    "heavy"
+  ],
+  "specialization_ids": [
+    "paladin_bulwark",
+    "paladin_crusader"
+  ],
+  "resource": {
+    "id": "holy_power",
+    "name_key": "realmbridge.resource.holy_power.name",
+    "color_hex": "#F4D584",
+    "max_value": 100,
+    "initial_value": 20,
+    "regen_per_sec_combat": 2.5,
+    "regen_per_sec_idle": -3.0,
+    "decay_delay_ticks": 120,
+    "gain_on_basic_hit": [
+      8,
+      10,
+      18
+    ],
+    "gain_on_perfect_dodge": 25
+  },
+  "skills": {
+    "basic_combo": [
+      "paladin_basic_1",
+      "paladin_basic_2",
+      "paladin_basic_3"
+    ],
+    "slot_z": "paladin_z_radiant_cleave",
+    "slot_x": "paladin_x_aegis_bash",
+    "slot_c": "paladin_c_consecration",
+    "slot_v": "paladin_v_sanctuary_oath",
+    "slot_r": "paladin_r_judgment_bastion"
+  },
+  "stat_bonuses": {
+    "max_hp": 160,
+    "phys_def": 35,
+    "magic_def": 28,
+    "shield_power": 0.15,
+    "stagger_power": 0.15
+  },
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [
+      {
+        "from_stat": "phys_def",
+        "to_stat": "phys_atk",
+        "ratio": 0.45
+      },
+      {
+        "from_stat": "magic_def",
+        "to_stat": "phys_atk",
+        "ratio": 0.25
+      },
+      {
+        "from_stat": "max_hp",
+        "to_stat": "phys_atk",
+        "ratio": 0.03
+      }
+    ],
+    "flat_bonuses": {
+      "stagger_power": 0.2,
+      "light_dmg": 0.15
+    },
+    "taunt_aoe_damage_mult": 1.85,
+    "heal_to_damage_ratio": 0.0,
+    "perfect_dodge_stamina_bonus": 12,
+    "perfect_dodge_resource_bonus": 12
+  }
+}

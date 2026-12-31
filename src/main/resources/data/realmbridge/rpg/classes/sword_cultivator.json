@@ -1,0 +1,59 @@
+{
+  "id": "sword_cultivator",
+  "layer": "archetype",
+  "system": "eastern",
+  "enabled_in_v1": true,
+  "unlock_level": 1,
+  "parent_id": null,
+  "name_key": "realmbridge.class.sword_cultivator.name",
+  "desc_key": "realmbridge.class.sword_cultivator.desc",
+  "icon": "class_sword_cultivator",
+  "allowed_armor_weights": [
+    "medium"
+  ],
+  "branch_ids": [
+    "blade_duelist",
+    "flying_sword"
+  ],
+  "starter_weapon_id": "weapon_blade_qingfeng_jian",
+  "starter_offhand_id": "offhand_blade_bamboo_sword_case",
+  "base_stats_lv1": {
+    "max_hp": 220,
+    "phys_atk": 28,
+    "magic_atk": 16,
+    "phys_def": 19,
+    "magic_def": 20,
+    "crit_rate": 0.1,
+    "crit_dmg": 1.55,
+    "haste": 0.06,
+    "cdr": 0.02,
+    "stagger_power": 1.08,
+    "move_speed": 1.05,
+    "max_stamina": 105,
+    "stamina_regen": 20
+  },
+  "growth_per_level": {
+    "max_hp": 56,
+    "phys_atk": 7.0,
+    "magic_atk": 3.0,
+    "phys_def": 4.4,
+    "magic_def": 4.5
+  },
+  "tier_milestone_bonuses": {
+    "lv10": {
+      "max_hp": 140,
+      "phys_atk": 24,
+      "haste": 0.03
+    },
+    "lv20": {
+      "max_hp": 250,
+      "phys_atk": 46,
+      "crit_dmg": 0.12
+    },
+    "lv30": {
+      "max_hp": 350,
+      "phys_atk": 68,
+      "stagger_power": 0.08
+    }
+  }
+}

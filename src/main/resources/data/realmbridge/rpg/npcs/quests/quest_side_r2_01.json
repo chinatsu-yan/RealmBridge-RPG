@@ -1,0 +1,57 @@
+{
+  "id": "quest_side_r2_01",
+  "quest_type": "side",
+  "chapter": null,
+  "name_key": "realmbridge.quest.quest_side_r2_01.name",
+  "desc_key": "realmbridge.quest.quest_side_r2_01.desc",
+  "summary_key": "realmbridge.quest.quest_side_r2_01.summary",
+  "region_id": "region_qinglan_bamboo",
+  "giver_npc_id": "npc_qinglan_hermit",
+  "turn_in_npc_id": "npc_qinglan_hermit",
+  "required_level": 12,
+  "max_level": null,
+  "prereq_quest_ids": [],
+  "repeatable": false,
+  "solo_completable": true,
+  "objectives": [
+    {
+      "objective_id": "quest_side_r2_01_obj_1",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_mountain_spirit",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_side_r2_01.obj_1",
+      "waypoint": [
+        290,
+        68,
+        40
+      ]
+    },
+    {
+      "objective_id": "quest_side_r2_01_obj_2",
+      "type": "KILL_ENTITY",
+      "target_id": "mob_demon_wolf",
+      "required_count": 6,
+      "desc_key": "realmbridge.quest.quest_side_r2_01.obj_2",
+      "waypoint": [
+        290,
+        68,
+        40
+      ]
+    }
+  ],
+  "rewards": {
+    "xp": 1250,
+    "gold": 720,
+    "items": [
+      {
+        "item_id": "gem_east_nature_t2",
+        "count": 2
+      },
+      {
+        "item_id": "mat_enhance_stone_t2",
+        "count": 5
+      }
+    ],
+    "unlock_flask_charge": false
+  }
+}

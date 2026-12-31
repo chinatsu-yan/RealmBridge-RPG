@@ -1,0 +1,35 @@
+{
+  "id": "mob_mountain_spirit",
+  "name_key": "realmbridge.mob.mob_mountain_spirit.name",
+  "system": "eastern",
+  "tier": "normal",
+  "model_archetype": "small_agile",
+  "entity_model_id": "mob_mountain_spirit",
+  "element": "nature",
+  "base_level": 12,
+  "base_stats": {
+    "max_hp": 480,
+    "phys_atk": 46,
+    "magic_atk": 38,
+    "phys_def": 38,
+    "magic_def": 40,
+    "move_speed": 0.35,
+    "toughness": 0
+  },
+  "level_scaling": {
+    "hp_per_level": 43.2,
+    "atk_per_level": 3.7,
+    "def_per_level": 2.7
+  },
+  "ai_profile": "melee_chase",
+  "aggro_radius": 14.0,
+  "leash_radius": 28.0,
+  "fixed_affixes": [],
+  "random_affix_count": {
+    "min": 0,
+    "max": 0
+  },
+  "skill_ids": [],
+  "xp_reward": 115,
+  "loot_table_id": "loot_region2_normal"
+}

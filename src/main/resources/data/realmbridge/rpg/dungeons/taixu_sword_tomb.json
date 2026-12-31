@@ -1,0 +1,323 @@
+{
+  "id": "taixu_sword_tomb",
+  "name_key": "realmbridge.dungeon.taixu_sword_tomb.name",
+  "desc_key": "realmbridge.dungeon.taixu_sword_tomb.desc",
+  "system": "eastern",
+  "structure_template": "realmbridge:dungeons/taixu_sword_tomb",
+  "slot_size": 256,
+  "slot_dimensions": [
+    256,
+    128,
+    256
+  ],
+  "slot_stride": 1024,
+  "entry_region_id": "region_rift_wasteland",
+  "target_duration_ticks": 18000,
+  "time_limit_ticks": 36000,
+  "party_size": {
+    "min": 1,
+    "max": 4
+  },
+  "party_scaling": {
+    "1": {
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "toughness_mult": 1.0
+    },
+    "2": {
+      "hp_mult": 1.65,
+      "atk_mult": 1.05,
+      "toughness_mult": 1.35
+    },
+    "3": {
+      "hp_mult": 2.3,
+      "atk_mult": 1.1,
+      "toughness_mult": 1.7
+    },
+    "4": {
+      "hp_mult": 2.9,
+      "atk_mult": 1.15,
+      "toughness_mult": 2.0
+    }
+  },
+  "difficulties": {
+    "normal": {
+      "required_level": 25,
+      "recommended_ilvl": 23,
+      "hp_mult": 1.0,
+      "atk_mult": 1.0,
+      "revives": 5,
+      "boss_id": "boss_xuanxiao",
+      "completion_loot_table_id": "loot_boss_xuanxiao_normal",
+      "daily_bonus_loot_table_id": "loot_dungeon_taixu_elite",
+      "clear_xp": 4800
+    },
+    "hard": {
+      "required_level": 30,
+      "recommended_ilvl": 28,
+      "hp_mult": 1.5,
+      "atk_mult": 1.35,
+      "revives": 3,
+      "boss_id": "boss_xuanxiao",
+      "completion_loot_table_id": "loot_boss_xuanxiao_hard",
+      "daily_bonus_loot_table_id": "loot_boss_xuanxiao_normal",
+      "clear_xp": 8500
+    }
+  },
+  "solo_revive_rules": {
+    "skip_downed_state": true,
+    "respawn_invuln_ticks": 60,
+    "preserve_boss_hp_until_out_of_revives": true
+  },
+  "checkpoints": [
+    {
+      "id": "taixu_cp_0",
+      "index": 0,
+      "offset": [
+        128,
+        64,
+        18
+      ],
+      "refill_flask": true,
+      "unlock_after_room_id": null
+    },
+    {
+      "id": "taixu_cp_1",
+      "index": 1,
+      "offset": [
+        128,
+        72,
+        126
+      ],
+      "refill_flask": true,
+      "unlock_after_room_id": "taixu_room_2_array_terrace"
+    },
+    {
+      "id": "taixu_cp_2",
+      "index": 2,
+      "offset": [
+        128,
+        80,
+        178
+      ],
+      "refill_flask": true,
+      "unlock_after_room_id": "taixu_room_2_array_terrace"
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": "taixu_room_1_sword_steps",
+      "name_key": "realmbridge.dungeon.taixu_sword_tomb.room_1",
+      "bounds_min": [
+        96,
+        60,
+        16
+      ],
+      "bounds_max": [
+        160,
+        100,
+        92
+      ],
+      "waves": [
+        {
+          "wave_index": 1,
+          "delay_ticks": 20,
+          "spawns": [
+            {
+              "mob_id": "mob_sword_puppet",
+              "count": 2,
+              "offset": [
+                122,
+                66,
+                46
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_talisman_wisp",
+              "count": 3,
+              "offset": [
+                134,
+                68,
+                56
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        },
+        {
+          "wave_index": 2,
+          "delay_ticks": 40,
+          "spawns": [
+            {
+              "mob_id": "mob_sword_puppet",
+              "count": 3,
+              "offset": [
+                128,
+                70,
+                76
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_talisman_wisp",
+              "count": 2,
+              "offset": [
+                128,
+                70,
+                82
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "stele_line_hazard",
+          "type": "periodic_line_slash",
+          "required_count": 0,
+          "prop_entity_id": "prop_taixu_stele",
+          "unlocks_gate": "gate_steps"
+        }
+      ],
+      "boss_spawn": null
+    },
+    {
+      "room_id": "taixu_room_2_array_terrace",
+      "name_key": "realmbridge.dungeon.taixu_sword_tomb.room_2",
+      "bounds_min": [
+        90,
+        68,
+        96
+      ],
+      "bounds_max": [
+        166,
+        108,
+        168
+      ],
+      "waves": [
+        {
+          "wave_index": 1,
+          "delay_ticks": 20,
+          "spawns": [
+            {
+              "mob_id": "mob_sword_puppet",
+              "count": 2,
+              "offset": [
+                120,
+                72,
+                128
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_talisman_wisp",
+              "count": 2,
+              "offset": [
+                136,
+                72,
+                128
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        },
+        {
+          "wave_index": 2,
+          "delay_ticks": 60,
+          "spawns": [
+            {
+              "mob_id": "mob_array_guardian_puppet",
+              "count": 1,
+              "offset": [
+                128,
+                72,
+                138
+              ],
+              "hard_extra_affixes": 1
+            },
+            {
+              "mob_id": "mob_talisman_wisp",
+              "count": 2,
+              "offset": [
+                128,
+                72,
+                144
+              ],
+              "hard_extra_affixes": 0
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "activate_center_stele",
+          "type": "timed_wave_trial",
+          "required_count": 1,
+          "prop_entity_id": "prop_taixu_stele",
+          "unlocks_gate": "bridge_taixu_summit"
+        }
+      ],
+      "boss_spawn": null
+    },
+    {
+      "room_id": "taixu_room_3_sword_summit",
+      "name_key": "realmbridge.dungeon.taixu_sword_tomb.room_3",
+      "bounds_min": [
+        86,
+        76,
+        174
+      ],
+      "bounds_max": [
+        170,
+        124,
+        246
+      ],
+      "waves": [],
+      "mechanics": [
+        {
+          "id": "xuanxiao_bagua_nodes",
+          "type": "boss_phase_props",
+          "required_count": 2,
+          "prop_entity_id": "prop_bagua_node",
+          "unlocks_gate": null
+        }
+      ],
+      "boss_spawn": {
+        "boss_id": "boss_xuanxiao",
+        "offset": [
+          128,
+          80,
+          214
+        ]
+      }
+    }
+  ],
+  "grading_thresholds": {
+    "S": {
+      "max_ticks": 14400,
+      "max_deaths": 0,
+      "min_staggers": 2,
+      "bonus_gold_mult": 1.35
+    },
+    "A": {
+      "max_ticks": 19200,
+      "max_deaths": 1,
+      "min_staggers": 1,
+      "bonus_gold_mult": 1.2
+    },
+    "B": {
+      "max_ticks": 26400,
+      "max_deaths": 3,
+      "min_staggers": 0,
+      "bonus_gold_mult": 1.1
+    },
+    "C": {
+      "max_ticks": 36000,
+      "max_deaths": 5,
+      "min_staggers": 0,
+      "bonus_gold_mult": 1.0
+    }
+  }
+}

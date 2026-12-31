@@ -1,0 +1,99 @@
+{
+  "id": "paladin_bulwark",
+  "layer": "specialization",
+  "system": "western",
+  "enabled_in_v1": true,
+  "unlock_level": 20,
+  "parent_id": "paladin",
+  "name_key": "realmbridge.class.paladin_bulwark.name",
+  "desc_key": "realmbridge.class.paladin_bulwark.desc",
+  "icon": "class_paladin_bulwark",
+  "role": "tank",
+  "stat_bonuses": {
+    "max_hp": 320,
+    "phys_def": 65,
+    "magic_def": 55,
+    "shield_power": 0.25,
+    "dmg_reduction": 0.08
+  },
+  "core_mechanic": {
+    "id": "bulwark_fortress",
+    "name_key": "realmbridge.mechanic.bulwark_fortress.name",
+    "desc_key": "realmbridge.mechanic.bulwark_fortress.desc",
+    "trigger": "on_skill_cast",
+    "params": {
+      "shield_hp_pct": 0.12,
+      "duration_ticks": 100,
+      "stagger_bonus": 0.2
+    }
+  },
+  "skill_overrides": [
+    {
+      "skill_id": "paladin_x_aegis_bash",
+      "damage_mult_add": 0.35,
+      "cooldown_ticks_delta": -20,
+      "stagger_add": 18.0
+    }
+  ],
+  "solo_stance": {
+    "enabled": true,
+    "detect_radius_blocks": 48,
+    "stat_conversions": [
+      {
+        "from_stat": "phys_def",
+        "to_stat": "phys_atk",
+        "ratio": 0.6
+      },
+      {
+        "from_stat": "magic_def",
+        "to_stat": "phys_atk",
+        "ratio": 0.35
+      },
+      {
+        "from_stat": "max_hp",
+        "to_stat": "phys_atk",
+        "ratio": 0.04
+      }
+    ],
+    "flat_bonuses": {
+      "stagger_power": 0.28,
+      "light_dmg": 0.2
+    },
+    "taunt_aoe_damage_mult": 2.4,
+    "heal_to_damage_ratio": 0.0,
+    "perfect_dodge_stamina_bonus": 15,
+    "perfect_dodge_resource_bonus": 15
+  },
+  "talents": [
+    {
+      "id": "paladin_bulwark_t1",
+      "unlock_level": 20,
+      "name_key": "realmbridge.talent.paladin_bulwark_t1.name",
+      "desc_key": "realmbridge.talent.paladin_bulwark_t1.desc",
+      "stats": {
+        "crit_rate": 0.04,
+        "stagger_power": 0.08
+      }
+    },
+    {
+      "id": "paladin_bulwark_t2",
+      "unlock_level": 24,
+      "name_key": "realmbridge.talent.paladin_bulwark_t2.name",
+      "desc_key": "realmbridge.talent.paladin_bulwark_t2.desc",
+      "stats": {
+        "cdr": 0.05,
+        "max_hp": 150
+      }
+    },
+    {
+      "id": "paladin_bulwark_t3",
+      "unlock_level": 28,
+      "name_key": "realmbridge.talent.paladin_bulwark_t3.name",
+      "desc_key": "realmbridge.talent.paladin_bulwark_t3.desc",
+      "stats": {
+        "crit_dmg": 0.15,
+        "all_elem_dmg": 0.08
+      }
+    }
+  ]
+}

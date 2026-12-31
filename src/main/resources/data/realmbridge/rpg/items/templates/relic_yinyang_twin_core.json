@@ -1,0 +1,53 @@
+{
+  "id": "relic_yinyang_twin_core",
+  "category": "relic",
+  "slot": "relic",
+  "system": "hybrid",
+  "name_key": "realmbridge.item.relic_yinyang_twin_core.name",
+  "desc_key": "realmbridge.item.relic_yinyang_twin_core.desc",
+  "item_model": "relic_yinyang_twin_core",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "none",
+  "required_level": 20,
+  "item_level": 22,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "bind_on_pickup",
+  "base_stats": {
+    "max_hp": 220,
+    "all_elem_dmg": 0.1,
+    "all_elem_res": 0.08,
+    "stagger_power": 0.12
+  },
+  "affix_pool_tags": [
+    "relic"
+  ],
+  "set_id": null,
+  "unique_effect": {
+    "id": "yinyang_cycle_proc",
+    "name_key": "realmbridge.effect.yinyang_cycle_proc.name",
+    "desc_key": "realmbridge.effect.yinyang_cycle_proc.desc",
+    "trigger": "periodic_stance",
+    "cooldown_ticks": 200,
+    "params": {
+      "yang_dmg": 0.14,
+      "yin_dr": 0.12,
+      "yin_lifesteal": 0.05
+    }
+  },
+  "sell_price_gold": 550,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t3",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "stack_size": 1
+}

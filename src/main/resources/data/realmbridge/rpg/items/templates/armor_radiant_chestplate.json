@@ -1,0 +1,43 @@
+{
+  "id": "armor_radiant_chestplate",
+  "category": "armor",
+  "slot": "chestplate",
+  "system": "western",
+  "name_key": "realmbridge.item.armor_radiant_chestplate.name",
+  "desc_key": "realmbridge.item.armor_radiant_chestplate.desc",
+  "item_model": "armor_radiant_chestplate",
+  "weapon_type": null,
+  "offhand_type": null,
+  "armor_weight": "heavy",
+  "required_level": 15,
+  "item_level": 16,
+  "required_branch": null,
+  "base_rarity": "epic",
+  "bind_type": "none",
+  "base_stats": {
+    "max_hp": 245,
+    "phys_def": 76,
+    "magic_def": 59
+  },
+  "affix_pool_tags": [
+    "armor",
+    "chestplate",
+    "heavy"
+  ],
+  "set_id": "set_radiant_vow",
+  "unique_effect": null,
+  "sell_price_gold": 224,
+  "salvage_outputs": [
+    {
+      "item_id": "mat_enhance_stone_t2",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item_id": "mat_reforge_stone",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "stack_size": 1
+}

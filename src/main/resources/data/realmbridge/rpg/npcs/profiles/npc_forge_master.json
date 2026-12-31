@@ -1,0 +1,83 @@
+{
+  "id": "npc_forge_master",
+  "name_key": "realmbridge.npc.npc_forge_master.name",
+  "title_key": "realmbridge.npc.npc_forge_master.title",
+  "system": "hybrid",
+  "role": "forge",
+  "region_id": "city_xinglan",
+  "pos": [
+    -18,
+    64,
+    -22
+  ],
+  "yaw": 135.0,
+  "appearance": {
+    "skin_texture": "textures/entity/npc/npc_forge_master.png",
+    "slim_arms": false,
+    "accessory_model": "npc_forge_apron",
+    "held_item_id": null
+  },
+  "dialogue_id": "dlg_npc_forge_master",
+  "services": [
+    "enhance",
+    "reforge",
+    "gem_socket",
+    "salvage"
+  ],
+  "shop_items": [
+    {
+      "offer_id": "forge_stone_t1",
+      "item_id": "mat_enhance_stone_t1",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 50,
+      "required_level": 1,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "forge_stone_t2",
+      "item_id": "mat_enhance_stone_t2",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 160,
+      "required_level": 11,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "forge_stone_t3",
+      "item_id": "mat_enhance_stone_t3",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 420,
+      "required_level": 21,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "forge_reforge",
+      "item_id": "mat_reforge_stone",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 240,
+      "required_level": 1,
+      "daily_limit": 0
+    },
+    {
+      "offer_id": "forge_lock_seal",
+      "item_id": "mat_affix_lock_seal",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 650,
+      "required_level": 15,
+      "daily_limit": 5
+    },
+    {
+      "offer_id": "forge_inherit",
+      "item_id": "mat_inherit_scroll",
+      "count": 1,
+      "currency_type": "gold",
+      "price": 380,
+      "required_level": 10,
+      "daily_limit": 0
+    }
+  ]
+}
